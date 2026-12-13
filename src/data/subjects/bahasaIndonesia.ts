@@ -16,6 +16,8 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
   id: 'bindo',
   nama: 'Bahasa Indonesia',
   singkatan: 'B. Ind',
+  kategori: 'umum',
+  jenisSekolah: 'Semua Sekolah (SD / MI)',
   warnaBlok: '#0369a1',
   warnaAksen: '#0ea5e9',
   ikon: 'buku',

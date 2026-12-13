@@ -15,6 +15,8 @@ export const MAPEL_MATEMATIKA: MapelData = {
   id: 'matematika',
   nama: 'Matematika',
   singkatan: 'MTK',
+  kategori: 'umum',
+  jenisSekolah: 'Semua Sekolah (SD / MI)',
   warnaBlok: '#d97706',
   warnaAksen: '#f59e0b',
   ikon: 'kubus',

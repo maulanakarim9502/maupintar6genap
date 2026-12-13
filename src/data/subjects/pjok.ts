@@ -16,6 +16,8 @@ export const MAPEL_PJOK: MapelData = {
   id: 'pjok',
   nama: 'PJOK (Olahraga & Kesehatan)',
   singkatan: 'PJOK',
+  kategori: 'umum',
+  jenisSekolah: 'Semua Sekolah (SD / MI)',
   warnaBlok: '#047857',
   warnaAksen: '#10b981',
   ikon: 'lari',

@@ -41,6 +41,7 @@ import type {
   ActiveExamState,
   AppSettings,
   ExamReportRecord,
+  MapelKategori,
   ProgressRecord,
 } from './types/curriculum';
 import { getTeacherToken } from './utils/api';
@@ -95,9 +96,17 @@ export default function App() {
     return null;
   });
 
-  // Search query
+  // Category filter on Mapel screen & Search query
+  const [selectedKategori, setSelectedKategori] = useState<'semua' | MapelKategori>('semua');
   const [searchQuery, setSearchQuery] = useState('');
   const searchHits = useMemo(() => searchCurriculum(searchQuery), [searchQuery]);
+  const filteredMapel = useMemo(
+    () =>
+      selectedKategori === 'semua'
+        ? ALL_MAPEL
+        : ALL_MAPEL.filter((m) => (m.kategori || 'umum') === selectedKategori),
+    [selectedKategori]
+  );
 
   // Teacher auth state (token strictly in JS memory via api.ts)
   const [isTeacherAuth, setIsTeacherAuth] = useState<boolean>(() => Boolean(getTeacherToken()));
@@ -412,7 +421,7 @@ export default function App() {
                   Belajar, Hafalkan, Tulis Ulang, dan Jujur Berujian!
                 </h1>
                 <p className="text-sm sm:text-base text-stone-700 dark:text-slate-300 leading-relaxed max-w-xl">
-                  Seluruh <strong>9 mata pelajaran</strong> dan <strong>{stats.totalBab} bab</strong> SD/MI Kelas 6 Semester Genap Kurikulum Merdeka lengkap dengan bacaan ramah anak, kotak Hafalkan, 10 soal uraian, dan 20 soal pilihan ganda ber-lockdown ketat.
+                  Seluruh <strong>{stats.totalMapel} mata pelajaran</strong> untuk SD/MI Negeri, Swasta, Sekolah Keagamaan, &amp; Madrasah (<strong>{stats.totalBab} bab</strong> Kelas 6 Semester Genap) lengkap dengan bacaan SIBER, kotak Hafalkan, 10 soal uraian, dan 20 soal pilihan ganda ber-lockdown ketat.
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <button
@@ -464,7 +473,7 @@ export default function App() {
                 className="btn-block bg-emerald-700 text-white p-5 text-left space-y-1.5 cursor-pointer"
               >
                 <BookOpen className="w-6 h-6" />
-                <div className="font-pixel text-sm">Pilih Dunia (9 Mapel)</div>
+                <div className="font-pixel text-sm">Pilih Dunia ({stats.totalMapel} Mapel)</div>
                 <p className="text-xs text-emerald-100">{stats.totalBab} bab · {stats.totalPG} PG · {stats.totalUraian} uraian</p>
               </button>
 
@@ -520,7 +529,7 @@ export default function App() {
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Ketik kata kunci, misalnya: qalqalah, kubus, peluang, Candi Pari, cangkriman, will..."
+                placeholder="Ketik kata kunci, misalnya: qalqalah, kubus, peluang, Candi Pari, Wali Songo, notasi musik, algoritma..."
                 className="w-full px-4 py-2.5 border-2 border-stone-800 dark:border-slate-600 bg-stone-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
               />
               {searchQuery.trim().length >= 2 && (
@@ -554,16 +563,16 @@ export default function App() {
           </div>
         )}
 
-        {/* PILIH DUNIA (9 MATA PELAJARAN) */}
+        {/* PILIH DUNIA (SEMUA MATA PELAJARAN) */}
         {screen === 'mapel' && (
           <div className="space-y-6 pb-20">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h1 className="font-pixel text-xl sm:text-2xl text-stone-900 dark:text-white">
-                  Pilih Dunia (9 Mata Pelajaran)
+                  Pilih Dunia ({stats.totalMapel} Mata Pelajaran)
                 </h1>
                 <p className="text-sm text-stone-700 dark:text-slate-300">
-                  Seluruh mata pelajaran SD/MI Kelas 6 Semester Genap — Kurikulum Merdeka Fase C
+                  Lengkap untuk SD Negeri/Swasta, 6 Pendidikan Agama Resmi, 4 Cabang Seni Budaya, Madrasah Ibtidaiyah (MI/SDIT), &amp; Mulok/Pilihan
                 </p>
               </div>
               <button
@@ -576,8 +585,56 @@ export default function App() {
               </button>
             </div>
 
+            {/* Filter Kategori Sekolah & Mata Pelajaran */}
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter kategori mata pelajaran">
+              {(
+                [
+                  { id: 'semua', label: `Semua Mapel (${ALL_MAPEL.length})` },
+                  {
+                    id: 'umum',
+                    label: `Umum SD/MI (${ALL_MAPEL.filter((m) => (m.kategori || 'umum') === 'umum').length})`,
+                  },
+                  {
+                    id: 'agama',
+                    label: `Pendidikan Agama (${ALL_MAPEL.filter((m) => m.kategori === 'agama').length})`,
+                  },
+                  {
+                    id: 'mi',
+                    label: `Madrasah / SDIT (${ALL_MAPEL.filter((m) => m.kategori === 'mi').length})`,
+                  },
+                  {
+                    id: 'seni',
+                    label: `Seni Budaya (${ALL_MAPEL.filter((m) => m.kategori === 'seni').length})`,
+                  },
+                  {
+                    id: 'mulok',
+                    label: `Mulok & Pilihan (${ALL_MAPEL.filter((m) => m.kategori === 'mulok').length})`,
+                  },
+                ] as const
+              ).map((tab) => {
+                const active = selectedKategori === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => {
+                      playPixelSfx('click', settings.sfxEnabled);
+                      setSelectedKategori(tab.id);
+                    }}
+                    className={`btn-block px-3.5 py-2 text-xs font-bold transition-colors cursor-pointer ${
+                      active
+                        ? 'bg-emerald-700 text-white'
+                        : 'bg-white dark:bg-slate-900 text-stone-800 dark:text-slate-200 hover:bg-stone-100 dark:hover:bg-slate-800'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              {ALL_MAPEL.map((m) => {
+              {filteredMapel.map((m) => {
                 const subIds = m.bab.flatMap((b) => b.subBab.map((s) => s.id));
                 const maxStars = subIds.length * 3;
                 const earned = subIds.reduce((a, id) => a + (progress[id]?.stars || 0), 0);
@@ -600,8 +657,7 @@ export default function App() {
                       <div className="p-5 space-y-2">
                         <p className="text-xs font-bold text-stone-500 dark:text-slate-400">
                           {m.bab.length} Bab · {subIds.length * 20} PG · {subIds.length * 10} Uraian
-                          {m.opsional ? ' · Opsional' : ''}
-                          {m.agama ? ` · ${m.agama}` : ''}
+                          {m.jenisSekolah ? ` · ${m.jenisSekolah}` : ''}
                         </p>
                         <h2 className="font-pixel text-base leading-snug text-stone-900 dark:text-white">
                           {m.nama}
@@ -878,7 +934,7 @@ export default function App() {
                 <strong>{NAMA_APLIKASI}</strong> dikembangkan untuk <strong>{NAMA_LEMBAGA}</strong> bagi siswa SD/MI Kelas 6 Semester Genap ({WILAYAH_KONTEKS}). Tema visual blok/pixel dibuat orisinal dengan CSS tanpa menggunakan merek, logo, karakter, atau aset pihak ketiga.
               </p>
               <p className="text-xs text-stone-600 dark:text-slate-400">
-                Acuan CP: {ACUAN_CP}. Modul pendamping siswa lokal Kecamatan Porong belum diunggah pengguna sehingga rujukan utama memakai buku siswa resmi Kemendikbudristek (SIBI) &amp; Tantri Basa Jatim.
+                Acuan CP: {ACUAN_CP}. Rujukan utama menggunakan buku resmi Kemendikbudristek (SIBI), buku KMA 183 Kemenag RI (Madrasah Ibtidaiyah), Panduan KKA Fase C, PLH Adiwiyata, dan Tantri Basa Jatim dengan artikel belajar bergaya modul pendamping siswa (SIBER).
               </p>
             </div>
 

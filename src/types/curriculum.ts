@@ -49,7 +49,22 @@ export interface GambarMeta {
   dibuatAI: boolean;
   statusCek: 'ok' | 'perlu-cek-guru';
   catatanCek?: string;
-  svgKind?: 'kubus-balok' | 'peta-grid' | 'peluang' | 'tata-surya' | 'rotasi-bumi' | 'gerhana' | 'tampak-spasial' | 'tajwid' | 'keseimbangan' | 'aksara-jawa' | 'kebugaran' | 'kalimat-future';
+  svgKind?:
+    | 'kubus-balok'
+    | 'peta-grid'
+    | 'peluang'
+    | 'tata-surya'
+    | 'rotasi-bumi'
+    | 'gerhana'
+    | 'tampak-spasial'
+    | 'tajwid'
+    | 'keseimbangan'
+    | 'aksara-jawa'
+    | 'kebugaran'
+    | 'kalimat-future'
+    | 'notasi-musik'
+    | 'pola-lantai'
+    | 'algoritma-blok';
 }
 
 export interface SoalPG {
@@ -133,10 +148,14 @@ export interface BabData {
   subBab: SubBabData[];
 }
 
+export type MapelKategori = 'umum' | 'agama' | 'seni' | 'mi' | 'mulok';
+
 export interface MapelData {
   id: string;
   nama: string;
   singkatan: string;
+  kategori?: MapelKategori;
+  jenisSekolah?: string;
   opsional?: boolean;
   agama?: string;
   agamaTersedia?: string[];

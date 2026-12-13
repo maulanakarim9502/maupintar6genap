@@ -1,24 +1,61 @@
 import type { BabData, MapelData, SoalPGPublic, SubBabData } from '../types/curriculum';
+import { MAPEL_AKIDAH_AKHLAK } from './subjects/akidahAkhlak';
+import { MAPEL_BAHASA_ARAB } from './subjects/bahasaArab';
 import { MAPEL_BAHASA_INDONESIA } from './subjects/bahasaIndonesia';
 import { MAPEL_BAHASA_INGGRIS } from './subjects/bahasaInggris';
 import { MAPEL_BAHASA_JAWA } from './subjects/bahasaJawa';
+import { MAPEL_BTQ } from './subjects/btq';
+import { MAPEL_FIKIH } from './subjects/fikih';
+import { MAPEL_INFORMATIKA } from './subjects/informatika';
 import { MAPEL_IPAS } from './subjects/ipas';
 import { MAPEL_MATEMATIKA } from './subjects/matematika';
 import { MAPEL_PAI } from './subjects/pai';
+import { MAPEL_PA_BUDDHA } from './subjects/pendidikanAgamaBuddha';
+import { MAPEL_PA_HINDU } from './subjects/pendidikanAgamaHindu';
+import { MAPEL_PA_KATOLIK } from './subjects/pendidikanAgamaKatolik';
+import { MAPEL_PA_KONGHUCU } from './subjects/pendidikanAgamaKonghucu';
+import { MAPEL_PA_KRISTEN } from './subjects/pendidikanAgamaKristen';
 import { MAPEL_PANCASILA } from './subjects/pancasila';
 import { MAPEL_PJOK } from './subjects/pjok';
+import { MAPEL_PLH } from './subjects/plh';
+import { MAPEL_QURAN_HADIS } from './subjects/quranHadis';
 import { MAPEL_SENI_BUDAYA } from './subjects/seniBudaya';
+import { MAPEL_SENI_MUSIK } from './subjects/seniMusik';
+import { MAPEL_SENI_TARI } from './subjects/seniTari';
+import { MAPEL_SENI_TEATER } from './subjects/seniTeater';
+import { MAPEL_SKI } from './subjects/ski';
 
 export const ALL_MAPEL: MapelData[] = [
-  MAPEL_PAI,
+  // Mata Pelajaran Umum SD / MI (6)
   MAPEL_PANCASILA,
   MAPEL_BAHASA_INDONESIA,
   MAPEL_MATEMATIKA,
   MAPEL_IPAS,
   MAPEL_PJOK,
-  MAPEL_SENI_BUDAYA,
   MAPEL_BAHASA_INGGRIS,
+  // Pendidikan Agama & Budi Pekerti — 6 Agama Resmi Indonesia (6)
+  MAPEL_PAI,
+  MAPEL_PA_KRISTEN,
+  MAPEL_PA_KATOLIK,
+  MAPEL_PA_HINDU,
+  MAPEL_PA_BUDDHA,
+  MAPEL_PA_KONGHUCU,
+  // Seni Budaya — 4 Cabang Seni Kurikulum Merdeka (4)
+  MAPEL_SENI_BUDAYA,
+  MAPEL_SENI_MUSIK,
+  MAPEL_SENI_TARI,
+  MAPEL_SENI_TEATER,
+  // Mata Pelajaran Rumpun Madrasah Ibtidaiyah (MI) / SDIT Kemenag (5)
+  MAPEL_QURAN_HADIS,
+  MAPEL_AKIDAH_AKHLAK,
+  MAPEL_FIKIH,
+  MAPEL_SKI,
+  MAPEL_BAHASA_ARAB,
+  // Muatan Lokal & Mata Pelajaran Pilihan Sekolah (4)
   MAPEL_BAHASA_JAWA,
+  MAPEL_BTQ,
+  MAPEL_INFORMATIKA,
+  MAPEL_PLH,
 ];
 
 export function getMapelById(id: string): MapelData | undefined {

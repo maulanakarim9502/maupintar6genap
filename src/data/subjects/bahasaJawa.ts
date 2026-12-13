@@ -16,6 +16,8 @@ export const MAPEL_BAHASA_JAWA: MapelData = {
   id: 'bjawa',
   nama: 'Bahasa Jawa (Mulok Jatim)',
   singkatan: 'B. Jawa',
+  kategori: 'mulok',
+  jenisSekolah: 'Mulok Jawa Timur (SD / MI)',
   warnaBlok: '#92400e',
   warnaAksen: '#d97706',
   ikon: 'wayang',

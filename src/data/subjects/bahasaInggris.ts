@@ -16,6 +16,8 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
   id: 'bing',
   nama: 'Bahasa Inggris',
   singkatan: 'B. Ing',
+  kategori: 'umum',
+  jenisSekolah: 'SD / MI · Wajib / Pilihan',
   opsional: true,
   warnaBlok: '#2563eb',
   warnaAksen: '#3b82f6',

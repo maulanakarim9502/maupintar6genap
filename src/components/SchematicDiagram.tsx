@@ -326,6 +326,94 @@ export function SchematicDiagram({ kind }: Props) {
     );
   }
 
+  if (kind === 'notasi-musik') {
+    const notes = [
+      { angka: '1', sol: 'Do', y: 92 },
+      { angka: '2', sol: 'Re', y: 84 },
+      { angka: '3', sol: 'Mi', y: 76 },
+      { angka: '4', sol: 'Fa', y: 68 },
+      { angka: '5', sol: 'Sol', y: 60 },
+      { angka: '6', sol: 'La', y: 52 },
+      { angka: '7', sol: 'Si', y: 44 },
+      { angka: '1̇', sol: 'Do\'', y: 36 },
+    ];
+    return (
+      <svg viewBox="0 0 560 145" className="w-full max-w-[560px] mx-auto bg-white rounded border border-stone-300" role="img" aria-label="Tangga nada diatonis mayor not angka dan not balok">
+        <text x="280" y="18" textAnchor="middle" fontSize="11.5" fontWeight="bold" fill="#0f172a">Tangga Nada Diatonis C Mayor (Not Angka &amp; Posisi Nada)</text>
+        {[40, 56, 72, 88, 104].map((ly) => (
+          <line key={ly} x1="40" y1={ly} x2="520" y2={ly} stroke="#cbd5e1" strokeWidth="1.2" />
+        ))}
+        {notes.map((n, idx) => {
+          const x = 80 + idx * 58;
+          return (
+            <g key={n.sol}>
+              <ellipse cx={x} cy={n.y} rx="9" ry="6.5" fill="#4f46e5" stroke="#1e1b4b" strokeWidth="1.5" />
+              <line x1={x + 8} y1={n.y} x2={x + 8} y2={n.y - 24} stroke="#1e1b4b" strokeWidth="1.8" />
+              <text x={x} y="122" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#0f172a">{n.angka} ({n.sol})</text>
+            </g>
+          );
+        })}
+        <text x="280" y="139" textAnchor="middle" fontSize="9.5" fill="#475569">Interval nada diatonis mayor: 1 - 1 - 1/2 - 1 - 1 - 1 - 1/2</text>
+      </svg>
+    );
+  }
+
+  if (kind === 'pola-lantai') {
+    return (
+      <svg viewBox="0 0 560 155" className="w-full max-w-[560px] mx-auto bg-white rounded border border-stone-300" role="img" aria-label="Empat pola lantai utama dalam seni tari Nusantara">
+        <text x="280" y="18" textAnchor="middle" fontSize="11.5" fontWeight="bold" fill="#0f172a">Empat Bentuk Pola Lantai Dasar Seni Tari Nusantara</text>
+        {/* Horizontal */}
+        <g transform="translate(18,32)">
+          <rect x="0" y="0" width="118" height="86" fill="#fffbeb" stroke="#78350f" strokeWidth="1.5" />
+          {[22, 46, 70, 94].map((cx) => <circle key={cx} cx={cx} cy="43" r="7" fill="#d97706" stroke="#1c1917" strokeWidth="1.5" />)}
+          <text x="59" y="106" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0f172a">1. Lurus Horizontal</text>
+        </g>
+        {/* Diagonal */}
+        <g transform="translate(152,32)">
+          <rect x="0" y="0" width="118" height="86" fill="#f0f9ff" stroke="#0369a1" strokeWidth="1.5" />
+          {[0, 1, 2, 3].map((i) => <circle key={i} cx={24 + i * 23} cy={68 - i * 16} r="7" fill="#0284c7" stroke="#1c1917" strokeWidth="1.5" />)}
+          <text x="59" y="106" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0f172a">2. Diagonal</text>
+        </g>
+        {/* Zig-zag */}
+        <g transform="translate(286,32)">
+          <rect x="0" y="0" width="118" height="86" fill="#f0fdf4" stroke="#15803d" strokeWidth="1.5" />
+          <polyline points="20,62 46,24 72,62 98,24" fill="none" stroke="#86efac" strokeWidth="2.5" />
+          {[[20,62],[46,24],[72,62],[98,24]].map(([cx,cy], i) => <circle key={i} cx={cx} cy={cy} r="7" fill="#16a34a" stroke="#1c1917" strokeWidth="1.5" />)}
+          <text x="59" y="106" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0f172a">3. Zig-Zag</text>
+        </g>
+        {/* Melingkar */}
+        <g transform="translate(420,32)">
+          <rect x="0" y="0" width="118" height="86" fill="#fdf2f8" stroke="#be185d" strokeWidth="1.5" />
+          <circle cx="59" cy="43" r="24" fill="none" stroke="#fbcfe8" strokeWidth="2" />
+          {[0, 60, 120, 180, 240, 300].map((deg) => {
+            const rad = (deg * Math.PI) / 180;
+            return <circle key={deg} cx={59 + 24 * Math.cos(rad)} cy={43 + 24 * Math.sin(rad)} r="6" fill="#db2777" stroke="#1c1917" strokeWidth="1.5" />;
+          })}
+          <text x="59" y="106" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0f172a">4. Melingkar</text>
+        </g>
+      </svg>
+    );
+  }
+
+  if (kind === 'algoritma-blok') {
+    return (
+      <div className="bg-white border border-stone-300 rounded p-4 text-stone-900">
+        <p className="text-xs font-bold text-center text-sky-900 mb-3">
+          Alur Berpikir Komputasional &amp; Algoritma Blok Sederhana
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-bold">
+          <span className="border-2 border-emerald-700 bg-emerald-50 px-3 py-2 rounded">1. Mulai (Input)</span>
+          <span>→</span>
+          <span className="border-2 border-amber-700 bg-amber-50 px-3 py-2 rounded">2. Kondisi (Jika / Maka)</span>
+          <span>→</span>
+          <span className="border-2 border-indigo-700 bg-indigo-50 px-3 py-2 rounded">3. Pengulangan (Loop)</span>
+          <span>→</span>
+          <span className="border-2 border-sky-700 bg-sky-50 px-3 py-2 rounded">4. Hasil (Output)</span>
+        </div>
+      </div>
+    );
+  }
+
   // kebugaran default
   return (
     <div className="bg-white border border-stone-300 rounded p-4 text-stone-900">

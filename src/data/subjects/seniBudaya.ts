@@ -16,6 +16,8 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
   id: 'seni',
   nama: 'Seni dan Budaya (Seni Rupa)',
   singkatan: 'SBdP',
+  kategori: 'seni',
+  jenisSekolah: 'SD / MI · Pilihan Seni Budaya',
   warnaBlok: '#7c3aed',
   warnaAksen: '#8b5cf6',
   ikon: 'kuas',

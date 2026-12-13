@@ -16,6 +16,8 @@ export const MAPEL_IPAS: MapelData = {
   id: 'ipas',
   nama: 'IPAS (IPA & IPS)',
   singkatan: 'IPAS',
+  kategori: 'umum',
+  jenisSekolah: 'Semua Sekolah (SD / MI)',
   warnaBlok: '#0f766e',
   warnaAksen: '#14b8a6',
   ikon: 'planet',

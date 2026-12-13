@@ -16,6 +16,8 @@ export const MAPEL_PANCASILA: MapelData = {
   id: 'pancasila',
   nama: 'Pendidikan Pancasila',
   singkatan: 'PPKn',
+  kategori: 'umum',
+  jenisSekolah: 'Semua Sekolah (SD / MI)',
   warnaBlok: '#b91c1c',
   warnaAksen: '#ef4444',
   ikon: 'perisai',
