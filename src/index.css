@@ -1,0 +1,339 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    overscroll-behavior: none;
+  }
+
+  .font-pixel {
+    font-family: 'Silkscreen', monospace;
+    letter-spacing: -0.01em;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Original CSS-only voxel/block sky, grass, dirt & stone patterns (no third-party game assets) */
+.bg-voxel-sky {
+  background: linear-gradient(180deg, #7dd3fc 0%, #bae6fd 52%, #e0f2fe 100%);
+  background-attachment: fixed;
+}
+
+.dark .bg-voxel-sky {
+  background: linear-gradient(180deg, #0b1120 0%, #111827 55%, #1e293b 100%);
+  background-attachment: fixed;
+}
+
+.voxel-grass-strip {
+  height: 14px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #4d7c0f 0px,
+    #4d7c0f 12px,
+    #65a30d 12px,
+    #65a30d 24px,
+    #3f6212 24px,
+    #3f6212 36px
+  );
+  border-top: 3px solid #84cc16;
+  border-bottom: 3px solid #365314;
+}
+
+.voxel-dirt-strip {
+  background-color: #78350f;
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.14) 50%, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.06) 50%, transparent 50%);
+  background-size: 16px 16px;
+}
+
+/* Tactile 3D flat pixel block buttons */
+.btn-block {
+  border: 3px solid #1c1917;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.35), inset 0 -3px 0 rgba(0, 0, 0, 0.25), 0 4px 0 #1c1917;
+  transition: transform 80ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 80ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+.btn-block:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.btn-block:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 0 rgba(0, 0, 0, 0.2), 0 1px 0 #1c1917;
+}
+
+.dark .btn-block {
+  border-color: #020617;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.16), inset 0 -3px 0 rgba(0, 0, 0, 0.4), 0 4px 0 #020617;
+}
+
+.panel-block {
+  border: 3px solid #292524;
+  box-shadow: 0 5px 0 rgba(28, 25, 23, 0.28);
+}
+
+.dark .panel-block {
+  border-color: #334155;
+  box-shadow: 0 5px 0 rgba(2, 6, 23, 0.7);
+}
+
+/* XP bar */
+.xp-track {
+  border: 2px solid #1c1917;
+  background: #292524;
+}
+
+.xp-fill {
+  background: repeating-linear-gradient(
+    90deg,
+    #84cc16 0px,
+    #84cc16 10px,
+    #65a30d 10px,
+    #65a30d 12px
+  );
+}
+
+/* Pixel cloud drift (subtle, respects reduced-motion) */
+@keyframes cloudDrift {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(28px); }
+  100% { transform: translateX(0); }
+}
+
+.voxel-cloud {
+  animation: cloudDrift 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voxel-cloud {
+    animation: none;
+  }
+}
+
+/* Exam lockdown strict anti-copy / anti-select */
+.exam-lockdown-surface {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  -webkit-touch-callout: none !important;
+  overscroll-behavior: none !important;
+  touch-action: manipulation;
+}
+
+/* Screen watermark layer inside active exam (anti-screenshot deterrence) */
+.exam-watermark-grid {
+  pointer-events: none;
+  user-select: none;
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  overflow: hidden;
+  opacity: 0.065;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 72px;
+  padding: 40px;
+}
+
+.exam-watermark-item {
+  transform: rotate(-28deg);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #0f172a;
+}
+
+.dark .exam-watermark-item {
+  color: #e2e8f0;
+}
+
+/* =====================================================================
+   STRICT A4 PRINT SPECIFICATION (BAGIAN 10 & BAGIAN 17)
+   Times New Roman 11 pt, A4 Portrait, Margin 20mm 15mm 20mm 20mm,
+   No game theme, pure white ink-saving layout.
+   ===================================================================== */
+.print-document {
+  position: relative;
+  overflow: hidden;
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 11pt !important;
+  line-height: 1.2 !important;
+  color: #000000 !important;
+  background: #ffffff !important;
+}
+
+.print-content-layer {
+  position: relative;
+  z-index: 1;
+}
+
+.print-watermark-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.07;
+  overflow: hidden;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.print-watermark-tile {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56pt 38pt;
+  transform: rotate(-24deg);
+  width: 140%;
+  padding: 20pt;
+}
+
+.print-watermark-stamp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3pt;
+  text-align: center;
+  color: #000000;
+}
+
+.print-watermark-stamp img {
+  width: 58pt;
+  height: 58pt;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(120%);
+}
+
+.print-watermark-stamp span {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.print-copyright-footer {
+  margin-top: 10pt;
+  padding-top: 4pt;
+  border-top: 1px solid #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8pt;
+  font-size: 8.5pt !important;
+  color: #000000 !important;
+}
+
+.print-document h1 {
+  font-size: 13pt !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  break-after: avoid;
+}
+
+.print-document h2,
+.print-document h3 {
+  font-size: 11.5pt !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  break-after: avoid;
+}
+
+.print-document p {
+  font-size: 11pt !important;
+  text-align: justify;
+  margin-bottom: 5pt;
+}
+
+.print-document table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10.5pt !important;
+  margin: 8pt 0;
+}
+
+.print-document th,
+.print-document td {
+  border: 1px solid #000000 !important;
+  padding: 4pt 6pt;
+  vertical-align: top;
+  text-align: left;
+}
+
+.print-document th {
+  background: #f2f2f2 !important;
+  font-weight: 700;
+}
+
+.print-document tr,
+.print-document figure,
+.print-keep {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.print-page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+.answer-line {
+  border-bottom: 1px dotted #333333;
+  height: 22pt;
+  width: 100%;
+  margin-bottom: 2pt;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 20mm 15mm 20mm 20mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 11pt !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-full {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    max-width: none !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    overflow: visible !important;
+  }
+
+  .print-watermark-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.065;
+  }
+}

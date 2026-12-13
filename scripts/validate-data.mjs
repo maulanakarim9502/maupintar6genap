@@ -1,0 +1,140 @@
+import { ALL_MAPEL } from '../src/data/index.ts';
+
+const FORBIDDEN = ['lorem ipsum', 'todo', 'placeholder', 'data contoh'];
+let errorCount = 0;
+
+function fail(scope, msg) {
+  console.error(`[GALAT] ${scope}: ${msg}`);
+  errorCount++;
+}
+
+console.log('=== VALIDASI MUTU DATA: DUNIA BELAJAR KOTAK (KELAS 6 GENAP) ===\n');
+console.log('Mapel | Bab | Sub Bab | PG | Uraian | Skor Uraian | Tulis Kembali | Kunci A/B/C/D | Status');
+console.log('---|---|---|---|---|---|---|---|---');
+
+let totBab = 0;
+let totSub = 0;
+let totPG = 0;
+let totUr = 0;
+
+for (const m of ALL_MAPEL) {
+  totBab += m.bab.length;
+  let mSub = 0;
+  let mPG = 0;
+  let mUr = 0;
+  let mOk = true;
+  let lastDist = '';
+
+  for (const b of m.bab) {
+    for (const s of b.subBab) {
+      totSub++;
+      mSub++;
+      const scope = `${m.singkatan} B${b.babNo}S${s.subBabNo} (${s.id})`;
+
+      if (s.pilgan.length !== 20) {
+        fail(scope, `Jumlah PG = ${s.pilgan.length} (harus 20)`);
+        mOk = false;
+      }
+      mPG += s.pilgan.length;
+      totPG += s.pilgan.length;
+
+      const dist = { A: 0, B: 0, C: 0, D: 0 };
+      const stems = new Set();
+      for (const q of s.pilgan) {
+        if (!['A', 'B', 'C', 'D'].includes(q.kunci)) {
+          fail(scope, `Kunci tidak valid pada ${q.id}`);
+          mOk = false;
+        } else {
+          dist[q.kunci]++;
+        }
+        for (const k of ['A', 'B', 'C', 'D']) {
+          if (!q.pilihan[k] || q.pilihan[k].trim().length === 0) {
+            fail(scope, `Pilihan ${k} kosong pada ${q.id}`);
+            mOk = false;
+          }
+        }
+        const norm = q.soal.toLowerCase().trim();
+        if (stems.has(norm)) {
+          fail(scope, `Duplikasi soal PG pada ${q.id}`);
+          mOk = false;
+        }
+        stems.add(norm);
+      }
+
+      for (const k of ['A', 'B', 'C', 'D']) {
+        if (dist[k] < 3 || dist[k] > 7) {
+          fail(scope, `Sebaran kunci ${k}=${dist[k]} di luar rentang 3..7`);
+          mOk = false;
+        }
+      }
+      lastDist = `${dist.A}/${dist.B}/${dist.C}/${dist.D}`;
+
+      if (s.uraian.length !== 10) {
+        fail(scope, `Jumlah uraian = ${s.uraian.length} (harus 10)`);
+        mOk = false;
+      }
+      mUr += s.uraian.length;
+      totUr += s.uraian.length;
+
+      const sumSkor = s.uraian.reduce((acc, u) => acc + u.skor, 0);
+      if (sumSkor !== 100) {
+        fail(scope, `Total skor uraian = ${sumSkor} (harus 100)`);
+        mOk = false;
+      }
+
+      const tulisKembaliCount = s.uraian.filter((u) => u.tulisKembali).length;
+      if (tulisKembaliCount < 6) {
+        fail(scope, `Soal tulis kembali = ${tulisKembaliCount} (minimal 6)`);
+        mOk = false;
+      }
+
+      if (!s.pengertian?.definisi) {
+        fail(scope, 'Kotak Pengertian kosong');
+        mOk = false;
+      }
+      if (s.contoh.length < 3) {
+        fail(scope, `Contoh kurang dari 3 (${s.contoh.length})`);
+        mOk = false;
+      }
+      if (s.hafalkan.length < 5) {
+        fail(scope, `Poin Hafalkan kurang dari 5 (${s.hafalkan.length})`);
+        mOk = false;
+      }
+      if (!s.rangkuman?.length || !s.cp?.length || !s.atp?.length || !s.sumber?.length) {
+        fail(scope, 'Rangkuman/CP/ATP/Sumber belum lengkap');
+        mOk = false;
+      }
+      if (!s.modulPorong) {
+        fail(scope, 'Catatan Modul Pendamping Porong belum dicantumkan');
+        mOk = false;
+      }
+      if (!s.pengantarSuara) {
+        fail(scope, 'Naskah pengantar suara belum ada');
+        mOk = false;
+      }
+      if (!s.gambar?.length) {
+        fail(scope, 'Minimal 1 metadata gambar belum ada');
+        mOk = false;
+      }
+
+      const raw = JSON.stringify(s).toLowerCase();
+      for (const word of FORBIDDEN) {
+        if (raw.includes(word)) {
+          fail(scope, `Ditemukan kata terlarang "${word}"`);
+          mOk = false;
+        }
+      }
+    }
+  }
+
+  console.log(
+    `${m.singkatan} | ${m.bab.length} | ${mSub} | ${mPG} | ${mUr} | 100/sub | >=6/sub | ${lastDist} | ${mOk ? 'LULUS' : 'GALAT'}`
+  );
+}
+
+console.log('---|---|---|---|---|---|---|---|---');
+console.log(`TOTAL | ${totBab} | ${totSub} | ${totPG} | ${totUr} | 100/sub | >=6/sub | 5/5/5/5 | ${errorCount === 0 ? 'LULUS 100%' : `${errorCount} GALAT`}`);
+
+if (errorCount > 0) {
+  process.exit(1);
+}

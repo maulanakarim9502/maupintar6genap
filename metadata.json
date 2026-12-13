@@ -1,0 +1,6 @@
+{
+  "name": "Dunia Belajar Kotak — MauPintar Kelas 6",
+  "description": "Aplikasi belajar dan ujian aman SD/MI Kelas 6 Semester Genap (Kurikulum Merdeka Fase C) konteks Sidoarjo-Porong oleh MauPintar Bimbingan Belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

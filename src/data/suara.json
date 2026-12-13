@@ -1,0 +1,37 @@
+{
+  "pemandu": "MauPintar",
+  "karakter": "Anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, ramah, nada naik-turun alami, tempo sedang, tidak kaku.",
+  "sambutan": [
+    "Halo teman-teman hebat kelas enam! Aku MauPintar, teman belajar barumu di Dunia Belajar Kotak!",
+    "Di sini kita bisa membaca materi lengkap, menghafal poin penting, berlatih soal uraian, dan mengikuti ujian pilihan ganda dengan jujur.",
+    "Yuk, pilih tombol Mulai Belajar untuk membuka peta mata pelajaran semester genap!"
+  ],
+  "caraBelajar": [
+    "Begini rahasia belajar cepat ala MauPintar! Langkah satu: baca materi pelan-pelan dan dengarkan penjelasannya.",
+    "Langkah dua: hafalkan kotak Hafalkan sedikit demi sedikit sampai benar-benar paham.",
+    "Langkah tiga: tutup materi, lalu tulis ulang dengan kata-katamu sendiri pada soal uraian.",
+    "Langkah empat: cocokkan hasil tulisanmu dengan materi, dan perbaiki bagian yang masih lupa.",
+    "Langkah lima: kerjakan latihan pilihan ganda dengan jujur, tanpa bantuan A I atau membuka buku.",
+    "Langkah enam: ulangi sampai percaya diri. Kamu pasti bisa! Semangat!"
+  ],
+  "layar": {
+    "home": "Selamat datang di Dunia Belajar Kotak! Ayo pilih Mulai Belajar untuk memulai petualangan ilmumu hari ini.",
+    "mapel": "Wah, ada sembilan dunia mata pelajaran kelas enam semester genap! Pilih salah satu kotak dunia untuk mulai belajar.",
+    "bab": "Ini peta bab yang akan kita jelajahi. Pilih bab yang ingin kamu pelajari dan kumpulkan tiga bintang emas!",
+    "materi": "Yuk baca pengertian, contoh, dan kotak Hafalkan dengan teliti. Kamu bisa menekan tombol Bacakan Materi kapan saja!",
+    "uraian": "Saatnya melatih ingatan! Coba jawab sepuluh soal uraian dengan menulis ulang materi yang sudah kamu hafalkan.",
+    "ujianPembuka": "Perhatian ya, teman! Kamu akan masuk Mode Ujian Aman dengan sistem lockdown ketat. Jangan keluar dari layar penuh, jangan pindah tab, dan kerjakan dengan jujur!",
+    "ujianTerkunci": "Ayo kembali ke ujian, ya! Sistem mendeteksi pelanggaran dan langsung mengunci layar serta mengacak ulang soal. Hubungi gurumu untuk membuka kunci.",
+    "progres": "Wah, lihat koleksi bintang dan poin pengalamanmu di Dunia Saya! Terus rajin belajar supaya semua kotak penuh!",
+    "cetak": "Pusat cetak khusus guru ini menggunakan format kertas A empat dengan huruf Times New Roman ukuran sebelas poin.",
+    "tentang": "Di halaman ini kamu bisa melihat sumber buku resmi, informasi gambar, panduan suara, dan batas teknis mode ujian."
+  },
+  "ujianAturan": "Sebelum mulai, ingat aturan ujian aman ya! Pertama, layar harus tetap penuh sampai selesai. Kedua, dilarang berpindah tab, membuka aplikasi lain, atau membelah layar. Ketiga, dilarang menyalin soal. Jika terjadi pelanggaran, layar langsung terkunci otomatis dan soal diacak ulang. Kerjakan dengan jujur, semoga sukses!",
+  "peringatanPelanggaran": "Ups! Aktivitas keluar atau pelanggaran terdeteksi. Sistem langsung mengunci ujian dan mengacak ulang soal. Silakan panggil gurumu ya!",
+  "hasil": {
+    "sangatBaik": "Wah, luar biasa hebat! Nilaimu tinggi sekali dan kamu meraih tiga bintang emas! Pertahankan kejujuran dan semangat belajarmu ya!",
+    "baik": "Hebat! Kamu sudah memahami sebagian besar materi dan meraih dua bintang! Yuk cek pembahasan soal yang masih keliru supaya makin mantap.",
+    "cukup": "Bagus sudah berusaha dengan jujur! Ayo baca ulang kotak Hafalkan dan tulis kembali di soal uraian, lalu coba ulangi lagi ya!",
+    "perluBelajar": "Jangan sedih ya, setiap juara pasti pernah berlatih berkali-kali! Yuk pelajari lagi materi dari awal bersama MauPintar, pasti nilaimu naik!"
+  }
+}
