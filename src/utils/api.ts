@@ -1,4 +1,4 @@
-import type { AIProctorAnalysis, ChoiceKey, SoalPGPublic } from '../types/curriculum';
+import type { AIProctorAnalysis, ChoiceKey, SoalPGPublic, SoalStimulus } from '../types/curriculum';
 
 // Keep teacher Bearer token strictly in JS memory (never localStorage/sessionStorage)
 let inMemoryTeacherToken: string | null = null;
@@ -105,6 +105,7 @@ export interface GradeResult {
   details: {
     id: string;
     soal: string;
+    stimulus?: SoalStimulus;
     pilihan: Record<ChoiceKey, string>;
     studentAnswer: ChoiceKey | null;
     kunci: ChoiceKey;
@@ -162,4 +163,86 @@ export async function requestAIProctorAnalysis(telemetry: {
     };
   }
   return data as AIProctorAnalysis;
+}
+
+export interface AITutorData {
+  sapaan: string;
+  intiJawaban: string;
+  trikHafal: string;
+  contohSidoarjo: string;
+  tipsUjian: string;
+}
+
+export async function askAITutor(params: {
+  subBabJudul: string;
+  mapelNama: string;
+  babJudul: string;
+  mode: 'trik' | 'contoh' | 'tanya' | 'ringkasan';
+  pertanyaan?: string;
+  ringkasanMateri?: string;
+}): Promise<AITutorData> {
+  const res = await fetch('/api/ai/ask-tutor', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(params),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || !json.data) {
+    throw new Error(json.error || 'Gagal menghubungi Kak MauPintar AI.');
+  }
+  return json.data as AITutorData;
+}
+
+export interface AIExplainQuestionData {
+  analisisKunci: string;
+  analisisPengecoh: string;
+  trikCepat: string;
+  kataPenyemangat: string;
+}
+
+export async function explainQuestionWithAI(params: {
+  subBabJudul: string;
+  soal: string;
+  pilihan: Record<string, string>;
+  kunci: string;
+  studentAnswer: string | null;
+  pembahasanDasar?: string;
+}): Promise<AIExplainQuestionData> {
+  const res = await fetch('/api/ai/explain-question', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(params),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || !json.data) {
+    throw new Error(json.error || 'Gagal meminta bedah soal AI.');
+  }
+  return json.data as AIExplainQuestionData;
+}
+
+export interface AIChallengeQuestion {
+  id: string;
+  stimulus: string;
+  pertanyaan: string;
+  pilihan: Record<'A' | 'B' | 'C' | 'D', string>;
+  kunci: 'A' | 'B' | 'C' | 'D';
+  pembahasan: string;
+  tingkatKesulitan: string;
+}
+
+export async function generateAIChallenge(params: {
+  subBabJudul: string;
+  mapelNama: string;
+  ringkasanMateri: string;
+}): Promise<AIChallengeQuestion[]> {
+  const res = await fetch('/api/ai/generate-challenge', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(params),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || !json.data?.soalList) {
+    throw new Error(json.error || 'Gagal membuat soal tantangan AI.');
+  }
+  return json.data.soalList as AIChallengeQuestion[];
 }

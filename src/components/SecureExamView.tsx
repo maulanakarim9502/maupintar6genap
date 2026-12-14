@@ -14,6 +14,7 @@ import {
   ShieldAlert,
   ShieldCheck,
   Shuffle,
+  Sparkles,
   Star,
   XCircle,
 } from 'lucide-react';
@@ -37,6 +38,8 @@ import {
   type GradeResult,
 } from '../utils/api';
 import { playPixelSfx } from '../utils/sound';
+import { AIExplainerModal } from './AIExplainerModal';
+import { StimulusBox } from './StimulusBox';
 
 const KEYS: ChoiceKey[] = ['A', 'B', 'C', 'D'];
 
@@ -112,6 +115,7 @@ export function SecureExamView({
   const [submitting, setSubmitting] = useState(false);
   const [gradeResult, setGradeResult] = useState<GradeResult | null>(null);
   const [completedReport, setCompletedReport] = useState<ExamReportRecord | null>(null);
+  const [selectedExplainingQ, setSelectedExplainingQ] = useState<GradeResult['details'][0] | null>(null);
 
   // Teacher unlock modal state inside locked overlay
   const [unlockPass, setUnlockPass] = useState('');
@@ -911,6 +915,7 @@ export function SecureExamView({
                     <XCircle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />
                   )}
                   <div className="min-w-0 flex-1">
+                    <StimulusBox stimulus={d.stimulus} mode="screen" />
                     <p className="text-sm font-bold">
                       {idx + 1}. {d.soal}
                     </p>
@@ -931,12 +936,36 @@ export function SecureExamView({
                     <p className="text-xs text-stone-700 dark:text-slate-300 bg-stone-100 dark:bg-slate-800 p-2.5 mt-2">
                       <strong>Pembahasan:</strong> {d.pembahasan}
                     </p>
+                    <div className="mt-2.5 flex items-center justify-between gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setSelectedExplainingQ(d)}
+                        className="btn-block bg-sky-100 hover:bg-sky-200 dark:bg-sky-950/70 text-sky-900 dark:text-sky-200 border-sky-400 px-3 py-1.5 text-xs font-bold flex items-center gap-1.5"
+                      >
+                        <Sparkles className="w-3.5 h-3.5 text-sky-600" />
+                        Bedah Soal Cerdas AI MauPintar
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
             ))}
           </div>
         </div>
+
+        {selectedExplainingQ && (
+          <AIExplainerModal
+            isOpen={Boolean(selectedExplainingQ)}
+            onClose={() => setSelectedExplainingQ(null)}
+            subBabJudul={subBab.subBabJudul}
+            soal={selectedExplainingQ.soal}
+            pilihan={selectedExplainingQ.pilihan}
+            kunci={selectedExplainingQ.kunci}
+            studentAnswer={selectedExplainingQ.studentAnswer}
+            pembahasanDasar={selectedExplainingQ.pembahasan}
+            onSpeak={onSpeak}
+          />
+        )}
       </div>
     );
   }
@@ -1148,6 +1177,8 @@ export function SecureExamView({
                     {exam.reshuffleCount > 0 && ` · Diacak #${exam.reshuffleCount}`}
                   </span>
                 </div>
+
+                <StimulusBox stimulus={currentQ.stimulus} mode="screen" />
 
                 <p className="text-base sm:text-lg font-bold leading-relaxed text-stone-900 dark:text-slate-100 mb-6">
                   {currentQ.soal}

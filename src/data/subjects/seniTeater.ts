@@ -69,6 +69,14 @@ export const MAPEL_SENI_TEATER: MapelData = {
             ],
             pesanInti: 'Olah tubuh yang lentur, vokal yang jelas, dan olah rasa yang tulus adalah modal utama bermain teater.',
           },
+          teksBacaan: {
+            judul: 'Latihan Naskah Bawang Putih dan Bawang Merah',
+            isi: [
+              'Dalam latihan drama kelas VI, Dina mendapat peran sebagai Bawang Putih yang sabar dan suka menolong, sedangkan Rina menjadi Bawang Merah yang pemarah sebagai pemicu konflik cerita. Pak Adi berperan sebagai Tetua Desa yang bijak menengahi perselisihan mereka.',
+              'Pelatih mengingatkan agar seluruh pemain berlatih senam artikulasi A-I-U-E-O dan menjaga posisi blocking supaya wajah tetap menghadap penonton saat berdialog.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis latihan drama kelas VI.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Latihan pantomin mengangkat beban', uraian: 'Siswa berakting seolah mendorong pintu macet atau menarik tali tambang hanya lewat ketegangan otot tubuh.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Dialog bertokoh nelayan dan pedagang', uraian: 'Menyesuaikan nada bicara ramah dan bahasa tubuh yang luwes sesuai profesi tokoh dalam cerita rakyat Jawa Timur.' },
@@ -154,6 +162,37 @@ export const MAPEL_SENI_TEATER: MapelData = {
               pembahasan: 'Blocking adalah tata letak posisi dan perpindahan pemain di area panggung selama pertunjukan.',
               level: 'sedang',
             },
+            {
+              soal: 'Berdasarkan teks "Latihan Naskah Bawang Putih dan Bawang Merah", watak peran Dina, Rina, dan Pak Adi secara berurutan adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Latihan Naskah Bawang Putih dan Bawang Merah',
+                paragraf: [
+                  'Dina menjadi Bawang Putih yang baik hati, Rina menjadi Bawang Merah pemicu konflik, dan Pak Adi sebagai Tetua Desa yang bijak menengahi pertengkaran.',
+                ],
+              },
+              benar: 'Protagonis, antagonis, dan tritagonis',
+              salah: ['Antagonis, tritagonis, dan figuran', 'Sutradara, penata musik, dan penonton', 'Tritagonis, protagonis, dan narator'],
+              pembahasan: 'Tokoh baik utama adalah protagonis, penentang pemicu konflik adalah antagonis, dan penengah bijak adalah tritagonis.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan tabel pilar latihan aktor di bawah ini, latihan pernapasan diafragma dan pengucapan huruf hidup A-I-U-E-O yang jernih termasuk aspek ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Tiga Pilar Latihan Pemeran',
+                kolom: ['Aspek Pemeranan', 'Fokus Latihan', 'Tujuan di Panggung'],
+                baris: [
+                  ['Olah Tubuh', 'Kelenturan, sikap jalan tokoh', 'Menunjukkan karakter fisik tokoh'],
+                  ['Olah Vokal', 'Pernapasan diafragma, A-I-U-E-O, intonasi', 'Dialog terdengar jernih dan bertenaga'],
+                  ['Olah Rasa', 'Konsentrasi, imajinasi, mimik wajah', 'Menghayati emosi watak tokoh'],
+                ],
+              },
+              benar: 'Olah vokal dan diksi',
+              salah: ['Olah tubuh', 'Tata panggung kardus', 'Olah rasa mimik diam'],
+              pembahasan: 'Sesuai tabel, pengucapan A-I-U-E-O dan proyeksi suara termasuk latihan olah vokal.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -201,6 +240,14 @@ export const MAPEL_SENI_TEATER: MapelData = {
               'Hal terpenting dalam naskah drama adalah alur yang runtut: mulai dari pengenalan tokoh (prolog), munculnya masalah hingga puncak konflik (klimaks), sampai penyelesaian dan pesan moral (epilog). Apabila ada dialog yang terlupa, teknik improvisasi menyelamatkan adegan tanpa membuat penonton bingung.',
             ],
             pesanInti: 'Persiapan naskah yang rapi, properti kreatif, dan improvisasi cerdas menjadikan pementasan teater hidup serta mendidik.',
+          },
+          teksBacaan: {
+            judul: 'Saat Properti Pohon Kardus Terjatuh di Panggung',
+            isi: [
+              'Di tengah pementasan drama Timun Mas, angin kipas aula membuat properti pohon kardus di sudut panggung terjatuh. Alih-alih panik diam, pemeran Raksasa langsung berucap spontan: "Wah, hembusan badai hutan semakin kencang!", sambil membangunkan kembali pohon kardus itu.',
+              'Di sisi panggung, sutradara mengacungkan jempol karena aksi improvisasi tersebut berhasil menyelamatkan alur cerita tanpa merusak ketegangan adegan.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis pementasan teater sekolah.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Pementasan drama perpisahan kelas 6', uraian: 'Siswa membagi tim menjadi sutradara, 5 pemeran, pembuat latar kardus, dan pemutar musik efek.' },
@@ -287,6 +334,37 @@ export const MAPEL_SENI_TEATER: MapelData = {
               salah: ['Artikulasi', 'Resonansi', 'Deklamasi'],
               pembahasan: 'Improvisasi adalah keterampilan bertindak atau berdialog spontan sesuai logika karakter dan adegan.',
               level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Saat Properti Pohon Kardus Terjatuh di Panggung", alasan sutradara mengacungkan jempol kepada pemeran Raksasa adalah karena ia ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Saat Properti Pohon Kardus Terjatuh di Panggung',
+                paragraf: [
+                  'Ketika properti pohon kardus roboh tertiup angin, pemeran Raksasa berucap spontan sesuai cerita sambil mendirikannya kembali sehingga alur drama tetap mengalir lancar.',
+                ],
+              },
+              benar: 'Melakukan improvisasi cerdas yang menjaga alur adegan tetap hidup',
+              salah: ['Membatalkan pementasan lalu keluar panggung', 'Memarahi penata panggung di hadapan penonton', 'Melupakan seluruh naskah karena tertawa keras'],
+              pembahasan: 'Aktor berimprovisasi spontan sesuai situasi tokohnya agar drama terus berjalan wajar.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel tim produksi teater di bawah ini, pihak yang bertugas mempersiapkan efek suara alam, petir, dan musik pengiring pementasan adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Pembagian Peran Tim Pementasan Teater Kelas',
+                kolom: ['Jabatan / Bagian', 'Tugas Utama Sebelum Pentas', 'Tugas Saat Pentas'],
+                baris: [
+                  ['Sutradara', 'Memilih naskah dan melatih akting', 'Memantau jalannya adegan'],
+                  ['Penata Panggung', 'Menyiapkan latar dan properti', 'Mengganti dekorasi antarbabak'],
+                  ['Penata Musik & Suara', 'Memilih efek suara alam & latar', 'Memutar efek suara tepat waktu'],
+                ],
+              },
+              benar: 'Penata musik dan suara',
+              salah: ['Pemeran figuran', 'Penonton baris depan', 'Penata rias wajah'],
+              pembahasan: 'Sesuai tabel, tugas menyiapkan dan memutar efek suara alam serta musik latar berada di bagian Penata Musik & Suara.',
+              level: 'mudah',
             },
           ],
         }),

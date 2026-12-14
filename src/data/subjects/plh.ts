@@ -70,6 +70,14 @@ export const MAPEL_PLH: MapelData = {
             ],
             pesanInti: 'Memilah sampah sejak dari sumber dan membawa wadah guna ulang mencegah pencemaran tanah, sungai, serta selokan kota.',
           },
+          teksBacaan: {
+            judul: 'Aksi Bank Sampah dan Biopori di Sekolah Adiwiyata Porong',
+            isi: [
+              'Setiap Jumat pagi, kader lingkungan kelas VI menimbang setoran botol plastik bersih dan kardus lipat dari tiap kelas di Bank Sampah sekolah. Sebelum disetor, botol dikosongkan dan tutupnya dipilah agar mudah didaur ulang.',
+              'Sementara itu, regu kebun memasukkan daun mangga gugur ke delapan lubang biopori di taman sekolah supaya halaman tidak tergenang saat hujan deras sekaligus menghasilkan kompos subur.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis program Adiwiyata Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Membawa tumbler dan kotak bekal guna ulang', uraian: 'Mengurangi puluhan kemasan plastik dan sedotan sekali pakai setiap pekan sebagai wujud nyata prinsip Reduce.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Mengelola Bank Sampah & lubang resapan biopori', uraian: 'Mengisi lubang biopori halaman sekolah dengan daun gugur agar menjadi kompos sekaligus mempercepat resapan air hujan.' },
@@ -155,6 +163,37 @@ export const MAPEL_PLH: MapelData = {
               pembahasan: 'Lubang biopori meningkatkan daya serap tanah saat hujan deras sekaligus mengomposkan daun gugur.',
               level: 'sedang',
             },
+            {
+              soal: 'Berdasarkan teks "Aksi Bank Sampah dan Biopori di Sekolah Adiwiyata Porong", jenis sampah yang dimasukkan kader kebun ke dalam lubang biopori adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Aksi Bank Sampah dan Biopori di Sekolah Adiwiyata Porong',
+                paragraf: [
+                  'Botol plastik bersih disetor ke Bank Sampah, sedangkan daun mangga gugur dimasukkan ke lubang biopori di taman sekolah.',
+                ],
+              },
+              benar: 'Daun mangga gugur (sampah organik)',
+              salah: ['Botol plastik minuman', 'Baterai jam dinding bekas', 'Pecahan kaca jendela'],
+              pembahasan: 'Lubang biopori diisi sampah organik seperti dedaunan gugur yang mudah terurai menjadi kompos.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel pemilahan sampah di bawah ini, pasangan jenis sampah dan warna wadah Adiwiyata yang tepat adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Panduan Pemilahan Sampah Sekolah Adiwiyata',
+                kolom: ['Jenis Sampah', 'Warna Wadah', 'Cara Pengolahan'],
+                baris: [
+                  ['Organik (daun, sisa buah)', 'Hijau', 'Komposter atau lubang biopori'],
+                  ['Anorganik (botol PET, kardus)', 'Kuning', 'Bank Sampah atau daur ulang'],
+                  ['Limbah B3 (baterai, pecahan kaca)', 'Merah', 'Kumpulkan terpisah ke pengelola berizin'],
+                ],
+              },
+              benar: 'Sampah organik ke wadah hijau, anorganik ke kuning, dan limbah B3 ke merah',
+              salah: ['Baterai bekas ke wadah hijau untuk kompos', 'Daun kering ke wadah merah sebagai limbah beracun', 'Botol plastik ke wadah merah untuk dibakar'],
+              pembahasan: 'Sesuai tabel: hijau untuk organik, kuning untuk anorganik bersih, dan merah untuk limbah B3.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -202,6 +241,14 @@ export const MAPEL_PLH: MapelData = {
               'Selain menjaga pesisir, konservasi dimulai dari ruang kelas masing-masing: mematikan keran air wudu rapat-rapat setelah selesai, mematikan kipas angin serta lampu kelas saat cahaya matahari sudah cukup terang, dan menanam tanaman pelindung di sekitar pagar sekolah.',
             ],
             pesanInti: 'Menjaga alam pesisir dengan menanam mangrove serta menghemat air dan listrik merupakan tanggung jawab bersama warga Jawa Timur.',
+          },
+          teksBacaan: {
+            judul: 'Kunjungan Edukasi Mangrove Pesisir Tlocor Sidoarjo',
+            isi: [
+              'Siswa kelas VI mengikuti wisata edukasi menanam bibit mangrove di kawasan pesisir Tlocor, Jabon, Sidoarjo. Pemandu menunjukkan akar tunjang pohon bakau yang kokoh menahan hantaman gelombang air laut agar tambak warga tidak terkena abrasi.',
+              'Selain itu, di sela akar mangrove terlihat banyak kepiting bakau dan anak ikan bandeng berlindung. Siswa sadar bahwa menjaga kelestarian mangrove berarti ikut menjaga ekonomi petambak pesisir Sidoarjo.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis lingkungan pesisir Kabupaten Sidoarjo.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Ekosistem mangrove kawasan Tlocor & Sedati', uraian: 'Akar mangrove menjadi tempat hidup kepiting bakau, udang, dan ikan kecil sebelum berpindah ke tambak warga.' },
@@ -286,6 +333,37 @@ export const MAPEL_PLH: MapelData = {
               benar: 'Memastikan semua keran air tertutup rapat serta sakelar lampu dan kipas dalam posisi mati',
               salah: ['Membiarkan kipas angin berputar semalaman agar kelas dingin', 'Membuka keran toilet terus-menerus supaya lantai basah', 'Menyalakan semua lampu meski matahari masih terik'],
               pembahasan: 'Memastikan seluruh keran tertutup dan listrik mati saat ruang tak terpakai merupakan langkah konkret konservasi energi.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Kunjungan Edukasi Mangrove Pesisir Tlocor Sidoarjo", dua manfaat langsung hutan bakau yang diamati siswa adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Kunjungan Edukasi Mangrove Pesisir Tlocor Sidoarjo',
+                paragraf: [
+                  'Akar tunjang bakau menahan hantaman gelombang agar tambak tidak abrasi, serta menjadi tempat berlindung kepiting dan anak ikan.',
+                ],
+              },
+              benar: 'Menahan abrasi gelombang laut serta menjadi habitat perlindungan kepiting dan anak ikan',
+              salah: ['Menghasilkan batu bara dan menaikkan gelombang pasang', 'Menyumbat aliran sungai agar tambak kekeringan', 'Menjadikan air sumur warga semakin asin'],
+              pembahasan: 'Akar bakau melindungi tambak dari abrasi sekaligus menjadi tempat asuhan biota laut muda.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel aksi konservasi di bawah ini, langkah paling tepat menghemat energi listrik kelas pada siang hari cerah adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Aksi Konservasi di Sekolah dan Pesisir',
+                kolom: ['Bidang Konservasi', 'Masalah Lingkungan', 'Solusi Nyata Pelajar'],
+                baris: [
+                  ['Air Bersih', 'Keran bocor & boros air', 'Tutup keran rapat, buat biopori'],
+                  ['Energi Listrik', 'Lampu & kipas menyala di ruang kosong', 'Matikan sakelar saat kosong, buka tirai jendela siang'],
+                  ['Pesisir & Tambak', 'Abrasi garis pantai', 'Tanam dan rawat mangrove tanpa buang sampah ke sungai'],
+                ],
+              },
+              benar: 'Membuka tirai jendela memanfaatkan cahaya matahari dan mematikan lampu saat kelas kosong',
+              salah: ['Menutup rapat jendela lalu menyalakan seluruh lampu ruangan', 'Menghidupkan kipas angin sepanjang jam istirahat kosong', 'Membuang sampah plastik ke sungai agar cepat hanyut ke laut'],
+              pembahasan: 'Sesuai tabel, pencahayaan alami siang hari dan mematikan sakelar saat ruang kosong menghemat energi listrik.',
               level: 'mudah',
             },
           ],

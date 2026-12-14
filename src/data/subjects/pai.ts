@@ -74,6 +74,14 @@ export const MAPEL_PAI: MapelData = {
             ],
             pesanInti: 'Bertasbihlah kepada Allah, jaga kebersihan hati, dirikan salat, dan ingat bahwa akhirat lebih kekal.',
           },
+          teksBacaan: {
+            judul: 'Tadarus Tartil Surah Al-A’la Menjelang Ujian di Porong',
+            isi: [
+              'Setiap pagi sebelum bel masuk berbunyi, siswa kelas VI di sebuah SD di Kecamatan Porong berkumpul di musala sekolah untuk bertadarus Juz Amma. Hari itu, mereka membaca Surah Al-A’la secara bergantian di bawah bimbingan Pak Guru.',
+              'Pak Guru mengingatkan agar lafal "sabbihisma rabbikal-a’la" dibaca tartil dengan panjang mad yang tepat dan pantulan huruf qalqalah yang jelas. Beliau juga berpesan bahwa orang yang beruntung bukan hanya yang mendapat nilai tinggi, melainkan mereka yang membersihkan hati dari sifat sombong, rajin berzikir, dan menjaga salat lima waktu.',
+            ],
+            sumber: 'Teks bacaan materi PAI Kelas VI berbasis kegiatan sekolah di Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Mengaji bersama keluarga', uraian: 'Membaca Q.S. Al-A\'la setiap selesai salat Magrib bersama orang tua dengan tartil.' },
             { konteks: 'Sekolah', judul: 'Tadarus pagi di kelas', uraian: 'Siswa kelas 6 SDN di Porong membiasakan tadarus Q.S. Al-A\'la sebelum pelajaran dimulai.' },
@@ -161,6 +169,49 @@ export const MAPEL_PAI: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Tadarus Tartil Surah Al-A’la Menjelang Ujian di Porong", ciri orang yang beruntung menurut pesan Pak Guru adalah orang yang ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Tadarus Tartil Surah Al-A’la Menjelang Ujian di Porong',
+                paragraf: [
+                  'Orang yang beruntung bukan hanya yang mendapat nilai tinggi, melainkan mereka yang membersihkan hati dari sifat sombong, rajin berzikir, dan menjaga salat lima waktu.',
+                ],
+              },
+              benar: 'Membersihkan hati, rajin berzikir, dan menjaga salat lima waktu',
+              salah: ['Hanya berfokus mencari nilai tertinggi tanpa salat', 'Membanggakan hafalan di depan orang banyak', 'Menghindari teman yang belum lancar membaca'],
+              pembahasan: 'Sesuai Q.S. Al-A\'la ayat 14–15, orang beruntung adalah orang yang menyucikan diri, mengingat Allah (berzikir), dan mendirikan salat.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel identitas Q.S. Al-A’la di atas! Dua nabi yang menerima suhuf (lembaran wahyu) terdahulu sebagaimana disebut pada ayat 18–19 adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Ringkasan Hukum Tajwid & Identitas Q.S. Al-A\'la',
+                kolom: ['Aspek', 'Penjelasan Singkat', 'Contoh / Keterangan'],
+                baris: [
+                  ['Nomor Surah & Ayat', 'Surah ke-87, terdiri atas 19 ayat', 'Berada di Juz 30 (Juz Amma)'],
+                  ['Suhuf Terdahulu', 'Ajaran ini juga ada di suhuf nabi terdahulu', 'Nabi Ibrahim a.s. dan Nabi Musa a.s.'],
+                ],
+              },
+              benar: 'Nabi Ibrahim a.s. dan Nabi Musa a.s.',
+              salah: ['Nabi Adam a.s. dan Nabi Nuh a.s.', 'Nabi Daud a.s. dan Nabi Sulaiman a.s.', 'Nabi Isa a.s. dan Nabi Yahya a.s.'],
+              pembahasan: 'Ayat 19 menegaskan "Suhufi Ibrahima wa Musa" (lembaran-lembaran suhuf Nabi Ibrahim dan Nabi Musa).',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan diagram skematik huruf tajwid qalqalah di atas! Huruf yang dibaca memantul jelas saat berharakat sukun pada lafal "sabbihisma rabbikal-a’la" dan ayat-ayat Al-A\'la lainnya berjumlah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Skematik Tajwid Qalqalah',
+                svgKind: 'tajwid',
+                keterangan: 'Diagram visual kelompok huruf qalqalah yang dibaca memantul saat berharakat sukun.',
+              },
+              benar: '5 huruf (ba, jim, dal, tha, qaf)',
+              salah: ['3 huruf (alif, wawu, ya)', '4 huruf (nun, mim, lam, ra)', '6 huruf (fa, kaf, ta, tsa, sin, syin)'],
+              pembahasan: 'Huruf qalqalah ada 5 yang disingkat "ba-ju-di-tho-qo".',
+              level: 'sedang',
+            },
             {
               soal: 'Surah Al-A\'la merupakan surah yang ke-... dalam susunan mushaf Al-Qur\'an.',
               benar: '87',
@@ -253,6 +304,14 @@ export const MAPEL_PAI: MapelData = {
             ],
             pesanInti: 'Tawakal bukanlah bermalas-malasan; tawakal adalah berserah diri setelah ikhtiar maksimal dan doa tulus.',
           },
+          teksBacaan: {
+            judul: 'Ikhtiar dan Tawakal di Tambak Pesisir Porong',
+            isi: [
+              'Fahmi menemani ayahnya memeriksa tambak bandeng di pesisir Porong setelah hujan lebat mengguyur Sidoarjo. Saluran air sempat tersumbat lumpur sehingga ayah Fahmi segera membersihkan pintu air agar ikan bandeng tidak kekurangan oksigen.',
+              'Setelah semua pintu air bersih dan benih ikan diberi pakan, ayah Fahmi mengajak Fahmi berdoa bersama di saung tambak. Ayah menjelaskan bahwa membersihkan tambak adalah ikhtiar manusia, sedangkan hasil panen adalah takdir muallaq yang diputuskan oleh Allah Swt. Sikap seorang mukmin adalah berusaha sekuat tenaga, lalu berserah diri dengan tawakal.',
+            ],
+            sumber: 'Teks bacaan materi PAI Kelas VI berkonteks lokal Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Belajar sebelum ujian (Takdir Muallaq)', uraian: 'Siswa yang rajin membaca dan berlatih soal akan meningkat nilainya atas izin Allah.' },
             { konteks: 'Sekolah', judul: 'Menerima hasil lomba dengan lapang dada', uraian: 'Saat belum menang lomba cerdas cermat, tetap sabar dan berlatih lagi tanpa putus asa.' },
@@ -323,6 +382,49 @@ export const MAPEL_PAI: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Ikhtiar dan Tawakal di Tambak Pesisir Porong", tindakan ayah Fahmi membersihkan pintu air tambak dan memberi pakan ikan merupakan contoh ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Ikhtiar dan Tawakal di Tambak Pesisir Porong',
+                paragraf: [
+                  'Ayah menjelaskan bahwa membersihkan tambak adalah ikhtiar manusia, sedangkan hasil panen adalah takdir muallaq yang diputuskan oleh Allah Swt. Sikap seorang mukmin adalah berusaha sekuat tenaga, lalu berserah diri dengan tawakal.',
+                ],
+              },
+              benar: 'Ikhtiar manusia dalam meraih takdir muallaq',
+              salah: ['Pasrah tanpa melakukan tindakan apa pun', 'Menentang takdir mubram yang sudah pasti', 'Perbuatan riya di hadapan tetangga'],
+              pembahasan: 'Usaha nyata membersihkan tambak dan memberi pakan adalah wujud ikhtiar untuk meraih takdir muallaq.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel perbandingan takdir di atas, contoh takdir mubram yang bersifat mutlak dan tidak dapat diubah oleh usaha manusia adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Takdir Mubram dan Takdir Muallaq',
+                kolom: ['Jenis Takdir', 'Sifat Ketetapan', 'Contoh Nyata'],
+                baris: [
+                  ['Takdir Mubram', 'Mutlak, tidak dapat diubah usaha manusia', 'Ajal/kematian, hari kiamat, orang tua kandung'],
+                  ['Takdir Muallaq', 'Berkaitan dengan ikhtiar dan doa manusia', 'Kepandaian, kesehatan, prestasi belajar, rezeki'],
+                ],
+              },
+              benar: 'Ajal/kematian, hari kiamat, dan orang tua kandung',
+              salah: ['Kepandaian dan nilai ujian sekolah', 'Kesehatan tubuh dan kesembuhan penyakit', 'Kekayaan rezeki dan keberhasilan panen'],
+              pembahasan: 'Ajal, hari kiamat, dan nasab orang tua kandung adalah takdir mubram yang pasti dan tidak bisa diubah.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan gambar ilustrasi tambak di atas! Perilaku petani tambak yang bekerja tekun lalu berserah diri kepada Allah Swt. mencerminkan keterpaduan antara ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Tambak Pesisir Sidoarjo',
+                gambarFile: GENERATED_IMAGES.tambakSidoarjo,
+                keterangan: 'Aktivitas petani tambak Sidoarjo merawat lingkungan tambak dengan tekun.',
+              },
+              benar: 'Ikhtiar maksimal dan tawakal kepada Allah Swt.',
+              salah: ['Berpangku tangan dan berharap keajaiban', 'Menyombongkan kekuatan diri sendiri', 'Berputus asa karena cuaca hujan lebat'],
+              pembahasan: 'Mukmin sejati memadukan ikhtiar maksimal dengan tawakal dan doa kepada Allah Swt.',
+              level: 'sedang',
+            },
             {
               soal: 'Iman kepada qada dan qadar termasuk rukun iman yang ke-....',
               benar: 'enam',
@@ -408,6 +510,14 @@ export const MAPEL_PAI: MapelData = {
             ],
             pesanInti: 'Kebersihan sebagian dari iman; menjaga lingkungan adalah wujud syukur kita kepada Allah Swt.',
           },
+          teksBacaan: {
+            judul: 'Aksi Bersih Sungai Porong dan Penghijauan Sekolah',
+            isi: [
+              'Memasuki musim penghujan, siswa kelas VI bersama guru PAI mengadakan aksi peduli lingkungan di sekitar sekolah dekat tanggul Sungai Porong. Mereka menanam bibit pohon peneduh dan memasang tempat sampah terpilah.',
+              'Guru PAI menjelaskan bahwa menjaga kebersihan dan kelestarian alam merupakan wujud pelaksanaan tugas manusia sebagai khalifah di bumi. Membuang sampah sembarangan dan boros air wudu termasuk perbuatan merusak (fasad) dan berlebih-lebihan (israf) yang dilarang keras dalam Islam.',
+            ],
+            sumber: 'Teks bacaan materi PAI Kelas VI berkonteks lokal Sungai Porong.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Hemat air saat berwudu', uraian: 'Membuka keran secukupnya saat berwudu dan mematikan lampu kamar ketika siang hari.' },
             { konteks: 'Sekolah', judul: 'Piket kelas dan memilah sampah', uraian: 'Memisahkan sampah organik (daun, sisa makanan) dan anorganik (plastik, kertas).' },
@@ -477,6 +587,49 @@ export const MAPEL_PAI: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Aksi Bersih Sungai Porong dan Penghijauan Sekolah", tugas mulia manusia di muka bumi menurut ajaran Islam adalah sebagai ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Aksi Bersih Sungai Porong dan Penghijauan Sekolah',
+                paragraf: [
+                  'Menjaga kebersihan dan kelestarian alam merupakan wujud pelaksanaan tugas manusia sebagai khalifah di bumi. Membuang sampah sembarangan dan boros air wudu termasuk perbuatan merusak (fasad) dan berlebih-lebihan (israf) yang dilarang keras dalam Islam.',
+                ],
+              },
+              benar: 'Khalifah yang memakmurkan dan merawat bumi',
+              salah: ['Penguasa yang boleh mengeksploitasi alam sesuka hati', 'Penonton yang acuh terhadap sampah sungai', 'Penebang pohon liar demi keuntungan pribadi'],
+              pembahasan: 'Manusia diciptakan sebagai khalifah di bumi untuk memelihara dan memakmurkan alam.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel contoh perilaku peduli lingkungan di atas, sikap terpuji yang harus dibiasakan dalam penggunaan air dan sungai adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Contoh Perilaku Peduli vs Merusak Lingkungan',
+                kolom: ['Bidang', 'Perilaku Peduli (Terpuji)', 'Perilaku Merusak (Tercela)'],
+                baris: [
+                  ['Air & Sungai', 'Hemat air wudu, menjaga Sungai Porong bersih', 'Membuang sampah dan limbah ke sungai'],
+                  ['Sampah', 'Memilah organik & anorganik, membawa tumbler', 'Membakar plastik sembarangan'],
+                ],
+              },
+              benar: 'Hemat air wudu dan menjaga Sungai Porong tetap bersih',
+              salah: ['Membuang sampah plastik ke aliran sungai', 'Membuka keran wudu selebar-lebarnya', 'Mencuci motor tepat di bibir sungai'],
+              pembahasan: 'Perilaku terpuji pada air dan sungai adalah hemat menggunakan air wudu dan menjaga kebersihan sungai.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan gambar ilustrasi kegiatan peduli lingkungan di atas! Manfaat menanam pohon dan merawat taman sekolah secara bergotong royong adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Siswa Peduli Lingkungan',
+                gambarFile: GENERATED_IMAGES.gotongRoyong,
+                keterangan: 'Siswa bergotong royong menanam pohon dan menjaga kebersihan lingkungan.',
+              },
+              benar: 'Menciptakan udara bersih dan bernilai sedekah jariyah',
+              salah: ['Membuat halaman sekolah semakin sempit', 'Menambah beban tugas siswa saat istirahat', 'Mengotori seragam sekolah tanpa manfaat'],
+              pembahasan: 'Menanam pohon menghasilkan udara segar dan bernilai pahala sedekah jariyah sebagaimana sabda Nabi saw.',
+              level: 'sedang',
+            },
             {
               soal: 'Dalam prinsip 3R, membawa botol minum sendiri (tumbler) ke sekolah untuk mengurangi sampah botol plastik disebut ....',
               benar: 'Reduce',
@@ -555,6 +708,14 @@ export const MAPEL_PAI: MapelData = {
             ],
             pesanInti: 'Puasa sunah melatih kejujuran, empati kepada kaum dhuafa, dan pengendalian amarah.',
           },
+          teksBacaan: {
+            judul: 'Semangat Menjalankan Puasa Sunah di Hari Senin',
+            isi: [
+              'Setiap Senin pagi, suasana kelas VI terasa berbeda karena banyak siswa yang menjalankan ibadah puasa sunah Senin. Walaupun berpuasa, mereka tetap bersemangat mengikuti pelajaran dan tidak bermalas-malasan.',
+              'Saat jam istirahat, siswa yang tidak berpuasa tetap menghormati teman-temannya yang berpuasa dengan tidak makan di depan mereka. Guru menjelaskan bahwa puasa sunah melatih kejujuran, menyehatkan pencernaan, dan melatih empati kepada kaum dhuafa.',
+            ],
+            sumber: 'Teks bacaan materi PAI Kelas VI tentang pembiasaan ibadah sunah.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Sahur puasa Senin-Kamis', uraian: 'Keluarga bangun sebelum Subuh untuk makan sahur bersama sebelum puasa hari Senin.' },
             { konteks: 'Sekolah', judul: 'Menahan amarah saat berpuasa', uraian: 'Tetap berkata sopan dan tidak jajan di kantin saat menjalankan puasa sunah di sekolah.' },
@@ -626,6 +787,37 @@ export const MAPEL_PAI: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Semangat Menjalankan Puasa Sunah di Hari Senin", manfaat penting menjalankan puasa sunah bagi pembinaan karakter siswa adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Semangat Menjalankan Puasa Sunah di Hari Senin',
+                paragraf: [
+                  'Guru menjelaskan bahwa puasa sunah melatih kejujuran, menyehatkan pencernaan, dan melatih empati kepada kaum dhuafa.',
+                ],
+              },
+              benar: 'Melatih kejujuran, menyehatkan tubuh, dan memupuk empati',
+              salah: ['Memamerkan ketaatan kepada teman-teman kelas', 'Menghindari tugas piket kebersihan di sekolah', 'Meminta dispensasi untuk tidur sepanjang hari'],
+              pembahasan: 'Puasa sunah menanamkan kejujuran batin, menjaga kesehatan pencernaan, dan melatih rasa iba pada fakir miskin.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel daftar puasa sunah di atas, puasa sunah yang memiliki keutamaan menghapus dosa setahun yang lalu dan dilaksanakan pada 10 Muharam adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Daftar Puasa Sunah dan Waktu Pelaksanaannya',
+                kolom: ['Nama Puasa Sunah', 'Waktu Pelaksanaan', 'Keutamaan Singkat'],
+                baris: [
+                  ['Puasa Syawal', '6 hari di bulan Syawal', 'Seperti pahala puasa setahun'],
+                  ['Puasa Asyura', '10 Muharam (disertai 9 Muharam)', 'Menghapus dosa setahun yang lalu'],
+                  ['Ayyamul Bidh', '13, 14, 15 setiap bulan Hijriah', 'Puasa sepanjang tahun jika rutin'],
+                ],
+              },
+              benar: 'Puasa Asyura (10 Muharam)',
+              salah: ['Puasa Syawal', 'Puasa Ayyamul Bidh', 'Puasa Daud'],
+              pembahasan: 'Puasa Asyura dilaksanakan pada 10 Muharam dan menghapus dosa setahun yang lalu.',
+              level: 'mudah',
+            },
             {
               soal: 'Puasa sunah yang dilaksanakan pada tanggal 9 Zulhijah bagi umat Islam yang tidak menunaikan ibadah haji adalah puasa ....',
               benar: 'Arafah',
@@ -711,6 +903,14 @@ export const MAPEL_PAI: MapelData = {
             ],
             pesanInti: 'Harta dan ilmu menjadi berkah abadi apabila digunakan untuk membantu sesama dan menjaga ajaran agama.',
           },
+          teksBacaan: {
+            judul: 'Kisah Wakaf Sumur Raumah dan Mushaf Al-Qur’an',
+            isi: [
+              'Di perpustakaan sekolah, siswa menyimak kisah Khalifah Utsman bin Affan r.a. yang membeli Sumur Raumah dari seorang pedagang Yahudi di Madinah seharga ribuan dirham lalu mewakafkannya secara cuma-cuma untuk seluruh warga.',
+              'Selain kedermawanannya, Khalifah Utsman dikenang abadi karena jasanya menyatukan bacaan umat Islam melalui penulisan Mushaf Utsmani. Sementara Khalifah Ali bin Abi Thalib r.a. melengkapinya dengan memerintahkan penyusunan kaidah ilmu Nahwu agar generasi setelahnya mudah memahami Al-Qur’an.',
+            ],
+            sumber: 'Teks bacaan materi PAI Kelas VI tentang Khulafaur Rasyidin.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Hidup sederhana dan jujur', uraian: 'Tidak boros dan selalu berkata jujur kepada orang tua meneladani kesederhanaan Ali bin Abi Thalib.' },
             { konteks: 'Sekolah', judul: 'Berbagi alat tulis dan giat menuntut ilmu', uraian: 'Meminjamkan pensil kepada teman (dermawan) dan rajin membaca buku di perpustakaan (cinta ilmu).' },
@@ -781,6 +981,36 @@ export const MAPEL_PAI: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Kisah Wakaf Sumur Raumah dan Mushaf Al-Qur’an", jasa mulia Khalifah Utsman bin Affan r.a. yang dirasakan manfaatnya oleh seluruh umat Islam hingga kini adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Kisah Wakaf Sumur Raumah dan Mushaf Al-Qur’an',
+                paragraf: [
+                  'Khalifah Utsman dikenang abadi karena jasanya menyatukan bacaan umat Islam melalui penulisan Mushaf Utsmani. Sementara Khalifah Ali bin Abi Thalib r.a. melengkapinya dengan memerintahkan penyusunan kaidah ilmu Nahwu.',
+                ],
+              },
+              benar: 'Menyatukan dan menyeragamkan tulisan Mushaf Al-Qur’an (Mushaf Utsmani)',
+              salah: ['Membangun benteng pertahanan perang di sekeliling Madinah', 'Menyusun kalender Masehi standar internasional', 'Menetapkan mata uang emas pertama di dunia'],
+              pembahasan: 'Penyeragaman Mushaf Utsmani memastikan keseragaman bacaan dan tulisan Al-Qur’an bagi seluruh umat Islam.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel perbandingan jasa khalifah di atas, bidang penting yang dibenahi oleh Khalifah Ali bin Abi Thalib r.a. demi menjaga kefasihan umat membaca Al-Qur’an adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Jasa Utsman bin Affan r.a. dan Ali bin Abi Thalib r.a.',
+                kolom: ['Aspek', 'Utsman bin Affan r.a.', 'Ali bin Abi Thalib r.a.'],
+                baris: [
+                  ['Gelar Terkenal', 'Dzunnurain (Pemilik Dua Cahaya)', 'Babul \'Ilmi / Asadullah'],
+                  ['Jasa Utama', 'Mushaf Utsmani, armada laut, wakaf sumur', 'Ilmu Nahwu (tata bahasa Arab), Baitul Mal, Kufah'],
+                ],
+              },
+              benar: 'Penyusunan ilmu Nahwu (tata bahasa Arab) dan Baitul Mal',
+              salah: ['Pembentukan armada angkatan laut pertama', 'Pembelian Sumur Raumah untuk warga Madinah', 'Pencetakan kamus bahasa Latin modern'],
+              pembahasan: 'Ali bin Abi Thalib r.a. memerintahkan penyusunan ilmu Nahwu serta menertibkan Baitul Mal dan pemerintahan.',
+              level: 'mudah',
+            },
             {
               soal: 'Gelar "Dzunnurain" yang artinya pemilik dua cahaya diberikan kepada Khalifah ....',
               benar: 'Utsman bin Affan r.a.',

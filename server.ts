@@ -252,6 +252,7 @@ app.post('/api/exam/grade', (req, res) => {
     return {
       id: q.id,
       soal: q.soal,
+      stimulus: q.stimulus,
       pilihan: q.pilihan,
       studentAnswer,
       kunci: q.kunci,
@@ -361,6 +362,224 @@ app.post('/api/proctor/analyze', async (req, res) => {
     const message = err instanceof Error ? err.message : 'Gagal menghubungi layanan Gemini AI.';
     console.error('Proctor analyze error:', message);
     res.status(502).json({ error: `Analisis AI sementara gagal: ${message}` });
+  }
+});
+
+// --- GEMINI AI TUTOR (Kak MauPintar - Gaya Ruangguru & Zenius) ---
+app.post('/api/ai/ask-tutor', async (req, res) => {
+  const ai = getGeminiClient();
+  if (!ai) {
+    res.status(503).json({
+      error: 'GEMINI_API_KEY belum tersedia di server. Tambahkan melalui Settings → Secrets untuk mengaktifkan Kak MauPintar AI.',
+    });
+    return;
+  }
+
+  const {
+    subBabJudul = '',
+    mapelNama = '',
+    babJudul = '',
+    mode = 'tanya',
+    pertanyaan = '',
+    ringkasanMateri = '',
+  } = req.body || {};
+
+  try {
+    const response = await ai.models.generateContent({
+      model: 'gemini-4-hydrogen',
+      contents: `Mapel: ${mapelNama}
+Bab: ${babJudul} - ${subBabJudul}
+Mode: ${mode}
+Pertanyaan Siswa: "${pertanyaan || 'Jelaskan konsep inti bab ini dengan trik cepat!'}"
+Konteks Materi Singkat:
+${String(ringkasanMateri).slice(0, 1500)}`,
+      config: {
+        thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+        systemInstruction:
+          'Kamu adalah Kak MauPintar, tutor dan pemandu belajar bimbel MauPintar untuk siswa kelas 6 SD/MI di Porong, Sidoarjo. Gaya komunikasimu seperti pengajar Ruangguru dan Zenius: ramah, to-the-point, cerdas, tidak bertele-tele, kaya analogi sederhana dan mnemonik/jembatan keledai untuk membantu menghafal. Selipkan sentuhan konteks daerah Porong / Sidoarjo / Jawa Timur yang relevan. Format jawaban berupa JSON terstruktur.',
+        responseMimeType: 'application/json',
+        responseSchema: {
+          type: Type.OBJECT,
+          properties: {
+            sapaan: {
+              type: Type.STRING,
+              description: 'Sapaan ceria dan singkat khas bimbel (1 kalimat)',
+            },
+            intiJawaban: {
+              type: Type.STRING,
+              description: 'Penjelasan to-the-point konsep inti materi yang ditanyakan (2-3 paragraf ringkas)',
+            },
+            trikHafal: {
+              type: Type.STRING,
+              description: 'Jembatan keledai / rumus cepat / mnemonik kreatif untuk mengingat materi ini',
+            },
+            contohSidoarjo: {
+              type: Type.STRING,
+              description: 'Contoh nyata di kehidupan sehari-hari (relevan dengan siswa di Sidoarjo/Porong)',
+            },
+            tipsUjian: {
+              type: Type.STRING,
+              description: 'Poin penting yang sering keluar di ujian sekolah / seleksi SMP',
+            },
+          },
+          required: ['sapaan', 'intiJawaban', 'trikHafal', 'contohSidoarjo', 'tipsUjian'],
+        },
+      },
+    });
+
+    const parsed = JSON.parse((response.text ?? '{}').trim());
+    res.json({
+      ok: true,
+      data: parsed,
+      source: 'gemini',
+    });
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : 'Gagal menghubungi Kak MauPintar AI.';
+    console.error('Ask tutor error:', message);
+    res.status(502).json({ error: `Kak MauPintar sedang istirahat sejenak: ${message}` });
+  }
+});
+
+// --- GEMINI AI QUESTION EXPLAINER (Bedah Soal Cerdas & Analisis Pengecoh) ---
+app.post('/api/ai/explain-question', async (req, res) => {
+  const ai = getGeminiClient();
+  if (!ai) {
+    res.status(503).json({
+      error: 'GEMINI_API_KEY belum tersedia di server. Tambahkan melalui Settings → Secrets untuk bedah soal AI.',
+    });
+    return;
+  }
+
+  const {
+    subBabJudul = '',
+    soal = '',
+    pilihan = {},
+    kunci = '',
+    studentAnswer = null,
+    pembahasanDasar = '',
+  } = req.body || {};
+
+  try {
+    const response = await ai.models.generateContent({
+      model: 'gemini-4-hydrogen',
+      contents: `Sub Bab: ${subBabJudul}
+Soal: ${soal}
+Pilihan Jawaban: ${JSON.stringify(pilihan)}
+Kunci Jawaban Benar: ${kunci} (${pilihan[kunci] || ''})
+Jawaban Siswa: ${studentAnswer ? `${studentAnswer} (${pilihan[studentAnswer] || ''})` : 'Tidak dijawab'}
+Pembahasan Awal: ${pembahasanDasar}`,
+      config: {
+        thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+        systemInstruction:
+          'Kamu adalah Guru Bedah Soal AI MauPintar untuk siswa kelas 6 SD. Berikan analisis edukatif: 1) Kenapa kunci jawaban itu benar (langkah logika step-by-step), 2) Analisis mengapa pilihan salah lainnya adalah jebakan (distractor), 3) Trik kilat cara membedakan atau rumus jitu, 4) Kalimat penyemangat singkat. Gunakan bahasa Indonesia to-the-point dan mudah dipahami anak usia 11-12 tahun.',
+        responseMimeType: 'application/json',
+        responseSchema: {
+          type: Type.OBJECT,
+          properties: {
+            analisisKunci: {
+              type: Type.STRING,
+              description: 'Langkah logika kenapa kunci jawaban itu benar',
+            },
+            analisisPengecoh: {
+              type: Type.STRING,
+              description: 'Mengapa opsi yang dipilih siswa atau opsi lain adalah jebakan yang mengecoh',
+            },
+            trikCepat: {
+              type: Type.STRING,
+              description: 'Trik kilat atau kata kunci pembeda agar tidak salah lagi di ujian',
+            },
+            kataPenyemangat: {
+              type: Type.STRING,
+              description: 'Satu kalimat penyemangat ramah untuk siswa',
+            },
+          },
+          required: ['analisisKunci', 'analisisPengecoh', 'trikCepat', 'kataPenyemangat'],
+        },
+      },
+    });
+
+    const parsed = JSON.parse((response.text ?? '{}').trim());
+    res.json({
+      ok: true,
+      data: parsed,
+      source: 'gemini',
+    });
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : 'Gagal membedah soal dengan AI.';
+    console.error('Explain question error:', message);
+    res.status(502).json({ error: `Bedah soal AI sementara tidak tersedia: ${message}` });
+  }
+});
+
+// --- GEMINI AI CHALLENGE GENERATOR (3 Soal Tantangan HOTS Adaptif) ---
+app.post('/api/ai/generate-challenge', async (req, res) => {
+  const ai = getGeminiClient();
+  if (!ai) {
+    res.status(503).json({
+      error: 'GEMINI_API_KEY belum tersedia di server.',
+    });
+    return;
+  }
+
+  const { subBabJudul = '', ringkasanMateri = '', mapelNama = '' } = req.body || {};
+
+  try {
+    const response = await ai.models.generateContent({
+      model: 'gemini-4-hydrogen',
+      contents: `Buatkan 3 soal tantangan HOTS pilihan ganda (4 opsi: A, B, C, D) kelas 6 SD untuk:
+Mata Pelajaran: ${mapelNama}
+Materi: ${subBabJudul}
+Rangkuman: ${String(ringkasanMateri).slice(0, 1200)}
+Sertakan stimulus teks bacaan pendek atau data tabel sederhana yang kontekstual.`,
+      config: {
+        thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+        systemInstruction:
+          'Kamu adalah pembuat soal olimpiade dan asesmen standar kelas 6 SD. Buat 3 soal pilihan ganda berkualitas tinggi dengan stimulus bacaan/tabel, 4 opsi (A, B, C, D), kunci jawaban yang pasti, dan pembahasan mendalam.',
+        responseMimeType: 'application/json',
+        responseSchema: {
+          type: Type.OBJECT,
+          properties: {
+            soalList: {
+              type: Type.ARRAY,
+              items: {
+                type: Type.OBJECT,
+                properties: {
+                  id: { type: Type.STRING },
+                  stimulus: { type: Type.STRING, description: 'Teks bacaan pendek atau narasi soal' },
+                  pertanyaan: { type: Type.STRING },
+                  pilihan: {
+                    type: Type.OBJECT,
+                    properties: {
+                      A: { type: Type.STRING },
+                      B: { type: Type.STRING },
+                      C: { type: Type.STRING },
+                      D: { type: Type.STRING },
+                    },
+                    required: ['A', 'B', 'C', 'D'],
+                  },
+                  kunci: { type: Type.STRING, description: 'A, B, C, atau D' },
+                  pembahasan: { type: Type.STRING },
+                  tingkatKesulitan: { type: Type.STRING, description: 'Sedang atau HOTS' },
+                },
+                required: ['id', 'pertanyaan', 'pilihan', 'kunci', 'pembahasan', 'tingkatKesulitan'],
+              },
+            },
+          },
+          required: ['soalList'],
+        },
+      },
+    });
+
+    const parsed = JSON.parse((response.text ?? '{}').trim());
+    res.json({
+      ok: true,
+      data: parsed,
+      source: 'gemini',
+    });
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : 'Gagal membuat tantangan AI.';
+    console.error('Generate challenge error:', message);
+    res.status(502).json({ error: `Tantangan AI sementara tidak tersedia: ${message}` });
   }
 });
 

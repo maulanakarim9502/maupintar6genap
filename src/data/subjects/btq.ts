@@ -63,13 +63,21 @@ export const MAPEL_BTQ: MapelData = {
             definisi: 'Khat Naskhi adalah gaya tulisan Arab standar yang paling jelas dan mudah dibaca—digunakan pada mushaf Al-Qur’an cetak—sedangkan kaidah huruf sambung mengatur perubahan bentuk huruf di posisi awal, tengah, akhir, atau terpisah.',
             penekanan: 'Enam huruf hijaiyah hanya mau disambung dari arah kanan dan tidak bisa disambung ke huruf sebelah kirinya: Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), dan Wawu (و).',
           },
-          artikel: {
-            judul: 'Artikel SIBER: Rahasia Tulisan Arab Rapi Ala Mushaf Al-Qur’an',
+            artikel: {
+            judul: 'Artikel SIBER: Trik Hafal Cepat 6 Huruf Pemutus & Rahasia Khat Naskhi',
             isi: [
-              'Banyak pelajar kelas 6 sudah lancar mengeja huruf hijaiyah, tetapi masih sering ragu ketika diminta menulis ayat pendek secara imla (dikte) dari kanan ke kiri. Kesalahan tersering adalah memaksakan huruf Dal (د), Ra (ر), atau Wawu (و) bersambung ke huruf di sebelah kirinya, serta salah meletakkan mangkuk huruf Nun (ن) dan Sin (س) di atas garis.',
-              'Dengan gaya Khat Naskhi, setiap huruf memiliki letak proporsional terhadap garis dasar buku tulis: huruf seperti ا، ب، ت، ف duduk di atas garis, sedangkan bagian lengkung bawah huruf ر، ز، ن، ص، ع، ق، م، و turun sedikit ke bawah garis. Jika menulis teratur dari kanan ke kiri lalu membubuhkan titik dan harakat di akhir kata, tulisan akan tampak bersih dan mudah dibaca.',
+              'Ingat rumus cepat ala Ruangguru supaya tidak salah sambung lagi! Dari 28 huruf hijaiyah pokok, ada 6 huruf yang TIDAK BISA menyambung ke huruf sebelah kiri—hafalkan dengan singkatan "A-D-DZ-R-Z-W" (ا د ذ ر ز و). Begitu bertemu keenam huruf ini, langsung putus sambungannya dan mulai huruf berikutnya agak berjarak.',
+              'Kedua, patuhi letak garis buku tulis dalam Khat Naskhi: huruf ا، ب، ت، ف duduk rata di atas garis, sedangkan lengkung bawah huruf ر، ز، ن، ص، ق، م، و turun sedikit di bawah garis. Tulis badan huruf dari kanan ke kiri lebih dulu, baru lengkapi titik dan harakat di akhir agar tulisan bersih dan bebas salah eja.',
             ],
-            pesanInti: 'Kuasai enam huruf pemutus kiri (ا د ذ ر ز و) dan patuhi garis dasar Khat Naskhi agar penulisan ayat Al-Qur’an bebas dari salah sambung.',
+            pesanInti: 'Hafalkan 6 pemutus kiri (ا د ذ ر ز و) dan patuhi garis dasar Khat Naskhi agar penulisan ayat Al-Qur’an rapi dan akurat.',
+          },
+          teksBacaan: {
+            judul: 'Latihan Imla Surah Al-‘Alaq di TPQ Porong',
+            isi: [
+              'Usai salat Asar berjemaah, siswa kelas VI berlatih imla (dikte Arab) menulis kata "رَسُوْلٌ" dan "مَدْرَسَةٌ" di buku bergaris. Ustaz Hasan mengingatkan agar tulisan selalu dimulai dari sisi kanan ke kiri.',
+              'Ketika memeriksa hasil kerja Rendi, terlihat huruf ر pada "رَسُوْلٌ" serta huruf د dan ر pada "مَدْرَسَةٌ" diputus rapi dari huruf sesudahnya, sementara huruf م menyambung ke د lalu س menyambung ke ة dengan letak titik dan harakat lengkap.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis pembelajaran BTQ TPQ/SD.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Latihan imla menulis Surah Al-‘Alaq ayat 1', uraian: 'Siswa menuliskan اِقْرَأْ بِاسْمِ رَبِّكَ dengan memperhatikan huruf ر dan ا yang tidak menyambung ke kiri.' },
@@ -156,6 +164,36 @@ export const MAPEL_BTQ: MapelData = {
               pembahasan: 'Huruf م menyambung ke د, lalu د dan ر memutus sambungan ke kiri, sedangkan س menyambung ke ة menghasilkan مَدْرَسَةٌ.',
               level: 'sedang',
             },
+            {
+              soal: 'Berdasarkan teks "Latihan Imla Surah Al-‘Alaq di TPQ Porong", dua huruf yang memutus sambungan ke sebelah kirinya pada kata "مَدْرَسَةٌ" adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Latihan Imla Surah Al-‘Alaq di TPQ Porong',
+                paragraf: [
+                  'Siswa berlatih menulis kata رَسُوْلٌ dan مَدْرَسَةٌ dari kanan ke kiri dengan memperhatikan pemutusan sambungan kiri.',
+                ],
+              },
+              benar: 'د (Dal) dan ر (Ra)',
+              salah: ['م (Mim) dan س (Sin)', 'س (Sin) dan ة (Ta’ Marbuthah)', 'م (Mim) dan ن (Nun)'],
+              pembahasan: 'Pada kata مَدْرَسَةٌ, huruf د dan ر termasuk enam huruf pemutus kiri sehingga tidak menyambung ke huruf setelahnya.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel kelompok huruf hijaiyah di bawah ini, aturan penyambungan huruf "ب، س، م، ن" adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Kelompok Huruf Hijaiyah Saat Disambung',
+                kolom: ['Kelompok Huruf', 'Anggota Huruf', 'Aturan Penyambungan'],
+                baris: [
+                  ['Sambung Kanan & Kiri (22 Huruf)', 'ب ت ث ج ح خ س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ ي', 'Berubah bentuk di awal, tengah, dan akhir'],
+                  ['Hanya Sambung Kanan (6 Huruf)', 'ا ، د ، ذ ، ر ، ز ، و', 'Menyambung ke kanan, terputus ke kiri'],
+                ],
+              },
+              benar: 'Dapat disambung dari sebelah kanan maupun sebelah kiri',
+              salah: ['Hanya dapat disambung dari sebelah kanan saja', 'Selalu berdiri terpisah di semua posisi kata', 'Hanya boleh muncul di akhir kata benda'],
+              pembahasan: 'Huruf ب، س، م، ن termasuk kelompok 22 huruf yang dapat menyambung ke kanan dan kiri.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -203,6 +241,14 @@ export const MAPEL_BTQ: MapelData = {
               'Di samping Mad, terdapat beberapa bacaan Gharib terkenal dalam riwayat Hafs yang perlu diketahui siswa BTQ: Saktah (berhenti sejenak sekitar dua ketukan tanpa mengambil napas, seperti di Q.S. Al-Kahfi: 1–2), Imalah (memiringkan bunyi fathah ke kasrah menjadi "e" pada kata مَجْر۪هَا di Q.S. Hud: 41), dan Isymam (memonyongkan dua bibir di tengah dengung pada kata لَا تَأْمَنَّا di Q.S. Yusuf: 11).',
             ],
             pesanInti: 'Ketelitian membaca Mad Far’i, tanda waqaf, dan bacaan Gharib menunjukkan adab tartil sesuai tuntunan talaqqi guru mengaji.',
+          },
+          teksBacaan: {
+            judul: 'Tadarus Tartil Juz Amma Bersama Ustadzah',
+            isi: [
+              'Pada sesi setoran BTQ hari Rabu, Alya membaca Surah Al-Fatihah di hadapan Ustadzah. Saat sampai pada kata "وَلَا الضَّالِّينَ", Ustadzah mengingatkan agar mad sebelum tasydid dibaca panjang penuh 6 harakat (Mad Lazim Mutsaqqal Kilmi).',
+              'Setelah itu Alya melanjutkan Surah Al-Muthaffifin ayat 14 dan berhenti sejenak dua ketukan tanpa menarik napas pada lafal "كَلَّا بَلْ ۜ رَانَ" sesuai hukum bacaan Gharib Saktah.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis talaqqi BTQ SD/MI.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Menerapkan Mad ‘Aridh Lissukun saat tadarus', uraian: 'Membaca ujung ayat "رَبِّ الْعَالَمِينَ" panjang 2, 4, atau 6 harakat secara konsisten setiap wakaf akhir ayat.' },
@@ -291,6 +337,50 @@ export const MAPEL_BTQ: MapelData = {
               salah: ['Dhabhan dengan dengung panjang', 'Dhabha mati mendadak 1 harakat', 'Dhabhiin panjang 6 harakat'],
               pembahasan: 'Mad Iwadh mengganti tanwin fathah di akhir kalimat menjadi bacaan mad 2 harakat saat waqaf.',
               level: 'sedang',
+            },
+            {
+              soal: 'Perhatikan diagram kaidah tajwid di atas! Apabila di mushaf Al-Qur’an ditemukan tanda waqaf huruf mim kecil (م), aturan membacanya adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Kaidah Mad & Waqaf',
+                svgKind: 'tajwid',
+                keterangan: 'Ringkasan visual aturan panjang bacaan Mad dan tanda berhenti Waqaf.',
+              },
+              benar: 'Harus berhenti (Waqaf Lazim) agar makna ayat tetap tepat',
+              salah: ['Dilarang berhenti di tengah bacaan', 'Wajib memantulkan huruf terakhir 6 harakat', 'Menukar fathah menjadi bunyi miring e'],
+              pembahasan: 'Tanda mim kecil (م) adalah Waqaf Lazim yang mewajibkan pembaca berhenti sejenak demi menjaga makna ayat.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Tadarus Tartil Juz Amma Bersama Ustadzah", cara membaca lafal "كَلَّا بَلْ ۜ رَانَ" yang benar adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Tadarus Tartil Juz Amma Bersama Ustadzah',
+                paragraf: [
+                  'Alya membaca Surah Al-Muthaffifin ayat 14 dan berhenti sejenak dua ketukan tanpa menarik napas pada lafal "كَلَّا بَلْ ۜ رَانَ" sesuai hukum bacaan Gharib Saktah.',
+                ],
+              },
+              benar: 'Berhenti sejenak sekitar dua ketukan tanpa mengambil napas baru lalu melanjutkan bacaan',
+              salah: ['Berhenti lama lalu menarik napas dalam-dalam', 'Menyambung bacaan cepat tanpa jeda sama sekali', 'Memanjangkan huruf lam menjadi 6 harakat'],
+              pembahasan: 'Saktah berarti diam sejenak tanpa mengambil napas sebelum melanjutkan kata berikutnya.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel hukum Mad Far’i dan Gharib di bawah ini, bacaan khusus yang hanya muncul pada kata "مَجْر۪هَا" di Q.S. Hud: 41 dengan memiringkan fathah menjadi bunyi "e" adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Ringkasan Mad Far’i dan Bacaan Gharib',
+                kolom: ['Nama Hukum', 'Penyebab / Ciri', 'Panjang / Cara Baca'],
+                baris: [
+                  ['Mad ‘Aridh Lissukun', 'Mad sebelum huruf waqaf akhir', '2, 4, atau 6 harakat'],
+                  ['Saktah (Gharib)', 'Bertanda س kecil di atas kata', 'Berhenti 2 ketukan tanpa napas'],
+                  ['Imalah (Gharib)', 'Tanda khusus pada مَجْر۪هَا', 'Fathah dimiringkan menjadi "majreha"'],
+                ],
+              },
+              benar: 'Imalah',
+              salah: ['Saktah', 'Mad Iwadh', 'Mad Badal'],
+              pembahasan: 'Sesuai tabel, bacaan Imalah memiringkan bunyi fathah ke kasrah menjadi "majreha".',
+              level: 'mudah',
             },
           ],
         }),

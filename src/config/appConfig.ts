@@ -15,6 +15,12 @@ export const GENERATED_IMAGES = {
   senamLantai: '/src/assets/images/ilustrasi_senam_lantai_1797123593274.jpg',
   kriyaDaurUlang: '/src/assets/images/ilustrasi_kriya_daur_ulang_1797123593837.jpg',
   literasiDigital: '/src/assets/images/ilustrasi_literasi_digital_1797123593425.jpg',
+  candiPari: '/src/assets/images/candi_pari_sidoarjo_1797157745846.jpg',
+  rangkaianListrik: '/src/assets/images/rangkaian_listrik_ipa_1797157745740.jpg',
+  petaIndonesia: '/src/assets/images/peta_indonesia_provinsi_1797157747652.jpg',
+  jaringJaringKubus: '/src/assets/images/jaring_jaring_kubus_1797157746673.jpg',
+  budayaBatikRemo: '/src/assets/images/budaya_batik_remo_1797157748119.jpg',
+  profesiCitaCita: '/src/assets/images/profesi_cita_cita_1797157747388.jpg',
 } as const;
 
 export const STORAGE_KEYS = {

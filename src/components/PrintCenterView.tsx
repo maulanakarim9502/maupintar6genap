@@ -6,6 +6,7 @@ import type { ChoiceKey, ExamReportRecord, SubBabData } from '../types/curriculu
 import { fetchTeacherKeys } from '../utils/api';
 import { stopMauPintarVoice } from '../utils/sound';
 import { SchematicDiagram } from './SchematicDiagram';
+import { StimulusBox } from './StimulusBox';
 
 type PrintKind = 'paket-hafalan' | 'materi' | 'pilgan' | 'uraian' | 'laporan-ujian';
 
@@ -517,7 +518,7 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                           <img
                             src={g.file}
                             alt={g.alt}
-                            style={{ maxWidth: '72%', maxHeight: '62mm', objectFit: 'contain', margin: '0 auto', border: '1px solid #000' }}
+                            style={{ maxWidth: '56%', maxHeight: '44mm', objectFit: 'contain', margin: '0 auto', border: '1px solid #000' }}
                           />
                         ) : (
                           <SchematicDiagram kind={g.svgKind} />
@@ -604,6 +605,7 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                     <div style={{ marginTop: '6pt' }}>
                       {sub.pilgan.map((q, qi) => (
                         <div key={q.id} className="print-keep" style={{ marginBottom: '7pt' }}>
+                          {q.stimulus && <StimulusBox stimulus={q.stimulus} mode="print" />}
                           <p style={{ marginBottom: '2pt' }}>
                             <strong>{qi + 1}.</strong> {q.soal}
                           </p>

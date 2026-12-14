@@ -414,6 +414,69 @@ export function SchematicDiagram({ kind }: Props) {
     );
   }
 
+  if (kind === 'rangkaian-listrik') {
+    return (
+      <svg viewBox="0 0 560 175" className="w-full max-w-[520px] mx-auto bg-white rounded border border-stone-300" role="img" aria-label="Perbandingan rangkaian listrik seri dan paralel">
+        <text x="280" y="18" textAnchor="middle" fontSize="11.5" fontWeight="bold" fill="#0f172a">Perbandingan Rangkaian Listrik Seri &amp; Paralel</text>
+        {/* Seri */}
+        <g transform="translate(20,30)">
+          <rect x="0" y="0" width="245" height="128" fill="#fffbeb" stroke="#92400e" strokeWidth="1.5" />
+          <rect x="30" y="34" width="185" height="58" fill="none" stroke="#1c1917" strokeWidth="2.2" />
+          <rect x="106" y="82" width="32" height="18" fill="#1e293b" stroke="#0f172a" strokeWidth="1" />
+          <text x="122" y="94" textAnchor="middle" fontSize="9" fontWeight="bold" fill="#fde047">Baterai</text>
+          <circle cx="80" cy="34" r="11" fill="#fef08a" stroke="#a16207" strokeWidth="2" />
+          <text x="80" y="37" textAnchor="middle" fontSize="9" fontWeight="bold" fill="#713f12">L1</text>
+          <circle cx="165" cy="34" r="11" fill="#fef08a" stroke="#a16207" strokeWidth="2" />
+          <text x="165" y="37" textAnchor="middle" fontSize="9" fontWeight="bold" fill="#713f12">L2</text>
+          <text x="122" y="116" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#92400e">1. Seri (1 jalur · L1 padam → L2 padam)</text>
+        </g>
+        {/* Paralel */}
+        <g transform="translate(290,30)">
+          <rect x="0" y="0" width="250" height="128" fill="#f0fdf4" stroke="#166534" strokeWidth="1.5" />
+          <rect x="35" y="24" width="180" height="70" fill="none" stroke="#1c1917" strokeWidth="2.2" />
+          <line x1="35" y1="58" x2="215" y2="58" stroke="#1c1917" strokeWidth="2.2" />
+          <rect x="108" y="84" width="34" height="18" fill="#1e293b" stroke="#0f172a" strokeWidth="1" />
+          <text x="125" y="96" textAnchor="middle" fontSize="9" fontWeight="bold" fill="#fde047">Baterai</text>
+          <circle cx="125" cy="24" r="10.5" fill="#fef08a" stroke="#15803d" strokeWidth="2" />
+          <text x="125" y="27.5" textAnchor="middle" fontSize="9" fontWeight="bold" fill="#14532d">L1</text>
+          <circle cx="125" cy="58" r="10.5" fill="#fef08a" stroke="#15803d" strokeWidth="2" />
+          <text x="125" y="61.5" textAnchor="middle" fontSize="9" fontWeight="bold" fill="#14532d">L2</text>
+          <text x="125" y="116" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#166534">2. Paralel (bercabang · menyala sama terang)</text>
+        </g>
+      </svg>
+    );
+  }
+
+  if (kind === 'simetri-data') {
+    return (
+      <svg viewBox="0 0 560 165" className="w-full max-w-[520px] mx-auto bg-white rounded border border-stone-300" role="img" aria-label="Bangun ruang tabung kerucut dan ringkasan mean median modus">
+        <text x="280" y="18" textAnchor="middle" fontSize="11.5" fontWeight="bold" fill="#0f172a">Bangun Ruang Lengkung (Tabung &amp; Kerucut) &amp; Ukuran Pemusatan Data</text>
+        {/* Tabung */}
+        <g transform="translate(30,32)">
+          <ellipse cx="45" cy="22" rx="28" ry="10" fill="#bae6fd" stroke="#0369a1" strokeWidth="2" />
+          <line x1="17" y1="22" x2="17" y2="85" stroke="#0369a1" strokeWidth="2" />
+          <line x1="73" y1="22" x2="73" y2="85" stroke="#0369a1" strokeWidth="2" />
+          <ellipse cx="45" cy="85" rx="28" ry="10" fill="#7dd3fc" stroke="#0369a1" strokeWidth="2" />
+          <text x="45" y="114" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0f172a">Tabung (3 sisi)</text>
+        </g>
+        {/* Kerucut */}
+        <g transform="translate(150,32)">
+          <polygon points="45,12 17,85 73,85" fill="#fde68a" stroke="#b45309" strokeWidth="2" />
+          <ellipse cx="45" cy="85" rx="28" ry="9" fill="#fcd34d" stroke="#b45309" strokeWidth="2" />
+          <text x="45" y="114" textAnchor="middle" fontSize="10" fontWeight="bold" fill="#0f172a">Kerucut (2 sisi)</text>
+        </g>
+        {/* Mean Median Modus Box */}
+        <g transform="translate(275,34)">
+          <rect x="0" y="0" width="265" height="106" rx="4" fill="#f8fafc" stroke="#334155" strokeWidth="1.5" />
+          <text x="14" y="24" fontSize="11" fontWeight="bold" fill="#0f172a">• Mean (Rata-rata) = Jumlah Data ÷ Banyak Data</text>
+          <text x="14" y="48" fontSize="11" fontWeight="bold" fill="#0369a1">• Median = Nilai Tengah (data harus diurutkan!)</text>
+          <text x="14" y="72" fontSize="11" fontWeight="bold" fill="#15803d">• Modus = Data Paling Sering Muncul</text>
+          <text x="14" y="94" fontSize="9.5" fill="#475569">Contoh [6, 7, 7, 8, 9]: Modus = 7, Median = 7, Mean = 7,4</text>
+        </g>
+      </svg>
+    );
+  }
+
   // kebugaran default
   return (
     <div className="bg-white border border-stone-300 rounded p-4 text-stone-900">

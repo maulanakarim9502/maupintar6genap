@@ -7,6 +7,7 @@ import {
   Lock,
   Printer,
   ShieldAlert,
+  Sparkles,
   Volume2,
 } from 'lucide-react';
 import suaraData from '../data/suara.json';
@@ -18,6 +19,7 @@ import type {
   MapelData,
 } from '../types/curriculum';
 import { fetchTeacherKeys } from '../utils/api';
+import { AITutorModal } from './AITutorModal';
 import { SchematicDiagram } from './SchematicDiagram';
 import { SecureExamView } from './SecureExamView';
 
@@ -68,6 +70,7 @@ export function ChapterView({
   >({});
   const [loadingKeys, setLoadingKeys] = useState(false);
   const [readDone, setReadDone] = useState(false);
+  const [isAITutorOpen, setIsAITutorOpen] = useState(false);
 
   const sub = bab.subBab.find((s) => s.id === activeSubId) || bab.subBab[0];
 
@@ -242,6 +245,15 @@ export function ChapterView({
           >
             <ShieldAlert className="w-4 h-4" />
             Ujian PG Aman (20)
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setIsAITutorOpen(true)}
+            className="btn-block bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-stone-950 px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-sm whitespace-nowrap sm:ml-auto"
+          >
+            <Sparkles className="w-4 h-4 text-stone-950" />
+            Tanya Kak MauPintar AI
           </button>
         </div>
       </div>
@@ -455,7 +467,7 @@ export function ChapterView({
                       src={g.file}
                       alt={g.alt}
                       referrerPolicy="no-referrer"
-                      className="max-h-72 mx-auto object-contain bg-white border border-stone-300"
+                      className="max-h-56 max-w-md w-full mx-auto object-contain bg-white border border-stone-300"
                     />
                   ) : (
                     <SchematicDiagram kind={g.svgKind} />
@@ -496,6 +508,31 @@ export function ChapterView({
                   </tbody>
                 </table>
               </div>
+            </div>
+
+            {/* Banner Tanya Kak MauPintar AI (Gaya Ruangguru) */}
+            <div className="border-2 border-dashed border-amber-500 bg-amber-50/70 dark:bg-amber-950/25 p-4 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 bg-amber-400 text-stone-950 font-pixel flex items-center justify-center border-2 border-stone-900 shrink-0">
+                  <Sparkles className="w-5 h-5" />
+                </div>
+                <div>
+                  <h4 className="text-xs sm:text-sm font-bold text-stone-900 dark:text-white">
+                    Mau Trik Cepat Hafal atau Contoh Nyata Sidoarjo?
+                  </h4>
+                  <p className="text-xs text-stone-600 dark:text-slate-400">
+                    Tanya Kak MauPintar AI (gaya Ruangguru &amp; Zenius) untuk penjelasan to the point + kuis tantangan adaptif!
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setIsAITutorOpen(true)}
+                className="btn-block bg-amber-500 hover:bg-amber-600 text-stone-950 px-3.5 py-2 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap"
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                Buka Pemandu AI
+              </button>
             </div>
 
             {/* KOTAK HAFALKAN (WAJIB) */}
@@ -675,6 +712,14 @@ export function ChapterView({
           onSpeak={onSpeak}
         />
       )}
+
+      {/* GEMINI AI TUTOR MODAL */}
+      <AITutorModal
+        subBab={sub}
+        isOpen={isAITutorOpen}
+        onClose={() => setIsAITutorOpen(false)}
+        onSpeak={onSpeak}
+      />
     </div>
   );
 }

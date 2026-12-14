@@ -130,6 +130,24 @@ export default function App() {
     localStorage.setItem(STORAGE_KEYS.settings, JSON.stringify(settings));
   }, [settings]);
 
+  // Strict lock on Print Mode outside authenticated teacher print screen
+  useEffect(() => {
+    const onGlobalKeyDown = (e: KeyboardEvent) => {
+      if (activeExam) return;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'p') {
+        if (!(screen === 'cetak' && isTeacherAuth)) {
+          e.preventDefault();
+          requestTeacherAuth(() => {
+            setPrintInitialSubId(undefined);
+            setScreen('cetak');
+          }, 'Pusat Cetak A4 Terkunci Sandi Guru');
+        }
+      }
+    };
+    window.addEventListener('keydown', onGlobalKeyDown);
+    return () => window.removeEventListener('keydown', onGlobalKeyDown);
+  }, [activeExam, isTeacherAuth, screen]);
+
   // If there is an unfinished/locked exam saved in localStorage, force student back immediately!
   useEffect(() => {
     if (activeExam) {
@@ -407,8 +425,18 @@ export default function App() {
         </header>
       )}
 
+      {/* Print Guard Banner (only visible if someone tries browser print outside authenticated Cetak Guru) */}
+      {!(screen === 'cetak' && isTeacherAuth) && (
+        <div className="print-guard-only p-8 text-center border-2 border-black m-8">
+          <h1 className="text-lg font-bold">Mode Cetak A4 Terkunci Sandi Guru</h1>
+          <p className="mt-2 text-sm">
+            Silakan masuk melalui menu Cetak atau Mode Guru menggunakan kata sandi guru untuk mencetak modul, soal, maupun kunci jawaban.
+          </p>
+        </div>
+      )}
+
       {/* Main Content Container */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+      <main className={`flex-1 max-w-6xl w-full mx-auto px-4 py-6 ${screen === 'cetak' && isTeacherAuth ? '' : 'no-print'}`}>
         {/* HOME SCREEN */}
         {screen === 'home' && (
           <div className="space-y-8 pb-20">
@@ -947,11 +975,12 @@ export default function App() {
                 Ilustrasi tematik ramah anak dibuat dengan model gambar Gemini Nano Banana pada waktu pengembangan (tidak memanggil API gambar saat dipakai siswa). Untuk akurasi tinggi pada topik Matematika (kubus/balok, peta berpetak, peluang), Tajwid huruf Arab, Aksara Jawa, dan urutan 8 planet, aplikasi menggunakan diagram skematik SVG/HTML presisi.
               </p>
               <ul className="list-disc pl-5 text-xs space-y-1 text-stone-600 dark:text-slate-300">
-                <li><strong>ilustrasi_energi_terbarukan</strong> — Status cek: <strong>OK</strong>.</li>
-                <li><strong>ilustrasi_gotong_royong</strong> — Status cek: <strong>OK</strong>.</li>
-                <li><strong>ilustrasi_tambak_sidoarjo</strong> — Status cek: <strong>OK</strong>.</li>
+                <li><strong>Energi Terbarukan, Gotong Royong, Tambak Sidoarjo, Candi Pari Porong, Rangkaian Listrik, Jaring-Jaring Kubus, Budaya Batik-Tari Remo, Profesi Cita-Cita</strong> — Status cek: <strong>OK</strong>.</li>
                 <li>
-                  <strong>ilustrasi_tata_surya</strong> — Status cek: <strong className="text-amber-700 dark:text-amber-300">Perlu cek guru</strong> (orbit luar menggambar 2 planet duplikat; didampingi diagram SVG akurat tepat 8 planet).
+                  <strong>Ilustrasi Tata Surya</strong> — Status cek: <strong className="text-amber-700 dark:text-amber-300">Perlu cek guru</strong> (orbit luar menggambar planet duplikat; didampingi diagram SVG akurat tepat 8 planet).
+                </li>
+                <li>
+                  <strong>Peta Provinsi Indonesia</strong> — Status cek: <strong className="text-amber-700 dark:text-amber-300">Perlu cek guru</strong> (gambar pulau besar akurat, namun ada label laut kecil yang salah eja; guru fokuskan pengamatan pada 5 pulau utama &amp; letak ibu kota provinsi).
                 </li>
               </ul>
             </div>

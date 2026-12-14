@@ -70,6 +70,14 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
             ],
             pesanInti: 'Tauhid melalui kalimat Tahlil dan Asmaul Husna melahirkan hati yang tenang, jujur, bebas dari takhayul, dan bermanfaat bagi sesama.',
           },
+          teksBacaan: {
+            judul: 'Zikir Tahlil Bersama dan Penguatan Tauhid di Porong',
+            isi: [
+              'Usai salat Duha berjemaah di madrasah, siswa kelas VI melafalkan zikir kalimat Tahlil "Laa ilaaha illallah" dengan khusyuk. Ustaz Fuad menjelaskan bahwa kalimat Tahlil menanamkan ketenangan hati dan membersihkan akidah dari perbuatan syirik.',
+              'Beliau juga mengajarkan makna Asmaul Husna Al-Wahid, Al-Ahad, dan Ash-Shamad. Siswa diajak untuk selalu bergantung dan memohon kemudahan belajar hanya kepada Allah Swt., bukan mengandalkan jimat atau ramalan yang menyesatkan.',
+            ],
+            sumber: 'Teks bacaan Akidah Akhlak MI Kelas VI tentang tauhid dan zikir.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Membiasakan zikir Tahlil selesai salat', uraian: 'Mengucapkan Laa ilaaha illallah dengan khusyuk setelah salat lima waktu bersama keluarga.' },
             { konteks: 'Sekolah', judul: 'Menjadi teman yang dapat diandalkan', uraian: 'Menjalankan tugas piket kelas dengan penuh amanah sebagai wujud meneladani sifat Ash-Shamad sesuai kapasitas manusia.' },
@@ -135,6 +143,36 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
           ],
           pilganKhusus: [
             {
+              soal: 'Berdasarkan teks "Zikir Tahlil Bersama dan Penguatan Tauhid di Porong", manfaat utama membiasakan zikir kalimat Tahlil bagi hati seorang muslim adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Zikir Tahlil Bersama dan Penguatan Tauhid di Porong',
+                paragraf: [
+                  'Ustaz Fuad menjelaskan bahwa kalimat Tahlil menanamkan ketenangan hati dan membersihkan akidah dari perbuatan syirik.',
+                ],
+              },
+              benar: 'Menanamkan ketenangan hati dan membersihkan akidah dari syirik',
+              salah: ['Mencari pujian dan ketenaran di hadapan warga sekolah', 'Mengabaikan ikhtiar belajar karena merasa sudah berzikir', 'Menghilangkan kewajiban mendirikan salat lima waktu'],
+              pembahasan: 'Kalimat Tahlil memurnikan ketauhidan di dalam dada dan menenteramkan jiwa dari keraguan.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel makna Asmaul Husna di atas! Sikap terpuji seorang pelajar dalam meneladani Asmaul Husna "Ash-Shamad" adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Makna Asmaul Husna dan Sikap Teladan Siswa',
+                kolom: ['Nama Asmaul Husna', 'Arti Bahasa', 'Teladan Sikap Pelajar'],
+                baris: [
+                  ['Al-Wahid', 'Maha Esa', 'Menjaga persatuan dan kesatuan antarteman'],
+                  ['Ash-Shamad', 'Maha Dibutuhkan / Tempat Bergantung', 'Rajin berdoa memohon kepada Allah dan ringan menolong teman'],
+                ],
+              },
+              benar: 'Rajin berdoa sebelum berikhtiar serta ringan membantu teman yang membutuhkan',
+              salah: ['Mengandalkan jimat pensil saat ujian sekolah', 'Hanya mau berteman dengan teman yang kaya', 'Membuat perpecahan dan mengejek teman'],
+              pembahasan: 'Meneladani Ash-Shamad diwujudkan dengan menyandarkan harapan hanya kepada Allah serta menjadi pribadi yang bermanfaat dan penolong bagi sesama.',
+              level: 'mudah',
+            },
+            {
               soal: 'Asmaul Husna yang artinya "Allah adalah tempat bergantung dan meminta segala makhluk-Nya" dan termaktub dalam Q.S. Al-Ikhlas ayat 2 adalah ....',
               benar: 'Ash-Shamad',
               salah: ['Al-Ghafur', 'Al-Muntaqim', 'Al-Qabidh'],
@@ -195,13 +233,21 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
             definisi: 'Perilaku mulia memelihara kesejahteraan hewan dan kelestarian tumbuhan sebagai amanah khalifah di bumi, diimbangi pengendalian diri untuk menjauhi sifat pemarah (ghadhab), kefasikan, dan pilih kasih.',
             penekanan: 'Orang yang kuat bukanlah yang pandai bergulat, melainkan yang sanggup menahan amarahnya ketika marah; sementara keadilan menuntut tidak bersikap pilih kasih.',
           },
-          artikel: {
-            judul: 'Artikel SIBER: Kasih Sayang pada Alam, Damai di Hati Pelajar',
+          teksBacaan: {
+            judul: 'Teladan Menyayangi Makhluk Hidup & Meredam Amarah',
             isi: [
-              'Islam mengajarkan bahwa menyayangi sesama makhluk bernilai pahala besar. Memberi minum kucing yang kehausan, menyiram tanaman di taman madrasah, dan tidak mematahkan ranting pohon sembarangan merupakan bukti syukur atas ciptaan Allah yang menjaga keseimbangan alam Sidoarjo.',
-              'Sebaliknya, sifat pemarah (ghadhab), fasik (sengaja melanggar perintah agama setelah mengetahuinya), dan pilih kasih (diskriminatif) merusak persahabatan. Ketika mulai merasa marah, tuntunan nabi mengajarkan untuk segera diam, membaca ta’awudz, duduk jika berdiri atau berbaring, lalu berwudu agar hati kembali sejuk.',
+              'Suatu siang sepulang madrasah di Porong, Farhan mendapati seekor anak kucing terjebak di selokan kering dekat pagar halaman. Tanpa ragu, Farhan mengambil kardus bekas, mengangkat kucing itu perlahan, lalu memberinya air minum dan sedikit ikan sisa makan siang di piring kecil.',
+              'Tidak lama kemudian, adiknya tidak sengaja menyenggol tumpukan buku tugas Farhan hingga basah terkena air minum. Farhan sempat merasa kesal, namun ia segera teringat nasihat gurunya: ia membaca ta’awudz, duduk sejenak, menarik napas, lalu menasihati adiknya dengan lembut agar berhati-hati.',
             ],
-            pesanInti: 'Menjaga alam dengan kasih sayang dan menjaga hati dari amarah serta pilih kasih mencerminkan kedewasaan akhlak muslim.',
+            sumber: 'Adaptasi Materi Akidah Akhlak MI Kelas VI Kemenag',
+          },
+          artikel: {
+            judul: 'Ringkasan Pintar: Kasih Sayang pada Alam & Kendali Emosi (Ghadhab)',
+            isi: [
+              'Islam mengajarkan bahwa menyayangi hewan (memberi makan, minum, tempat bersih) dan merawat tanaman bernilai pahala besar, sebagaimana kisah orang yang diampuni dosanya karena memberi minum anjing kehausan.',
+              'Sebaliknya, pemarah (ghadhab), fasik (sengaja melanggar aturan Allah), dan pilih kasih merusak persahabatan. Kunci meredam marah sesuai hadis Nabi: 1) baca ta’awudz, 2) diam, 3) ubah posisi (duduk/berbaring), 4) berwudu.',
+            ],
+            pesanInti: 'Menjaga alam dengan kasih sayang dan menahan amarah serta pilih kasih mencerminkan akhlak pelajar beriman.',
           },
           contoh: [
             { konteks: 'Rumah', judul: 'Merawat kucing dan menyiram tanaman', uraian: 'Memberi makan dan air bersih teratur kepada hewan peliharaan serta merawat tanaman pekarangan agar subur.' },
@@ -268,10 +314,47 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
           ],
           pilganKhusus: [
             {
-              soal: 'Langkah pertama yang diajarkan Rasulullah saw. apabila seseorang merasa sangat marah dalam posisi berdiri adalah ....',
-              benar: 'Membaca ta’awudz, duduk, dan menenangkan diri atau berwudu',
-              salah: ['Berteriak sekeras mungkin agar semua takut', 'Melempar barang di dekatnya sampai pecah', 'Langsung memukul teman yang berbeda pendapat'],
-              pembahasan: 'Mengubah posisi menjadi duduk, membaca ta’awudz, dan berwudu meredam luapan emosi ghadhab.',
+              soal: 'Berdasarkan kisah Farhan di atas, langkah pengendalian amarah (ghadhab) yang langsung dilakukan Farhan ketika bukunya terkena air adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Penggalan Kisah Farhan',
+                paragraf: [
+                  'Adik Farhan tidak sengaja menyenggol buku tugas hingga basah. Farhan sempat merasa kesal, namun ia segera membaca ta’awudz, duduk sejenak, menarik napas, lalu menasihati adiknya dengan lembut.',
+                ],
+              },
+              benar: 'Membaca ta’awudz, duduk untuk menenangkan diri, lalu menasihati dengan santun',
+              salah: ['Memarahi adiknya dengan suara keras agar kapok', 'Menyuruh adiknya menyalin seluruh buku saat itu juga', 'Membanting botol minum di meja belajar'],
+              pembahasan: 'Sesuai hadis Nabi, membaca ta’awudz dan mengubah posisi menjadi duduk efektif meredam luapan emosi ghadhab.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel di atas! Akhlak pengganti yang paling tepat untuk membiasakan diri menjauhi sifat "Pilih Kasih" dalam memimpin kelompok belajar adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Tabel Sikap Tercela dan Akhlak Pengganti',
+                kolom: ['Sikap Tercela', 'Dampak Buruk', 'Akhlak Pengganti'],
+                baris: [
+                  ['Pemarah (Ghadhab)', 'Memicu pertengkaran', 'Sabar, ta’awudz, berwudu'],
+                  ['Fasik', 'Sengaja melanggar perintah agama', 'Istiqamah salat & tobat'],
+                  ['Pilih Kasih', 'Memicu kecemburuan teman', 'Bersikap adil (Al-‘Adlu)'],
+                ],
+              },
+              benar: 'Bersikap adil (Al-‘Adlu) dan membagi tugas secara merata kepada semua anggota',
+              salah: ['Memberi tugas ringan hanya untuk teman akrab', 'Mengerjakan semua tugas sendirian tanpa diskusi', 'Mengeluarkan teman yang berbeda pendapat'],
+              pembahasan: 'Lawan dari pilih kasih adalah adil (Al-‘Adlu), yakni menghargai hak setiap teman secara seimbang.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Amati ilustrasi lingkungan hijau di atas! Contoh perilaku akhlak terpuji terhadap tumbuhan yang paling sesuai dengan ilustrasi adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Lingkungan Asri dan Terawat',
+                gambarFile: GENERATED_IMAGES.energiTerbarukan,
+                keterangan: 'Lingkungan bersih dan hijau mencerminkan amanah menjaga ciptaan Allah.',
+              },
+              benar: 'Menyiram tanaman taman madrasah secara teratur dan tidak mematahkan rantingnya',
+              salah: ['Memetik bunga sekolah untuk mainan lempar-lemparan', 'Membuang bungkus jajanan ke pot tanaman', 'Menginjak-injak rumput taman yang baru ditanam'],
+              pembahasan: 'Merawat dan menyiram tanaman serta tidak merusaknya merupakan wujud akhlak mulia terhadap tumbuhan.',
               level: 'mudah',
             },
             {
@@ -280,13 +363,6 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
               salah: ['Tawadhu', 'Qana’ah', 'Amanah'],
               pembahasan: 'Fasik adalah keluar dari ketaatan kepada Allah secara sadar setelah memahami syariat.',
               level: 'sedang',
-            },
-            {
-              soal: 'Sikap ketua regu piket yang hanya memberi tugas ringan kepada sahabat dekatnya dan membebankan tugas berat kepada teman lain termasuk sifat ....',
-              benar: 'Pilih kasih (tidak adil)',
-              salah: ['Dermawan', 'Tawakal', 'Istiqamah'],
-              pembahasan: 'Memperlakukan teman secara tidak seimbang karena kedekatan pribadi merupakan bentuk pilih kasih yang merusak keadilan.',
-              level: 'mudah',
             },
           ],
         }),

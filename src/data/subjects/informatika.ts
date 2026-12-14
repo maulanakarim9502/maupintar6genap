@@ -70,6 +70,14 @@ export const MAPEL_INFORMATIKA: MapelData = {
             ],
             pesanInti: 'Empat pilar berpikir komputasional membantu siswa menyelesaikan masalah besar dengan memecahnya menjadi langkah kecil yang terukur.',
           },
+          teksBacaan: {
+            judul: 'Simulasi Palang Pintu Kereta Api Porong di Scratch',
+            isi: [
+              'Kelompok koding kelas VI di Porong merancang simulasi palang pintu kereta api otomatis memakai Scratch. Pertama, mereka melakukan dekomposisi membagi proyek menjadi desain rel, sensor kereta, sirine, dan animasi palang.',
+              'Pada bagian logika, mereka memasang blok If-Else: jika sensor mendeteksi kereta mendekat, bunyikan sirine berulang (Loop) dan turunkan palang; jika rel kosong, biarkan palang tetap terbuka. Ketika awalnya palang malah naik saat kereta lewat, mereka segera melakukan debugging memperbaiki arah sudut putar.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis pembelajaran KKA Fase C.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Membuat kuis interaktif di Scratch', uraian: 'Menggunakan blok If-Else: jika jawaban benar skor tambah 10, jika salah tampilkan pesan coba lagi.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Simulasi palang pintu kereta api otomatis', uraian: 'Merancang logika: Jika sensor mendeteksi kereta mendekat, bunyikan sirine dan turunkan palang.' },
@@ -157,6 +165,33 @@ export const MAPEL_INFORMATIKA: MapelData = {
               pembahasan: 'Debugging adalah proses melacak dan memperbaiki kesalahan logika (bug) pada program.',
               level: 'sedang',
             },
+            {
+              soal: 'Perhatikan diagram alur algoritma blok di atas! Apabila nilai syarat kondisi (If) terpenuhi "BENAR" vs "SALAH", fungsi percabangan tersebut dalam program adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Alur Algoritma Blok',
+                svgKind: 'algoritma-blok',
+                keterangan: 'Alur pemrograman visual: Input, Percabangan If-Else, Perulangan Loop, dan Output.',
+              },
+              benar: 'Memilih jalur aksi berbeda bergantung pada terpenuhi atau tidaknya suatu syarat',
+              salah: ['Menghapus seluruh blok kode secara permanen', 'Mematikan layar komputer tanpa menyimpan file', 'Mengacak warna latar belakang setiap detik'],
+              pembahasan: 'Percabangan If-Else mengarahkan komputer memilih tindakan berdasarkan hasil evaluasi syarat benar atau salah.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Simulasi Palang Pintu Kereta Api Porong di Scratch", langkah siswa membagi proyek besar menjadi desain rel, sensor, sirine, dan palang merupakan penerapan pilar ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Simulasi Palang Pintu Kereta Api Porong di Scratch',
+                paragraf: [
+                  'Kelompok koding kelas VI melakukan pemecahan tugas proyek menjadi desain rel, sensor kereta, sirine, dan animasi palang sebelum menyusun blok kode.',
+                ],
+              },
+              benar: 'Dekomposisi',
+              salah: ['Phishing', 'Enkripsi', 'Halusinasi AI'],
+              pembahasan: 'Dekomposisi adalah teknik memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah ditangani.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -204,6 +239,14 @@ export const MAPEL_INFORMATIKA: MapelData = {
               'Selain bijak memakai AI, keselamatan siber juga wajib dijaga. Jangan pernah membagikan alamat rumah lengkap, kata sandi, kode OTP, atau foto kartu pelajar ke orang asing di media sosial. Selalu gunakan kata sandi kuat yang menggabungkan huruf besar, huruf kecil, angka, dan simbol.',
             ],
             pesanInti: 'Lindungi data pribadimu di dunia maya, cek fakta sebelum menyebar berita, dan gunakan AI secara jujur serta terverifikasi.',
+          },
+          teksBacaan: {
+            judul: 'Pesan Hadiah Mencurigakan di Ponsel Raka',
+            isi: [
+              'Sore hari ponsel Raka menerima pesan dari nomor asing berisi tautan klaim paket internet gratis 50 GB dengan syarat mengisi nomor HP, tanggal lahir, serta kode OTP yang masuk lewat SMS.',
+              'Teringat pelajaran literasi digital di sekolah, Raka langsung mengenali ciri penipuan phishing. Ia tidak mengklik tautan itu, tidak pernah membagikan kode OTP kepada siapa pun, dan segera menunjukkannya kepada ayah.',
+            ],
+            sumber: 'Teks bacaan SIBER literasi keamanan digital pelajar.',
           },
           contoh: [
             { konteks: 'Rumah', judul: 'Menjaga kode OTP & kata sandi', uraian: 'Menolak permintaan nomor OTP yang masuk lewat SMS dari penelepon tidak dikenal yang mengaku panitia undian.' },
@@ -289,6 +332,36 @@ export const MAPEL_INFORMATIKA: MapelData = {
               salah: ['12345678', 'password', 'ahmad2014'],
               pembahasan: 'Kata sandi kuat memadukan huruf kapital, huruf kecil, angka, serta simbol dan tidak memakai kata umum atau tanggal lahir.',
               level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Pesan Hadiah Mencurigakan di Ponsel Raka", alasan tepat Raka menolak mengisi kode OTP ke tautan asing tersebut adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Pesan Hadiah Mencurigakan di Ponsel Raka',
+                paragraf: [
+                  'Nomor asing mengirim tautan hadiah kuota gratis yang meminta pengisian data diri dan kode OTP SMS; Raka menolak mengklik dan melapor ke ayah.',
+                ],
+              },
+              benar: 'Pesan tersebut merupakan modus phishing pencurian akun dan kode OTP bersifat rahasia mutlak',
+              salah: ['Karena ponsel Raka kehabisan ruang penyimpanan', 'Karena Raka belum punya akun email kelas', 'Supaya kuota gratis bisa diberikan ke teman lain'],
+              pembahasan: 'Permintaan OTP dari tautan hadiah palsu adalah ciri khas serangan phishing.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel kebiasaan digital di bawah ini, tindakan tepat pelajar saat memakai AI untuk memahami soal Matematika sulit adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Kebiasaan Aman vs Berisiko di Ruang Digital',
+                kolom: ['Situasi Digital', 'Tindakan Aman & Etis', 'Tindakan Berisiko'],
+                baris: [
+                  ['Membuat kata sandi', 'Campuran huruf besar-kecil, angka, simbol', 'Tanggal lahir atau 123456'],
+                  ['Memakai bantuan AI belajar', 'Meminta penjelasan langkah lalu cek ke buku paket', 'Menyalin langsung jawaban ujian tanpa memahami'],
+                ],
+              },
+              benar: 'Meminta penjelasan langkah penyelesaiannya lalu memverifikasi rumus ke buku paket',
+              salah: ['Menyalin langsung seluruh teks AI saat ujian berlangsung', 'Mengirim foto identitas keluarga ke kolom chat AI publik', 'Mempercayai semua angka tanpa memeriksa ulang'],
+              pembahasan: 'Sesuai tabel, AI digunakan untuk membantu memahami langkah konsep sambil tetap mengecek buku paket.',
+              level: 'sedang',
             },
           ],
         }),

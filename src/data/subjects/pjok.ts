@@ -66,6 +66,14 @@ export const MAPEL_PJOK: MapelData = {
             ],
             pesanInti: 'Guling depan bertumpu di telapak tangan lalu tengkuk (bukan ubun-ubun); mendarat dengan lutut mengeper.',
           },
+          teksBacaan: {
+            judul: 'Latihan Pemanasan & Guling Depan Aman di Matras',
+            isi: [
+              'Sebelum pelajaran senam lantai di halaman sekolah, Pak Guru membimbing siswa kelas VI melakukan peregangan leher, bahu, dan pergelangan tangan selama 8 menit. Dua matras biru empuk digelar berjajar di tempat yang rata dan bebas benda keras.',
+              'Saat melakukan guling depan, setiap siswa diingatkan menempelkan dagu ke dada agar tengkuk—bukan ubun-ubun kepala—yang menyentuh matras terlebih dahulu. Setelah melompat ringan, kedua lutut ditekuk (mengeper) supaya mendarat aman tanpa cedera.',
+            ],
+            sumber: 'Teks bacaan orisinal aktivitas senam lantai SD.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Sikap pesawat terbang (Keseimbangan)', uraian: 'Berdiri satu kaki tumpuan kuat, merentangkan kedua tangan ke samping, lalu membungkuk sejajar kaki yang diangkat ke belakang.' },
             { konteks: 'Sekolah', judul: 'Guling depan di matras', uraian: 'Dimulai posisi jongkok/berdiri, kedua tangan selebar bahu di matras, dagu tempel dada, dorong badan berguling ke depan.' },
@@ -138,6 +146,19 @@ export const MAPEL_PJOK: MapelData = {
               level: 'mudah',
             },
             {
+              soal: 'Perhatikan ilustrasi senam lantai di atas. Fungsi utama alas matras biru empuk saat siswa berlatih guling depan dan mendarat adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Aktivitas Senam Lantai di Matras',
+                gambarFile: GENERATED_IMAGES.senamLantai,
+                keterangan: 'Siswa berlatih keseimbangan dan pendaratan aman di atas matras olahraga.',
+              },
+              benar: 'Meredam benturan tubuh sehingga mencegah cedera',
+              salah: ['Membuat lantai menjadi sangat licin', 'Menggantikan fungsi sepatu lari jarak jauh', 'Mengukur berat badan seluruh siswa'],
+              pembahasan: 'Matras busa empuk berfungsi melindungi leher, punggung, dan kaki dari benturan keras lantai.',
+              level: 'mudah',
+            },
+            {
               soal: 'Cara mendarat yang benar setelah melompat di atas matras agar lutut tidak cedera adalah ....',
               benar: 'Kedua kaki mendarat bersamaan dengan lutut ditekuk sedikit (mengeper)',
               salah: ['Kaki lurus kaku dan menapak memakai tumit dulu', 'Mendarat dengan lutut dan dada bersamaan', 'Mendarat hanya dengan satu ujung jari kaki'],
@@ -191,6 +212,14 @@ export const MAPEL_PJOK: MapelData = {
               'Setelah gerakan inti bersemangat mengikuti ketukan musik, pendinginan diperlukan agar detak jantung kembali tenang dan mencegah otot kram atau pusing mendadak.',
             ],
             pesanInti: '3 Tahap: Pemanasan → Inti → Pendinginan. 3 Unsur: Irama, Keluwesan, Kontinuitas.',
+          },
+          teksBacaan: {
+            judul: 'Senam Jumat Pagi di Lapangan Porong',
+            isi: [
+              'Setiap Jumat pagi pukul 07.00, halaman SD di Porong ramai oleh alunan musik senam kebugaran. Petugas senam dari kelas VI memandu hitungan 1 sampai 8 sambil memadukan langkah biasa, langkah rapat, dan ayunan lengan secara luwes dan terus mengalir (kontinuitas).',
+              'Setelah gerakan inti bersemangat selama 15 menit, guru mengajak siswa menarik napas dalam dan meregangkan kaki pada sesi pendinginan agar denyut jantung kembali tenang sebelum masuk kelas.',
+            ],
+            sumber: 'Teks bacaan orisinal aktivitas gerak berirama.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Senam Jumat pagi bersama', uraian: 'Seluruh siswa SDN di Porong mengikuti senam irama bersama di lapangan setiap Jumat pagi.' },
@@ -268,6 +297,23 @@ export const MAPEL_PJOK: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Perhatikan tabel macam gerak dasar senam irama di atas. Jika kamu memadukan ayunan kedua lengan ke samping kiri dan kanan mengikuti ketukan, manfaat utamanya adalah melatih ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Macam Gerak Dasar Senam Irama',
+                kolom: ['Kelompok Gerak', 'Contoh Gerakan', 'Tujuan Utama'],
+                baris: [
+                  ['Langkah Kaki', 'Langkah biasa & langkah rapat', 'Kekuatan kaki & koordinasi'],
+                  ['Ayunan Lengan', 'Ayunan 1 atau 2 lengan', 'Kelenturan bahu & tangan'],
+                  ['Pengiring', 'Musik atau hitungan 1–8', 'Kekompakan tempo'],
+                ],
+              },
+              benar: 'kelenturan bahu dan tangan',
+              salah: ['kekuatan otot rahang', 'kecepatan mengetik komputer', 'daya penglihatan jarak jauh'],
+              pembahasan: 'Sesuai tabel, ayunan lengan dalam senam irama melatih kelenturan bahu dan tangan.',
+              level: 'mudah',
+            },
+            {
               soal: 'Fungsi utama melakukan pendinginan setelah senam adalah ....',
               benar: 'Menurunkan denyut jantung dan melemaskan otot secara bertahap',
               salah: ['Menaikkan suhu tubuh setinggi-tingginya', 'Membuat otot menjadi kaku dan tegang', 'Menambah kecepatan berlari'],
@@ -313,6 +359,22 @@ export const MAPEL_PJOK: MapelData = {
             istilahUtama: 'Renang Gaya Dada (Gaya Katak)',
             definisi: 'Salah satu gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki menendang-mendorong seperti katak, dan kedua lengan membuka ke samping lalu merapat di depan dada.',
             penekanan: 'Keselamatan utama: jangan pernah berenang sendirian tanpa pengawasan guru atau orang dewasa!',
+          },
+          artikel: {
+            judul: 'Artikel Ringkas SIBER: Rahasia Pernapasan Renang Gaya Dada Tanpa Tersedak',
+            isi: [
+              'Kunci agar tidak tersedak saat belajar renang gaya dada (gaya katak) adalah membedakan jalur keluar-masuk napas! Ketika kepala diangkat di atas air saat kedua lengan membuka ke samping, HIRUP udara melalui MULUT.',
+              'Lalu ketika lengan kembali lurus ke depan dan wajah masuk ke dalam air (posisi streamline), HEMBUSKAN gelembung udara perlahan lewat hidung atau mulut di dalam air.',
+            ],
+            pesanInti: 'Gaya dada = gaya katak. Hirup napas lewat mulut di atas air; buang napas perlahan di dalam air.',
+          },
+          teksBacaan: {
+            judul: 'Latihan Meluncur di Kolam Dangkal GOR Sidoarjo',
+            isi: [
+              'Sebelum masuk ke kolam renang umum di kawasan GOR Sidoarjo, para siswa kelas VI berganti pakaian renang khusus, melakukan pemanasan agar tidak kram otot, dan membilas badan di pancuran.',
+              'Di kolam dangkal setinggi dada, siswa berlatih posisi streamline dengan papan pelampung. Guru berpesan keras agar tidak berlarian di tepi kolam yang basah dan tidak mendorong teman ke air.',
+            ],
+            sumber: 'Teks bacaan orisinal keselamatan kolam renang Sidoarjo.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Latihan meluncur dengan papan seluncur', uraian: 'Siswa berlatih gerakan kaki gaya dada di kolam dangkal sambil memegang pelampung papan.' },
@@ -391,6 +453,23 @@ export const MAPEL_PJOK: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Perhatikan tabel teknik dasar renang gaya dada di atas. Posisi badan yang benar saat meluncur di air agar hambatan air kecil disebut ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Teknik Dasar Renang Gaya Dada',
+                kolom: ['Komponen', 'Gerakan yang Benar'],
+                baris: [
+                  ['Posisi Badan', 'Telungkup lurus sejajar permukaan air (streamline)'],
+                  ['Gerakan Kaki', 'Tarik → buka → tendang/dorong → rapatkan'],
+                  ['Pernapasan', 'Hirup lewat mulut di atas air, buang di dalam air'],
+                ],
+              },
+              benar: 'telungkup lurus sejajar permukaan air (streamline)',
+              salah: ['telentang sambil menekuk punggung ke atas', 'berdiri tegak dengan tangan di pinggang', 'duduk bersila di dasar kolam'],
+              pembahasan: 'Sesuai tabel, posisi telungkup lurus sejajar permukaan air (streamline) memperkecil hambatan air.',
+              level: 'mudah',
+            },
+            {
               soal: 'Larangan berlarian di tepi kolam renang bertujuan untuk mencegah ....',
               benar: 'terpeleset dan jatuh cedera karena lantai licin',
               salah: ['air kolam menjadi keruh', 'baju renang cepat kering', 'sepatu menjadi kotor'],
@@ -436,6 +515,22 @@ export const MAPEL_PJOK: MapelData = {
             istilahUtama: 'Kebugaran Jasmani',
             definisi: 'Kemampuan tubuh untuk melakukan aktivitas sehari-hari secara efektif tanpa mengalami kelelahan yang berlebihan dan masih memiliki cadangan tenaga.',
             penekanan: 'Kebugaran jasmani dibangun dari olahraga teratur, makanan bergizi seimbang, cukup minum air putih, dan tidur 8–9 jam sehari.',
+          },
+          artikel: {
+            judul: 'Artikel Ringkas SIBER: Trik Hafal Komponen Kebugaran Jasmani & Hitung Nadi',
+            isi: [
+              'Hafalkan pasangannya ala Zenius/Ruangguru: Jogging/sepeda = Daya Tahan; Push-up = Kekuatan lengan; Sit-up = Kekuatan perut; Mencium lutut = Kelenturan; Shuttle run/zig-zag = Kelincahan!',
+              'Untuk cek denyut nadi, gunakan ujung jari telunjuk dan jari tengah di pergelangan tangan (bukan ibu jari), hitung 15 detik lalu kalikan 4 untuk mendapat denyut per menit.',
+            ],
+            pesanInti: 'Push-up = lengan · Sit-up = perut · Shuttle run = lincah · Mencium lutut = lentur.',
+          },
+          teksBacaan: {
+            judul: 'Catatan Denyut Nadi Siswa Kelas VI',
+            isi: [
+              'Pada tes kebugaran jasmani di sekolah, Farhan mengukur denyut nadinya sebelum dan sesudah lari santai selama 5 menit. Saat duduk istirahat, denyut nadinya selama 15 detik berjumlah 18 kali (atau 72 kali/menit).',
+              'Setelah selesai lari, jantung memompa darah lebih cepat untuk mengantar oksigen ke otot, sehingga denyut nadinya naik menjadi 30 kali dalam 15 detik (120 kali/menit).',
+            ],
+            sumber: 'Teks praktikum kebugaran jasmani orisinal.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Latihan lari bolak-balik (shuttle run)', uraian: 'Melatih kelincahan mengubah arah gerak dengan cepat di lapangan sekolah.' },
@@ -515,6 +610,24 @@ export const MAPEL_PJOK: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Perhatikan tabel komponen kebugaran jasmani di atas. Apabila seorang siswa ingin melatih KELENTURAN sendi punggung dan kaki, latihan yang tepat adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Komponen Kebugaran Jasmani',
+                kolom: ['Komponen', 'Contoh Latihan'],
+                baris: [
+                  ['Daya tahan jantung', 'Jogging, bersepeda, lompat tali'],
+                  ['Kekuatan lengan', 'Push-up, pull-up'],
+                  ['Kelenturan', 'Duduk mencium lutut, kayang ringan'],
+                  ['Kelincahan', 'Shuttle run, lari zig-zag'],
+                ],
+              },
+              benar: 'Duduk mencium lutut dan kayang ringan',
+              salah: ['Shuttle run jarak jauh', 'Push-up sekuat tenaga', 'Tidur siang selama 3 jam'],
+              pembahasan: 'Sesuai tabel, duduk mencium lutut dan kayang ringan melatih kelenturan tubuh.',
+              level: 'mudah',
+            },
+            {
               soal: 'Sari menghitung denyut nadinya selama 15 detik dan memperoleh 20 denyutan. Denyut nadi Sari per menit adalah ....',
               benar: '80 kali/menit',
               salah: ['40 kali/menit', '60 kali/menit', '100 kali/menit'],
@@ -568,6 +681,14 @@ export const MAPEL_PJOK: MapelData = {
               'Selain menjauhi zat berbahaya, siswa kelas 6 yang mulai memasuki masa pubertas wajib rajin mandi 2 kali sehari, memakai pakaian dalam berbahan katun yang menyerap keringat, dan menggantinya minimal 2 kali sehari agar terbebas dari jamur dan infeksi kulit.',
             ],
             pesanInti: 'Katakan TIDAK pada rokok, miras, dan narkoba; jaga kebersihan diri setiap hari.',
+          },
+          teksBacaan: {
+            judul: 'Penyuluhan Sekolah Sehat Bebas Asap Rokok & NAPZA',
+            isi: [
+              'Tim Puskesmas Porong berkunjung ke SD memberikan penyuluhan tentang bahaya rokok dan NAPZA bagi pelajar. Petugas menjelaskan bahwa nikotin dalam rokok membuat pemakainya ketagihan (adiktif), sedangkan tar merusak paru-paru dan berbahaya juga bagi perokok pasif di sekitarnya.',
+              'Siswa diajarkan bersikap asertif—berani menolak dengan tegas bila ditawari jajanan mencurigakan atau rokok oleh siapa pun—serta rajin menjaga kebersihan diri dengan mandi 2 kali sehari dan memakai pakaian dalam berbahan katun.',
+            ],
+            sumber: 'Teks penyuluhan kesehatan orisinal konteks Puskesmas Porong.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Menolak tawaran mencurigakan', uraian: 'Selalu menolak jajanan terbuka atau obat tanpa izin dari orang tak dikenal di luar pagar sekolah dan melapor ke guru.' },
@@ -656,6 +777,20 @@ export const MAPEL_PJOK: MapelData = {
               salah: ['Menerima dan langsung meminumnya', 'Membagikannya kepada adik kelas', 'Menyembunyikannya di dalam laci'],
               pembahasan: 'Waspada dan berani berkata tidak melindungi diri dari bahaya zat terlarang.',
               level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Penyuluhan Sekolah Sehat Bebas Asap Rokok & NAPZA", sikap asertif yang perlu dimiliki siswa kelas VI saat ditawari rokok adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Penyuluhan Sekolah Sehat Bebas Asap Rokok & NAPZA',
+                paragraf: [
+                  'Siswa diajarkan bersikap asertif—berani menolak dengan tegas bila ditawari jajanan mencurigakan atau rokok—serta rajin menjaga kebersihan diri.',
+                ],
+              },
+              benar: 'Berani menolak dengan tegas dan melapor ke guru/orang tua',
+              salah: ['Mencoba satu kali saja agar dianggap teman hebat', 'Menyembunyikan rokok di dalam tas sekolah', 'Mengajak adik kelas ikut mencobanya'],
+              pembahasan: 'Sikap asertif adalah keberanian mengatakan tidak secara tegas terhadap ajakan yang merusak kesehatan.',
+              level: 'mudah',
             },
             {
               soal: 'Jenis bahan kain yang paling dianjurkan untuk pakaian dalam agar menyerap keringat dan mencegah lembap adalah ....',

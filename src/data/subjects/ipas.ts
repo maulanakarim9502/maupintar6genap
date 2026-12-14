@@ -70,6 +70,14 @@ export const MAPEL_IPAS: MapelData = {
             ],
             pesanInti: 'Gerhana Matahari = Bulan di tengah (siang, Bulan Baru). Gerhana Bulan = Bumi di tengah (malam, Bulan Purnama).',
           },
+          teksBacaan: {
+            judul: 'Malam Purnama dan Pasang Surut di Tambak Pesisir Sidoarjo',
+            isi: [
+              'Sore menjelang malam tanggal 15 bulan Hijriah, Pak Hasan mengajak putranya mengecek pintu air tambak bandeng di pesisir timur Sidoarjo. Saat Bulan Purnama tampak bulat sempurna di langit timur, air laut naik pasang perlahan mengisi saluran tambak melalui pintu air.',
+              'Pak Hasan menjelaskan bahwa cahaya terang Bulan berasal dari pantulan sinar Matahari, sedangkan pasang naik terjadi karena gaya tarik gravitasi Bulan menarik air laut di Bumi. Jika pada malam purnama posisi Matahari, Bumi, dan Bulan tepat segaris lurus, maka akan terjadi peristiwa Gerhana Bulan.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal pesisir Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Pasang surut tambak pesisir Sidoarjo', uraian: 'Petani tambak bandeng di pesisir Sidoarjo memanfaatkan pasang naik air laut—yang dipengaruhi gaya gravitasi Bulan—untuk mengalirkan air laut segar ke tambak.' },
             { konteks: 'Sehari-hari', judul: 'Melihat fase Bulan Purnama', uraian: 'Pada pertengahan bulan Hijriah (tanggal 14–15), seluruh sisi Bulan yang menghadap Bumi tersinari penuh membentuk Bulan Purnama.' },
@@ -170,6 +178,19 @@ export const MAPEL_IPAS: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Amati diagram skematik gerhana di atas. Daerah bayangan inti paling gelap ketika cahaya Matahari terhalang sepenuhnya oleh Bulan atau Bumi ditunjukkan label ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Skema Gerhana Matahari & Bulan',
+                svgKind: 'gerhana',
+                keterangan: 'Perhatikan urutan Matahari, Bumi, dan Bulan serta daerah bayangan umbra dan penumbra.',
+              },
+              benar: 'Umbra',
+              salah: ['Penumbra', 'Orbit elips', 'Ekuator'],
+              pembahasan: 'Sesuai skema, kerucut bayangan inti yang paling gelap disebut Umbra, sedangkan bayangan kabur di sekitarnya adalah Penumbra.',
+              level: 'mudah',
+            },
+            {
               soal: 'Penanggalan kalender Hijriah (seperti penentuan awal Ramadan dan Syawal) disusun berdasarkan ....',
               benar: 'pergerakan revolusi Bulan mengelilingi Bumi',
               salah: ['pergerakan revolusi Bumi mengelilingi Matahari', 'rotasi Bumi pada porosnya', 'pergerakan Planet Jupiter'],
@@ -211,6 +232,14 @@ export const MAPEL_IPAS: MapelData = {
               'Untuk menghafal urutan 8 planet dari Matahari dengan mudah, gunakan jembatan keledai: "Me-Ve-Bu-Ma-Ju-Sa-U-Nep" (Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus). Antara Mars dan Jupiter terdapat Sabuk Asteroid!',
             ],
             pesanInti: 'WIB → WITA (+1 jam) → WIT (+2 jam). Planet Dalam = Merkurius–Mars; Planet Luar = Jupiter–Neptunus.',
+          },
+          teksBacaan: {
+            judul: 'Panggilan Video Siswa Porong ke Makassar dan Jayapura',
+            isi: [
+              'Pada hari Sabtu pukul 08.00 WIB, kelas VI di Porong melakukan panggilan video pengamatan cuaca dengan siswa sahabat di Makassar (WITA) dan Jayapura (WIT). Ternyata saat di Sidoarjo baru pukul 08.00 pagi, teman di Makassar sudah menunjukkan pukul 09.00 WITA, dan teman di Jayapura sudah pukul 10.00 WIT.',
+              'Perbedaan dua jam antara Sidoarjo dan Jayapura terjadi karena Bumi berotasi dari barat ke timur sehingga wilayah timur Indonesia lebih dulu menghadap Matahari.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal Sidoarjo.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Zona waktu WIB', uraian: 'Sidoarjo di Jawa Timur masuk Waktu Indonesia Barat (WIB), 1 jam lebih lambat dari Bali (WITA) dan 2 jam dari Papua (WIT) akibat rotasi Bumi.' },
@@ -326,10 +355,16 @@ export const MAPEL_IPAS: MapelData = {
               level: 'sedang',
             },
             {
-              soal: 'Planet terbesar dalam sistem Tata Surya adalah ....',
+              soal: 'Amati diagram urutan 8 planet Tata Surya di atas. Planet luar pertama tepat sesudah Sabuk Asteroid yang sekaligus menjadi planet terbesar adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Urutan 8 Planet Tata Surya',
+                svgKind: 'tata-surya',
+                keterangan: 'Urutan planet dari Matahari: Merkurius, Venus, Bumi, Mars, [Sabuk Asteroid], Jupiter, Saturnus, Uranus, Neptunus.',
+              },
               benar: 'Jupiter',
-              salah: ['Saturnus', 'Neptunus', 'Bumi'],
-              pembahasan: 'Jupiter adalah planet gas raksasa yang ukurannya paling besar di Tata Surya.',
+              salah: ['Saturnus', 'Mars', 'Neptunus'],
+              pembahasan: 'Sesudah Mars dan Sabuk Asteroid terdapat planet ke-5 yaitu Jupiter yang merupakan planet terbesar di Tata Surya.',
               level: 'mudah',
             },
           ],
@@ -380,6 +415,14 @@ export const MAPEL_IPAS: MapelData = {
               'Solusinya ada dua: pertama, berhemat energi (memakai lampu LED yang berdaya Watt kecil, mematikan alat elektronik tak terpakai, mencabut pengisi daya penuh); kedua, beralih ke energi terbarukan seperti PLTS (matahari), PLTA (air), PLTB (angin), PLTP (panas bumi), dan biogas.',
             ],
             pesanInti: 'Hukum kekekalan energi: energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk (misalnya cahaya → listrik).',
+          },
+          teksBacaan: {
+            judul: 'Mengapa Atap Sekolah Memasang Panel Surya?',
+            isi: [
+              'Untuk mendukung program sekolah hemat energi, beberapa atap gedung sekolah di Jawa Timur mulai dilengkapi panel surya (PLTS) yang mengubah cahaya matahari langsung menjadi energi listrik untuk lampu dan kipas kelas.',
+              'Langkah ini sangat membantu mengurangi ketergantungan pada pembangkit listrik berbahan batu bara yang merupakan sumber energi fosil tak terbarukan dan menghasilkan asap polusi.',
+            ],
+            sumber: 'Teks bacaan orisinal edukasi energi terbarukan.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Panel surya (PLTS)', uraian: 'Mengubah energi cahaya matahari menjadi energi listrik untuk lampu penerangan sekolah.' },
@@ -463,11 +506,235 @@ export const MAPEL_IPAS: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Berdasarkan tabel perbandingan energi di atas, alasan utama masyarakat dunia mulai beralih dari energi fosil ke energi terbarukan adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Energi Fosil vs Terbarukan',
+                kolom: ['Aspek', 'Energi Fosil', 'Energi Terbarukan'],
+                baris: [
+                  ['Contoh', 'Minyak bumi, batu bara, gas', 'Matahari, angin, air, panas bumi'],
+                  ['Ketersediaan', 'Terbatas, bisa habis', 'Melimpah, terus diperbarui alam'],
+                  ['Dampak Lingkungan', 'Polusi udara tinggi', 'Lebih bersih dan ramah lingkungan'],
+                ],
+              },
+              benar: 'Energi terbarukan melimpah, dapat diperbarui, dan jauh lebih ramah lingkungan',
+              salah: ['Energi fosil tidak terbatas selamanya', 'Energi terbarukan membutuhkan jutaan tahun untuk terbentuk', 'Panel surya menghasilkan asap hitam tebal'],
+              pembahasan: 'Sesuai tabel, energi terbarukan tidak cepat habis dan jauh lebih rendah polusinya dibanding energi fosil.',
+              level: 'mudah',
+            },
+            {
               soal: 'Huruf "B" pada singkatan PLTB adalah ....',
               benar: 'Bayu (angin)',
               salah: ['Batu bara', 'Bensin', 'Baterai'],
               pembahasan: 'PLTB = Pembangkit Listrik Tenaga Bayu (bayu artinya angin).',
               level: 'sedang',
+            },
+          ],
+        }),
+        buildSubBab({
+          id: 'ipas-b6-s2',
+          mapelId: 'ipas',
+          mapelNama: 'IPAS (IPA & IPS)',
+          babNo: 6,
+          babJudul: 'Gawat! Benarkah Energi di Bumi Akan Habis?',
+          subBabNo: 2,
+          subBabJudul: 'Rangkaian Listrik (Seri, Paralel, Campuran) & Sifat Magnet',
+          halamanBuku: 'Pengayaan Wajib SIBER Sem 2',
+          sumberBuku: {
+            jenis: 'modul-lokal',
+            judul: 'Modul Pendamping Sigap Belajar (SIBER) IPAS Kelas VI Semester 2',
+            penerbit: 'SIBER Sidoarjo / Pengayaan Listrik & Magnet SD',
+            tahun: 2025,
+            halaman: 'Rangkaian Listrik & Kemagnetan',
+          },
+          cp: ['Mengidentifikasi komponen listrik, membedakan rangkaian listrik seri, paralel, dan campuran, serta menjelaskan sifat magnet dan cara pembuatannya.'],
+          atp: [
+            'Membedakan ciri, kelebihan, dan kekurangan rangkaian listrik seri vs paralel.',
+            'Mengelompokkan bahan konduktor dan isolator listrik serta benda magnetis dan nonmagnetis.',
+            'Menjelaskan sifat-sifat magnet dan 3 cara membuat magnet (gosokan, induksi, elektromagnet).',
+          ],
+          pengantarSuara: 'Kenapa kalau satu lampu kamar di rumah dimatikan, lampu di ruang tamu tetap menyala? Itu rahasia rangkaian paralel! Ayo pelajari rangkaian listrik dan sifat magnet di Sub Bab dua!',
+          pemantik: [
+            'Mengapa kabel listrik dari tembaga selalu dibungkus plastik atau karet?',
+            'Apa yang terjadi jika dua kutub magnet yang senama (Utara dan Utara) didekatkan?',
+          ],
+          pengertian: {
+            istilahUtama: 'Rangkaian Listrik & Sifat Magnet',
+            definisi: 'Rangkaian listrik adalah susunan komponen sumber listrik (baterai), penghantar (kabel tembaga), sakelar, dan beban (lampu) yang terhubung dalam jalur tertutup; Magnet adalah benda yang dapat menarik benda berbahan logam tertentu (besi, baja, nikel, kobalt).',
+            penekanan: 'Arus listrik HANYA mengalir pada rangkaian TERTUTUP (sakelar tersambung/ON). Kutub magnet senama (U–U atau S–S) tolak-menolak, sedangkan kutub tidak senama (U–S) tarik-menarik!',
+          },
+          artikel: {
+            judul: 'Artikel Ringkas SIBER: Rahasia Rangkaian Seri vs Paralel ala Ruangguru',
+            isi: [
+              'Cara super mudah membedakan rangkaian listrik di ujian: lihat kabelnya! Jika komponen disusun BERDERET tanpa percabangan, itu Rangkaian SERI (contoh: lampu senter). Kelebihannya hemat kabel, tetapi kekurangannya lampu redup jika banyak dan jika SATU lampu putus maka SEMUA lampu ikut padam.',
+              'Jika kabelnya BERCABANG, itu Rangkaian PARALEL (contoh: instalasi lampu rumah dan lampu lalu lintas). Kelebihannya nyala lampu sama terang dan jika satu cabang dimatikan/putus, lampu cabang lain TETAP MENYALA! Rangkaian Campuran menggabungkan keduanya.',
+            ],
+            pesanInti: 'Seri = berderet (1 putus, semua padam) · Paralel = bercabang (1 putus, yang lain tetap menyala).',
+          },
+          teksBacaan: {
+            judul: 'Percobaan Lampu Taman Kelas VI SDN Porong',
+            isi: [
+              'Pada praktik IPA di sekolah, kelompok Santi merangkai 2 baterai, kabel tembaga berisolasi plastik, sakelar, dan 2 lampu kecil secara paralel bercabang. Ketika sakelar pada cabang L1 dibuka, lampu L1 padam tetapi lampu L2 di cabang lainnya tetap menyala terang.',
+              'Di meja sebelah, kelompok Dino mencoba mendekatkan magnet batang pada paku besi, klip baja, sendok plastik, dan penghapus karet. Paku besi dan klip baja langsung menempel kuat di ujung kutub magnet karena gaya tarik magnet paling kuat berada di kedua kutubnya.',
+            ],
+            sumber: 'Teks praktikum IPA orisinal siswa kelas VI SDN Porong.',
+          },
+          contoh: [
+            { konteks: 'Rumah', judul: 'Sakelar lampu kamar (Rangkaian Paralel)', uraian: 'Mematikan lampu kamar tidur tidak membuat lampu ruang tamu dan kulkas ikut mati karena terpasang paralel.' },
+            { konteks: 'Sekolah', judul: 'Lampu senter praktikum (Rangkaian Seri)', uraian: 'Dua baterai dan satu sakelar disusun berurutan searah pada senter agar nyala hemat kabel.' },
+            { konteks: 'Sehari-hari', judul: 'Kabel tembaga berbalut karet', uraian: 'Inti kabel memakai tembaga (konduktor) agar listrik mengalir lancar, sedangkan pembungkus luarnya plastik/karet (isolator) agar aman tidak kesetrum.' },
+          ],
+          kosakata: [
+            { istilah: 'Konduktor', arti: 'Bahan yang dapat menghantarkan arus listrik dengan baik (tembaga, aluminium, besi, perak).', contohKalimat: 'Logam tembaga dipakai sebagai isi kabel karena merupakan konduktor.' },
+            { istilah: 'Isolator', arti: 'Bahan yang tidak menghantarkan arus listrik sehingga melindungi dari sengatan (plastik, karet, kayu kering, kaca).', contohKalimat: 'Pegangan obeng listrik terbuat dari isolator plastik.' },
+            { istilah: 'Sakelar', arti: 'Alat untuk menyambung (ON) dan memutus (OFF) aliran arus listrik pada rangkaian.', contohKalimat: 'Tekan sakelar ke posisi OFF sebelum mengganti bohlam.' },
+            { istilah: 'Feromagnetik', arti: 'Benda yang ditarik kuat oleh magnet (besi, baja, nikel, kobalt).', contohKalimat: 'Paku besi termasuk benda feromagnetik.' },
+            { istilah: 'Elektromagnet', arti: 'Magnet sementara yang dibuat dengan melilitkan kawat berarus listrik searah pada inti besi.', contohKalimat: 'Bel listrik sekolah bekerja memanfaatkan prinsip elektromagnet.' },
+          ],
+          penjelasan: [
+            {
+              subjudul: '1. Sifat Magnet & 3 Cara Membuat Magnet',
+              paragraf: [
+                'Sifat magnet: (1) menarik benda logam tertentu (besi/baja/nikel/kobalt), (2) punya dua kutub (Utara & Selatan) dengan gaya tarik terkuat di kutub, (3) kutub senama tolak-menolak & kutub berlawanan tarik-menarik, (4) menembus penghalang tipis seperti kertas/kaca.',
+                '3 Cara membuat magnet: (a) Menggosok searah magnet tetap ke besi, (b) Induksi (mendekatkan besi ke magnet kuat), (c) Elektromagnet (mengalirkan arus listrik DC melalui lilitan kawat pada paku besi).',
+              ],
+            },
+          ],
+          tabel: {
+            judul: 'Perbandingan Rangkaian Listrik Seri dan Paralel',
+            kolom: ['Pembeda', 'Rangkaian Seri', 'Rangkaian Paralel'],
+            baris: [
+              ['Susunan Kabel', 'Berderet tanpa cabang', 'Bercabang sejajar'],
+              ['Nyala Lampu', 'Lebih redup jika jumlah lampu ditambah', 'Semua cabang sama terang'],
+              ['Jika 1 Lampu Putus', 'Semua lampu ikut padam', 'Lampu di cabang lain tetap menyala'],
+              ['Kebutuhan Kabel', 'Lebih sedikit dan hemat', 'Lebih banyak kabel dan sakelar'],
+              ['Contoh Penerapan', 'Lampu senter, lampu hias pohon', 'Lampu rumah, lampu jalan, lampu lalu lintas'],
+            ],
+          },
+          hafalkan: [
+            { judul: 'Rangkaian Seri', isi: 'Disusun berderet; jika satu lampu putus semua padam; hemat kabel.' },
+            { judul: 'Rangkaian Paralel', isi: 'Disusun bercabang; nyala sama terang; dipakai di rumah dan lampu lalu lintas.' },
+            { judul: 'Konduktor vs Isolator', isi: 'Konduktor = penghantar (tembaga, besi); Isolator = penghambat (karet, plastik, kayu kering).' },
+            { judul: 'Interaksi Kutub Magnet', isi: 'Senama (U–U / S–S) tolak-menolak; Tidak senama (U–S) tarik-menarik.' },
+            { judul: '3 Cara Membuat Magnet', isi: 'Gosokan searah, Induksi, dan Elektromagnet (aliran listrik).' },
+            { judul: 'Benda Ditarik Kuat Magnet', isi: 'Besi, baja, nikel, dan kobalt (gaya tarik terkuat di ujung kutub).' },
+          ],
+          latihanBerpikir: [
+            'Mengapa lampu lalu lintas di persimpangan Jalan Raya Porong menggunakan rangkaian paralel dan bukan seri?',
+            'Mengapa menggosok paku dengan magnet harus satu arah dan tidak bolak-balik?',
+          ],
+          tahukahKamu: 'Kereta cepat Maglev (Magnetic Levitation) melayang beberapa sentimeter di atas rel tanpa menyentuh roda dengan memanfaatkan gaya tolak-menolak magnet super kuat sehingga melaju di atas 400 km/jam!',
+          persiapanSMP: 'Di kelas 9 SMP kamu akan menghitung kuat arus (Ampere), tegangan (Volt), serta hambatan seri dan paralel menggunakan Hukum Ohm (V = I × R).',
+          rangkuman: [
+            'Rangkaian seri berderet (1 putus semua padam), sedangkan paralel bercabang (1 putus lain tetap hidup).',
+            'Konduktor menghantarkan listrik (tembaga), isolator melindungi dari sengatan (karet/plastik).',
+            'Kutub magnet senama tolak-menolak, berbeda nama tarik-menarik; magnet dibuat lewat gosokan, induksi, atau elektromagnet.',
+          ],
+          gambar: [
+            {
+              file: GENERATED_IMAGES.rangkaianListrik,
+              caption: 'Ilustrasi percobaan rangkaian listrik sederhana dengan baterai, kabel tembaga, sakelar, dan dua lampu yang terhubung pada satu lintasan. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Ilustrasi percobaan rangkaian listrik sederhana',
+              prompt: 'Flat vector educational simple electrical circuit experiment',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
+              file: '',
+              caption: 'Diagram skematik pembanding Rangkaian Seri dan Rangkaian Paralel (SVG presisi).',
+              alt: 'Diagram perbandingan rangkaian seri dan paralel',
+              prompt: 'SVG presisi rangkaian seri dan paralel',
+              model: 'SVG Skematik Akurat',
+              dibuatAI: false,
+              statusCek: 'ok',
+              svgKind: 'rangkaian-listrik',
+            },
+          ],
+          pilganKhusus: [
+            {
+              soal: 'Berdasarkan diagram skematik di atas, kelebihan utama Rangkaian Paralel (kanan) dibanding Rangkaian Seri (kiri) untuk pemasangan lampu di rumah adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Rangkaian Seri & Paralel',
+                svgKind: 'rangkaian-listrik',
+                keterangan: 'Kiri: rangkaian seri berderet. Kanan: rangkaian paralel bercabang.',
+              },
+              benar: 'Jika satu lampu cabang dimatikan atau putus, lampu di cabang lain tetap menyala terang',
+              salah: ['Semua lampu rumah pasti ikut padam jika satu lampu mati', 'Memerlukan jauh lebih sedikit kabel dan tanpa cabang', 'Lampu tidak memerlukan sumber listrik sama sekali'],
+              pembahasan: 'Pada rangkaian paralel, masing-masing cabang memiliki jalur aliran listrik sendiri menuju baterai/sumber tegangan.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Amati ilustrasi praktikum listrik di atas. Bahan pembungkus plastik berwarna biru dan merah di luar kabel tembaga berfungsi sebagai ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Komponen Rangkaian Listrik',
+                gambarFile: GENERATED_IMAGES.rangkaianListrik,
+                keterangan: 'Perhatikan baterai, sakelar, bohlam lampu, dan lapisan pembungkus kabel.',
+              },
+              benar: 'Isolator agar tangan aman dan tidak tersengat arus listrik',
+              salah: ['Sumber energi utama pengganti baterai', 'Magnet penarik paku besi', 'Konduktor terkuat di dalam kabel'],
+              pembahasan: 'Plastik/karet adalah isolator (tidak menghantarkan listrik) sehingga aman saat disentuh.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Percobaan Lampu Taman Kelas VI SDN Porong", saat kutub magnet batang didekatkan ke paku besi dan penghapus karet, hasil yang terjadi adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Percobaan Lampu Taman Kelas VI SDN Porong',
+                paragraf: [
+                  'Kelompok Dino mendekatkan magnet batang pada paku besi, klip baja, sendok plastik, dan penghapus karet.',
+                ],
+              },
+              benar: 'Paku besi dan klip baja menempel di kutub magnet, sedangkan sendok plastik dan penghapus karet tidak tertarik',
+              salah: ['Semua benda menempel kuat di tengah batang magnet', 'Hanya penghapus karet yang tertarik oleh magnet', 'Paku besi menolak magnet karena terbuat dari logam'],
+              pembahasan: 'Besi dan baja bersifat magnetis (feromagnetik), sedangkan plastik dan karet bersifat nonmagnetis.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Jika kutub Utara sebuah magnet didekatkan dengan kutub Utara magnet lain, maka kedua magnet akan ....',
+              benar: 'tolak-menolak',
+              salah: ['tarik-menarik sangat kuat', 'langsung kehilangan sifat magnetnya', 'melebur menjadi satu'],
+              pembahasan: 'Sifat dasar magnet: kutub yang senama (U–U atau S–S) saling tolak-menolak.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel perbandingan rangkaian listrik di atas. Jenis rangkaian yang paling tepat digunakan pada lampu lalu lintas jalan raya agar lampu merah, kuning, dan hijau dapat menyala bergantian adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Rangkaian Seri vs Paralel',
+                kolom: ['Pembeda', 'Seri', 'Paralel'],
+                baris: [
+                  ['Susunan', 'Berderet tanpa cabang', 'Bercabang sejajar'],
+                  ['Jika 1 mati', 'Semua ikut padam', 'Cabang lain tetap menyala'],
+                ],
+              },
+              benar: 'Rangkaian Paralel',
+              salah: ['Rangkaian Seri murni tanpa sakelar', 'Rangkaian terbuka tanpa baterai', 'Isolator karet penuh'],
+              pembahasan: 'Lampu lalu lintas memakai rangkaian paralel agar tiap warna bisa dikendalikan terpisah pada tiap cabangnya.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Cara membuat magnet dengan melilitkan kawat tembaga pada paku besi lalu menghubungkan ujung kawat ke baterai disebut ....',
+              benar: 'elektromagnet',
+              salah: ['isolasi', 'deforestasi', 'pengembunan'],
+              pembahasan: 'Elektromagnet menghasilkan medan magnet selama arus listrik mengalir melewati kumparan kawat.',
+              level: 'sedang',
+            },
+          ],
+          uraianKhusus: [
+            {
+              soal: 'Tuliskan kembali 3 perbedaan utama antara rangkaian listrik seri dan rangkaian listrik paralel!',
+              kunci: '1) Seri disusun berderet, paralel bercabang; 2) Pada seri jika 1 lampu putus semua padam, pada paralel cabang lain tetap menyala; 3) Seri hemat kabel tetapi lebih redup, paralel boros kabel tetapi sama terang.',
+              tulisKembali: true,
+              garisJawaban: 4,
+            },
+            {
+              soal: 'Sebutkan 3 cara membuat magnet beserta contoh benda yang termasuk konduktor dan isolator listrik!',
+              kunci: 'Cara membuat magnet: menggosok searah, induksi, dan elektromagnet. Konduktor: tembaga, besi, aluminium. Isolator: plastik, karet, kayu kering.',
+              tulisKembali: false,
+              garisJawaban: 4,
             },
           ],
         }),
@@ -517,6 +784,14 @@ export const MAPEL_IPAS: MapelData = {
               'Selain suhu naik dan es kutub mencair, kita juga menghadapi pencemaran air sungai akibat limbah cair, pencemaran tanah akibat plastik dan pestisida berlebih, serta pencemaran udara dari asap knalpot. Mari jadilah Penyelamat Bumi lewat 3R, kompos, biopori, dan penanaman mangrove!',
             ],
             pesanInti: 'Efek rumah kaca berlebih memicu pemanasan global; kita dapat mencegahnya dengan 3R, reboisasi, dan hemat energi.',
+          },
+          teksBacaan: {
+            judul: 'Sabuk Hijau Mangrove di Pesisir Timur Sidoarjo',
+            isi: [
+              'Setiap akhir pekan, komunitas pelajar pecinta alam di Sidoarjo ikut menanam bibit pohon bakau (mangrove) di kawasan pesisir timur dekat muara Kali Porong. Akar mangrove yang rapat bertindak seperti benteng alami penahan ombak sehingga daratan tambak tidak tergerus abrasi.',
+              'Selain melindungi garis pantai dari kenaikan permukaan air laut akibat pemanasan global, hutan mangrove juga menyerap gas karbon dioksida (CO₂) serta menjadi rumah bagi kepiting, udang, dan ikan kecil.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal pesisir Sidoarjo.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Hutan mangrove pesisir Sidoarjo', uraian: 'Akar pohon mangrove mencegah abrasi pantai, menyerap karbon dioksida, dan menjadi rumah ikan serta kepiting.' },
@@ -600,6 +875,20 @@ export const MAPEL_IPAS: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Berdasarkan teks "Sabuk Hijau Mangrove di Pesisir Timur Sidoarjo", dua manfaat penting penanaman mangrove bagi warga pesisir adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Sabuk Hijau Mangrove di Pesisir Timur Sidoarjo',
+                paragraf: [
+                  'Akar mangrove yang rapat menahan ombak agar daratan tidak tergerus abrasi, sekaligus menyerap karbon dioksida (CO₂) dan menjadi habitat kepiting serta ikan.',
+                ],
+              },
+              benar: 'Menahan abrasi pantai dan menyerap gas karbon dioksida (CO₂)',
+              salah: ['Mempercepat pengikisan tambak dan menambah asap pabrik', 'Mengubah air laut menjadi bahan plastik', 'Mengeringkan seluruh sungai di Porong'],
+              pembahasan: 'Sesuai bacaan, mangrove menahan abrasi pantai dan menyerap gas CO₂.',
+              level: 'mudah',
+            },
+            {
               soal: 'Sampah daun kering dan sisa sayuran sebaiknya diolah menjadi ....',
               benar: 'pupuk kompos organik',
               salah: ['bahan bakar bensin', 'asap pembakaran plastik', 'limbah yang dibuang ke sungai'],
@@ -654,6 +943,14 @@ export const MAPEL_IPAS: MapelData = {
               'Sementara faktor lain yang dibuat SAMA untuk semua pot (jenis tanah, volume air siraman, dan sinar matahari) disebut Variabel Kontrol agar percobaanmu adil dan akurat!',
             ],
             pesanInti: 'Variabel Bebas = diubah peneliti · Variabel Terikat = diukur hasilnya · Variabel Kontrol = dibuat sama.',
+          },
+          teksBacaan: {
+            judul: 'Laporan Percobaan Pupuk Kompos Siswa Kelas VI',
+            isi: [
+              'Untuk Proyek Akhir IPAS, Lani menanam dua pot bibit cabai dengan jenis tanah dan volume air siraman yang sama (variabel kontrol). Pot A diberi pupuk kompos daun sekolah, sedangkan Pot B tanpa pupuk (variabel bebas).',
+              'Setelah dua minggu, tinggi tanaman Pot A mencapai 24 cm sementara Pot B hanya 15 cm (variabel terikat). Lani menyajikan tabel data tersebut di poster kelas secara jujur tanpa mengubah angka.',
+            ],
+            sumber: 'Teks praktikum proyek IPAS orisinal.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Proyek pengamatan kualitas air & kompos', uraian: 'Siswa meneliti pertumbuhan tanaman cabai memakai pupuk kompos daun dibanding tanpa kompos selama 2 minggu.' },
@@ -736,6 +1033,23 @@ export const MAPEL_IPAS: MapelData = {
               benar: 'Mengomunikasikan atau mempresentasikan hasil proyek',
               salah: ['Menyembunyikan laporan di tas', 'Menentukan judul baru dari nol', 'Menghapus hipotesis'],
               pembahasan: 'Hasil penelitian perlu dibagikan melalui presentasi, laporan, atau poster agar bermanfaat.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel tahapan proyek IPAS di atas. Menulis dugaan awal (hipotesis), tujuan, dan daftar alat bahan termasuk pada tahap ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Tahapan Proyek Akhir IPAS',
+                kolom: ['Tahap Proyek', 'Kegiatan Utama'],
+                baris: [
+                  ['1. Menentukan Topik', 'Memilih masalah dekat dengan siswa'],
+                  ['2. Merancang & Hipotesis', 'Menulis tujuan, alat bahan, dugaan awal'],
+                  ['3. Pelaksanaan', 'Mencoba, mengukur, mencatat di jurnal'],
+                ],
+              },
+              benar: 'Tahap 2 (Merancang & Hipotesis)',
+              salah: ['Tahap 1 (Menentukan Topik)', 'Tahap 3 (Pelaksanaan)', 'Tahap 5 (Presentasi)'],
+              pembahasan: 'Sesuai tabel, penyusunan tujuan, alat bahan, dan dugaan awal dilakukan pada Tahap 2.',
               level: 'mudah',
             },
             {

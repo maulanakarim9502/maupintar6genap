@@ -70,6 +70,14 @@ export const MAPEL_PANCASILA: MapelData = {
             ],
             pesanInti: 'Pasal 29 ayat (2) UUD 1945 menjamin kebebasan memeluk agama dan beribadat.',
           },
+          teksBacaan: {
+            judul: 'Harmoni di Balik Candi Pari Porong',
+            isi: [
+              'Pagi itu siswa kelas VI SD di Kecamatan Porong melakukan kunjungan belajar ke Candi Pari di Desa Candipari. Pak Rendra menjelaskan bahwa candi peninggalan abad ke-14 masa Kerajaan Majapahit tersebut menjadi saksi sejarah betapa masyarakat Jawa Timur telah menjunjung toleransi sejak dahulu.',
+              'Saat rombongan beristirahat di pendopo dekat candi, siswa yang berbeda agama tetap duduk rukun berbagi bekal dan saling mengingatkan waktu ibadah sesuai keyakinan masing-masing. Mereka juga berkomitmen menjaga kebersihan cagar budaya Candi Pari agar tetap lestari.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal Kecamatan Porong, Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Menghormati tetangga berbeda agama', uraian: 'Tidak menyalakan musik terlalu keras saat tetangga sedang beribadah atau berdoa.' },
             { konteks: 'Sekolah', judul: 'Berteman tanpa membeda-bedakan', uraian: 'Bekerja sama dalam kelompok piket dan belajar tanpa memilih teman berdasarkan suku atau agama.' },
@@ -84,10 +92,10 @@ export const MAPEL_PANCASILA: MapelData = {
           ],
           penjelasan: [
             {
-              subjudul: '1. Enam Agama Resmi & Pelestarian Budaya',
+              subjudul: '1. Enam Agama Resmi & Kunci Toleransi Aktif',
               paragraf: [
-                'Negara menjamin kebebasan beragama sesuai Pasal 29 UUD NRI Tahun 1945 dan sila pertama Pancasila. Enam agama yang diakui resmi adalah Islam, Kristen, Katolik, Hindu, Buddha, dan Konghucu.',
-                'Mempelajari dan mencintai budaya sendiri sambil menghormati budaya daerah lain akan memperkokoh persatuan bangsa.',
+                'Trik hafal cepat SIBER: negara menjamin kebebasan beragama lewat Sila ke-1 Pancasila dan Pasal 29 ayat (2) UUD 1945. Enam agama resmi: Islam (Masjid, Al-Qur\'an), Kristen & Katolik (Gereja, Alkitab), Hindu (Pura, Weda), Buddha (Vihara, Tripitaka), dan Konghucu (Klenteng, Sishu Wujing).',
+                'Toleransi aktif berarti: menghargai ibadah orang lain, menolong teman lintas agama, menolak perundungan/ejekan logat daerah, dan bangga merawat budaya lokal seperti Candi Pari di Porong.',
               ],
             },
           ],
@@ -124,6 +132,15 @@ export const MAPEL_PANCASILA: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.candiPari,
+              caption: 'Ilustrasi cagar budaya Candi Pari di Kecamatan Porong, Sidoarjo yang wajib dilestarikan bersama. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Candi Pari di Porong, Sidoarjo',
+              prompt: 'Flat vector Candi Pari Sidoarjo historical temple',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: GENERATED_IMAGES.gotongRoyong,
               caption: 'Ilustrasi kerukunan warga dan siswa dari beragam latar belakang saat bekerja bakti bersama. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
               alt: 'Kerukunan warga dan siswa',
@@ -156,10 +173,47 @@ export const MAPEL_PANCASILA: MapelData = {
               level: 'sedang',
             },
             {
-              soal: 'Situs cagar budaya peninggalan Majapahit yang terletak di Kecamatan Porong, Kabupaten Sidoarjo adalah ....',
+              soal: 'Berdasarkan gambar cagar budaya di atas, bangunan bata merah peninggalan Majapahit di Desa Candipari, Porong tersebut adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Cagar Budaya Lokal',
+                gambarFile: GENERATED_IMAGES.candiPari,
+                keterangan: 'Situs cagar budaya bersejarah di Kecamatan Porong, Kabupaten Sidoarjo.',
+              },
               benar: 'Candi Pari',
               salah: ['Candi Borobudur', 'Candi Prambanan', 'Candi Singosari'],
-              pembahasan: 'Candi Pari (dan Candi Sumur di dekatnya) merupakan cagar budaya terkenal di Desa Candipari, Porong, Sidoarjo.',
+              pembahasan: 'Candi Pari merupakan cagar budaya terkenal dari batu bata merah di Desa Candipari, Kecamatan Porong, Sidoarjo.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks bacaan "Harmoni di Balik Candi Pari Porong", sikap toleransi yang ditunjukkan para siswa saat istirahat adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Harmoni di Balik Candi Pari Porong',
+                paragraf: [
+                  'Saat rombongan kelas VI beristirahat di pendopo dekat Candi Pari, siswa yang berbeda agama tetap duduk rukun berbagi bekal dan saling mengingatkan waktu ibadah sesuai keyakinan masing-masing.',
+                ],
+              },
+              benar: 'Tetap rukun berbagi bekal dan saling mengingatkan waktu ibadah',
+              salah: ['Hanya mau berteman dengan teman satu agama', 'Memaksa teman mengikuti ibadah agama sendiri', 'Mencoret-coret dinding bata merah candi'],
+              pembahasan: 'Dalam bacaan jelas tertulis mereka duduk rukun berbagi bekal dan saling mengingatkan waktu ibadah.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel enam agama di atas, pasangan agama, kitab suci, dan hari besar yang paling tepat adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Enam Agama Resmi di Indonesia',
+                kolom: ['Agama', 'Tempat Ibadah', 'Kitab Suci', 'Contoh Hari Besar'],
+                baris: [
+                  ['Hindu', 'Pura', 'Weda', 'Nyepi, Galungan'],
+                  ['Buddha', 'Vihara', 'Tripitaka', 'Waisak, Asadha'],
+                  ['Konghucu', 'Klenteng', 'Sishu Wujing', 'Imlek, Cap Go Meh'],
+                ],
+              },
+              benar: 'Konghucu — Kitab Sishu Wujing — Hari Besar Imlek',
+              salah: ['Hindu — Kitab Tripitaka — Hari Besar Waisak', 'Buddha — Kitab Weda — Hari Besar Nyepi', 'Konghucu — Kitab Weda — Hari Besar Galungan'],
+              pembahasan: 'Sesuai tabel, agama Konghucu beribadah di Klenteng, kitab sucinya Sishu Wujing, dan hari besarnya Imlek/Cap Go Meh.',
               level: 'sedang',
             },
             {
@@ -218,6 +272,14 @@ export const MAPEL_PANCASILA: MapelData = {
             ],
             pesanInti: '38 Provinsi di Indonesia · Jawa Timur (Ibu kota Surabaya, 29 kab + 9 kota) · Sidoarjo = Kota Delta.',
           },
+          teksBacaan: {
+            judul: 'Surat Aspirasi Siswa Porong untuk Bupati Sidoarjo',
+            isi: [
+              'Sebagai tugas proyek Pendidikan Pancasila Bab 6, siswa kelas VI di Porong berlatih menulis surat resmi yang santun kepada Bupati Sidoarjo. Dalam suratnya, mereka menceritakan kebanggaan tinggal di Kota Delta Jawa Timur yang kaya hasil tambak bandeng dan kerajinan.',
+              'Mereka kemudian menyampaikan dua usulan baik: penambahan taman bacaan mini di sekitar alun-alun kecamatan dan peremajaan papan informasi sejarah di kawasan Candi Pari agar wisatawan dari luar provinsi makin mengenal Sidoarjo.',
+            ],
+            sumber: 'Adaptasi aktivitas surat kepada kepala daerah pada buku Pendidikan Pancasila Kelas VI SIBI Bab 6.',
+          },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Julukan Kota Delta', uraian: 'Kabupaten Sidoarjo diapit oleh dua cabang Sungai Brantas, yaitu Kali Mas dan Kali Porong, sehingga membentuk wilayah delta yang subur.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Surat usulan kepada Bupati', uraian: 'Siswa menulis surat santun mengusulkan penambahan tempat sampah terpilah dan papan sejarah di kawasan wisata Candi Pari, Porong.' },
@@ -271,6 +333,16 @@ export const MAPEL_PANCASILA: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.petaIndonesia,
+              caption: 'Ilustrasi peta Indonesia dengan 5 pulau besar utama (Sumatra, Jawa, Kalimantan, Sulawesi, Papua). Catatan cek guru: pulau besar akurat; beberapa label laut kecil di ilustrasi kurang tepat sehingga fokus pengamatan pada 5 pulau utama Nusantara. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Peta Indonesia 5 pulau besar utama',
+              prompt: 'Educational map of Indonesia five main islands',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'perlu-cek-guru',
+              catatanCek: 'Pulau besar akurat; beberapa label laut kecil di gambar kurang tepat sehingga fokus pengamatan pada 5 pulau utama.',
+            },
+            {
               file: GENERATED_IMAGES.tambakSidoarjo,
               caption: 'Ilustrasi potensi perikanan tambak bandeng khas Kabupaten Sidoarjo (Kota Delta). Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
               alt: 'Tambak bandeng khas Sidoarjo',
@@ -287,6 +359,33 @@ export const MAPEL_PANCASILA: MapelData = {
               salah: ['32 provinsi', '34 provinsi', '40 provinsi'],
               pembahasan: 'Sejak tahun 2022, Indonesia resmi memiliki 38 provinsi.',
               level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan peta kepulauan Indonesia di atas, Provinsi Jawa Timur (termasuk Kabupaten Sidoarjo) berada di pulau ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Peta Pulau Utama Indonesia',
+                gambarFile: GENERATED_IMAGES.petaIndonesia,
+                keterangan: 'Fokus pengamatan pada 5 pulau utama: Sumatra, Jawa, Kalimantan, Sulawesi, dan Papua.',
+              },
+              benar: 'Pulau Jawa (bagian timur)',
+              salah: ['Pulau Sumatra', 'Pulau Kalimantan', 'Pulau Sulawesi'],
+              pembahasan: 'Provinsi Jawa Timur beserta ibu kotanya Surabaya terletak di ujung timur Pulau Jawa.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Surat Aspirasi Siswa Porong untuk Bupati Sidoarjo", cara siswa menyampaikan pendapat kepada kepala daerah yang sesuai nilai Pancasila adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Surat Aspirasi Siswa Porong untuk Bupati Sidoarjo',
+                paragraf: [
+                  'Siswa kelas VI berlatih menulis surat resmi yang santun kepada Bupati Sidoarjo. Mereka mengusulkan penambahan taman bacaan mini dan peremajaan papan informasi sejarah Candi Pari.',
+                ],
+              },
+              benar: 'Menulis surat resmi yang santun berisi usulan membangun daerah',
+              salah: ['Mencoret-coret tembok kantor kecamatan', 'Membuat berita bohong di media sosial', 'Memaksa bupati mengabulkan keinginan pribadi'],
+              pembahasan: 'Menyampaikan aspirasi lewat surat santun mencerminkan warga negara muda yang peduli dan tertib hukum.',
+              level: 'sedang',
             },
             {
               soal: 'Kabupaten Sidoarjo dijuluki "Kota Delta" karena terletak di antara dua aliran sungai cabang Sungai Brantas, yaitu ....',
@@ -358,6 +457,14 @@ export const MAPEL_PANCASILA: MapelData = {
             ],
             pesanInti: 'Gotong royong = kerja bersama sukarela untuk kebaikan (bukan kerja sama dalam kecurangan).',
           },
+          teksBacaan: {
+            judul: 'Gugur Gunung Membersihkan Saluran Air Porong',
+            isi: [
+              'Menjelang musim hujan, warga RT 04 di Kecamatan Porong, Sidoarjo mengadakan kegiatan gugur gunung pada Minggu pagi. Bapak-bapak membersihkan endapan lumpur selokan, ibu-ibu menyiapkan minuman hangat, dan anak-anak mengumpulkan ranting kering ke tempat kompos.',
+              'Pekerjaan sepanjang 200 meter yang terasa berat bila dikerjakan sendirian ternyata selesai hanya dalam dua jam. Selain saluran air lancar dan bebas banjir, suasana antarwarga menjadi semakin akrab penuh kekeluargaan.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal Porong, Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Rumah', judul: 'Membersihkan rumah di hari Minggu', uraian: 'Ayah, ibu, dan anak berbagi tugas menyapu, mengepel, dan merapikan halaman.' },
             { konteks: 'Sekolah', judul: 'Piket kelas dan kerja bakti', uraian: 'Siswa berbagi tugas menghapus papan tulis, menata bangku, dan menyiram tanaman.' },
@@ -372,9 +479,10 @@ export const MAPEL_PANCASILA: MapelData = {
           ],
           penjelasan: [
             {
-              subjudul: '1. Manfaat & Batas Gotong Royong yang Benar',
+              subjudul: '1. Kunci Cepat: Manfaat & Batas Gotong Royong',
               paragraf: [
-                'Manfaat gotong royong: pekerjaan cepat selesai, terasa ringan, hemat biaya, dan mempererat persaudaraan. Namun kita DILARANG bekerja sama dalam menyontek ujian, merundung teman, atau merusak fasilitas umum.',
+                'Kunci utama gotong royong: (1) Sila terkait = Sila ke-3 (Persatuan) & Sila ke-5 (Keadilan Sosial), (2) 4 Manfaat = cepat selesai, terasa ringan, hemat biaya, dan mempererat persaudaraan.',
+                'Ingat batas tegas: gotong royong HANYA untuk kebaikan! Bekerja sama menyontek saat ujian atau merundung teman adalah pelanggaran disiplin, bukan gotong royong.',
               ],
             },
           ],
@@ -426,6 +534,37 @@ export const MAPEL_PANCASILA: MapelData = {
               salah: ['Membersihkan ruang kelas bersama regu piket', 'Menanam pohon di halaman sekolah', 'Mengumpulkan sumbangan untuk teman yang sakit'],
               pembahasan: 'Bertukar jawaban saat ujian adalah tindakan curang (menyontek), bukan gotong royong.',
               level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Gugur Gunung Membersihkan Saluran Air Porong", manfaat utama yang dirasakan warga setelah bekerja bakti bersama adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Gugur Gunung Membersihkan Saluran Air Porong',
+                paragraf: [
+                  'Pekerjaan membersihkan selokan sepanjang 200 meter yang berat jika dikerjakan sendiri ternyata selesai dalam dua jam. Saluran air lancar dan warga semakin akrab.',
+                ],
+              },
+              benar: 'Pekerjaan cepat selesai dalam 2 jam dan hubungan warga makin akrab',
+              salah: ['Setiap warga mendapat bayaran uang lembur', 'Saluran air ditutup selamanya', 'Anak-anak dilarang ikut membantu kebersihan'],
+              pembahasan: 'Sesuai bacaan, kerja bakti membuat pekerjaan berat cepat selesai dan mempererat keakraban warga.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel tradisi Nusantara di atas, pasangan nama tradisi gotong royong dan daerah asalnya yang benar adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Tradisi Gotong Royong di Indonesia',
+                kolom: ['Nama Tradisi', 'Asal Daerah', 'Kegiatan Utama'],
+                baris: [
+                  ['Sambatan / Gugur Gunung', 'Jawa (termasuk Sidoarjo)', 'Membangun rumah & kerja bakti'],
+                  ['Subak / Ngayah', 'Bali', 'Irigasi sawah & kegiatan sosial'],
+                  ['Mapalus', 'Minahasa (Sulawesi Utara)', 'Gotong royong pertanian & warga'],
+                ],
+              },
+              benar: 'Subak — Bali; Mapalus — Minahasa (Sulawesi Utara)',
+              salah: ['Mapalus — Bali; Subak — Jawa Timur', 'Sambatan — Sulawesi Selatan; Subak — Aceh', 'Ngayah — Kalimantan; Mapalus — Jawa Tengah'],
+              pembahasan: 'Sesuai tabel, Subak berasal dari Bali sedangkan Mapalus berasal dari Minahasa, Sulawesi Utara.',
+              level: 'sedang',
             },
             {
               soal: 'Tradisi gotong royong masyarakat Jawa dalam membantu membangun rumah tetangga dikenal dengan istilah ....',

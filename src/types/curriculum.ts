@@ -64,13 +64,27 @@ export interface GambarMeta {
     | 'kalimat-future'
     | 'notasi-musik'
     | 'pola-lantai'
-    | 'algoritma-blok';
+    | 'algoritma-blok'
+    | 'rangkaian-listrik'
+    | 'simetri-data';
+}
+
+export interface SoalStimulus {
+  jenis: 'teks' | 'tabel' | 'gambar';
+  judul?: string;
+  paragraf?: string[];
+  kolom?: string[];
+  baris?: string[][];
+  gambarFile?: string;
+  svgKind?: GambarMeta['svgKind'];
+  keterangan?: string;
 }
 
 export interface SoalPG {
   id: string;
   indikator: string;
   soal: string;
+  stimulus?: SoalStimulus;
   pilihan: Record<ChoiceKey, string>;
   kunci: ChoiceKey;
   pembahasan: string;
@@ -81,6 +95,7 @@ export interface SoalPGPublic {
   id: string;
   indikator: string;
   soal: string;
+  stimulus?: SoalStimulus;
   pilihan: Record<ChoiceKey, string>;
   level: DifficultyLevel;
 }

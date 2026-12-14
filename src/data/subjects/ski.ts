@@ -62,13 +62,21 @@ export const MAPEL_SKI: MapelData = {
             definisi: 'Strategi penyebaran Islam secara damai, bijaksana, dan menghargai budaya lokal oleh para wali penyebar Islam terkemuka di Jawa abad ke-15–16, diawali Maulana Malik Ibrahim, Sunan Ampel, dan Sunan Giri.',
             penekanan: 'Para wali memadukan pengajaran akidah dengan solusi nyata kebutuhan rakyat: pertanian, irigasi, pengobatan, pendidikan pesantren, hingga permainan tradisional anak.',
           },
-          artikel: {
-            judul: 'Artikel SIBER: Dari Pesantren Ampeldenta hingga Tembang Dolanan Giri',
+          teksBacaan: {
+            judul: 'Jejak Dakwah Santun dari Gresik Menuju Ampeldenta Surabaya',
             isi: [
-              'Perjalanan dakwah Wali Songo berawal kuat di pesisir Jawa Timur yang sangat dekat dengan Sidoarjo. Maulana Malik Ibrahim (Sunan Gresik) datang ke Desa Leran dan Sembalo, membuka warung bahan pokok murah, mengobati masyarakat sakit, serta mengajarkan sistem pengairan sawah agar rakyat makmur sebelum mengenal ajaran Islam.',
-              'Tongkat estafet diteruskan keponakannya, Raden Rahmat atau Sunan Ampel di Surabaya, yang mendirikan Pesantren Ampeldenta sebagai kawah candradimuka lahirnya wali-wali penerus. Sunan Ampel terkenal dengan ajaran Moh Limo—menolak lima perbuatan merusak masyarakat—sementara muridnya, Sunan Giri di Gresik, menciptakan permainan edukatif anak seperti Cublak-Cublak Suweng dan Jamuran.',
+              'Pada awal abad ke-15, Maulana Malik Ibrahim berdakwah di Desa Leran dan Sembalo, Gresik. Beliau tidak memaksa penduduk memeluk Islam, melainkan membuka warung kebutuhan pokok dengan harga terjangkau, mengobati orang sakit dengan obat herbal, dan membantu pengairan sawah sehingga warga tertarik belajar budi pekerti Islam.',
+              'Perjuangan itu dilanjutkan Sunan Ampel di Surabaya melalui Pesantren Ampeldenta dengan filosofi Moh Limo—menjauhi main (judi), ngombe (mabuk), maling (mencuri), madat (candu), dan madon (asusila)—lalu diteruskan muridnya Sunan Giri di Gresik lewat pesantren serta permainan anak.',
             ],
-            pesanInti: 'Dakwah yang disertai keteladanan akhlak, pendidikan, dan kepedulian sosial menumbuhkan peradaban damai.',
+            sumber: 'Adaptasi Buku SKI MI Kelas VI Kemenag RI',
+          },
+          artikel: {
+            judul: 'Ringkasan Pintar: Strategi Tiga Wali Pertama di Jawa Timur',
+            isi: [
+              'Rumus cepat menghafal strategi Wali Songo di Jawa Timur: 1) Maulana Malik Ibrahim (Sunan Gresik) = jalur ekonomi, pertanian, dan pengobatan; 2) Sunan Ampel (Raden Rahmat, Surabaya) = pendidikan Pesantren Ampeldenta & Moh Limo; 3) Sunan Giri (Raden Paku, Gresik) = Pesantren Giri Kedaton & tembang dolanan anak (Jamuran, Cublak-Cublak Suweng).',
+              'Ketiga wali ini berdakwah sangat dekat dengan wilayah Sidoarjo secara geografis dan menyebarkan Islam tanpa kekerasan.',
+            ],
+            pesanInti: 'Dakwah yang disertai keteladanan akhlak, pendidikan pesantren, dan kepedulian sosial menumbuhkan peradaban damai.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Mengambil teladan Moh Limo', uraian: 'Siswa Jawa Timur menjauhi pencurian, perjudian, dan pergaulan buruk sebagai warisan nasihat Sunan Ampel Surabaya.' },
@@ -135,25 +143,48 @@ export const MAPEL_SKI: MapelData = {
           ],
           pilganKhusus: [
             {
-              soal: 'Ajaran moral "Moh Limo" yang menolak berjudi, mabuk, mencuri, madat, dan berbuat asusila diajarkan oleh ....',
-              benar: 'Sunan Ampel (Raden Rahmat)',
-              salah: ['Sunan Muria', 'Sunan Kudus', 'Sunan Gunung Jati'],
-              pembahasan: 'Sunan Ampel di Surabaya memperkenalkan falsafah Moh Limo untuk memperbaiki moralitas masyarakat.',
+              soal: 'Berdasarkan teks bacaan di atas, cara pendekatan dakwah Maulana Malik Ibrahim di Gresik agar mudah diterima masyarakat adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Dakwah Maulana Malik Ibrahim di Gresik',
+                paragraf: [
+                  'Maulana Malik Ibrahim membuka warung kebutuhan pokok berharga terjangkau, mengobati warga yang sakit, serta membantu mengatur pengairan sawah agar hasil panen penduduk meningkat.',
+                ],
+              },
+              benar: 'Membantu kebutuhan ekonomi, kesehatan, dan pertanian warga dengan ramah',
+              salah: ['Mewajibkan pajak tinggi kepada para petani desa', 'Menghapus seluruh budaya lokal secara paksa', 'Memerangi kerajaan tetangga sejak hari pertama datang'],
+              pembahasan: 'Sunan Gresik berdakwah bil hal (dengan tindakan nyata) melalui perdagangan jujur, pengobatan gratis, dan irigasi.',
               level: 'mudah',
             },
             {
-              soal: 'Wali Songo paling senior yang berdakwah di Gresik dengan membuka pengobatan gratis serta membantu pengairan pertanian warga adalah ....',
-              benar: 'Maulana Malik Ibrahim (Sunan Gresik)',
-              salah: ['Sunan Kalijaga', 'Sunan Bonang', 'Sunan Drajat'],
-              pembahasan: 'Maulana Malik Ibrahim dikenal sebagai penyebar Islam perintis di Jawa yang berdakwah lewat empati sosial.',
-              level: 'mudah',
-            },
-            {
-              soal: 'Permainan tradisional anak seperti Jamuran dan Cublak-Cublak Suweng merupakan media dakwah edukatif yang dikembangkan oleh ....',
-              benar: 'Sunan Giri (Raden Paku)',
-              salah: ['Sunan Gresik', 'Sunan Gunung Jati', 'Pangeran Diponegoro'],
-              pembahasan: 'Sunan Giri memanfaatkan tembang dolanan anak untuk menanamkan nilai kejujuran dan akhlak.',
+              soal: 'Perhatikan tabel di atas! Jika seorang pelajar menjauhi perjudian, pencurian, dan minuman keras, ia sedang mengamalkan warisan ajaran dari ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Tiga Wali Pertama di Jawa Timur',
+                kolom: ['Nama Wali', 'Kota Dakwah', 'Warisan Dakwah'],
+                baris: [
+                  ['Maulana Malik Ibrahim', 'Gresik', 'Pertanian, irigasi, pengobatan gratis'],
+                  ['Sunan Ampel', 'Surabaya', 'Pesantren Ampeldenta & ajaran Moh Limo'],
+                  ['Sunan Giri', 'Gresik', 'Pesantren Giri Kedaton & dolanan anak'],
+                ],
+              },
+              benar: 'Sunan Ampel (Raden Rahmat) di Surabaya melalui prinsip Moh Limo',
+              salah: ['Sunan Gunung Jati di Banten', 'Maulana Malik Ibrahim melalui cara irigasi sawah', 'Raja Mulawarman dari Kutai'],
+              pembahasan: 'Moh Limo (moh main, ngombe, maling, madat, madon) merupakan ajaran moral Sunan Ampel di Surabaya.',
               level: 'sedang',
+            },
+            {
+              soal: 'Amati ilustrasi anak-anak bermain dan belajar bersama di atas! Salah satu tembang dolanan tradisional anak yang digunakan Sunan Giri untuk menanamkan nilai kejujuran adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Permainan Edukatif Anak Nusantara',
+                gambarFile: GENERATED_IMAGES.gotongRoyong,
+                keterangan: 'Sunan Giri memadukan akhlak mulia dengan permainan tradisional anak.',
+              },
+              benar: 'Cublak-Cublak Suweng dan Jamuran',
+              salah: ['Lagu pop modern berbahasa asing', 'Tarik tambang antarkampung', 'Pertandingan catur internasional'],
+              pembahasan: 'Sunan Giri menciptakan permainan anak seperti Jamuran, Jelungan, dan Cublak-Cublak Suweng.',
+              level: 'mudah',
             },
           ],
         }),
@@ -195,11 +226,19 @@ export const MAPEL_SKI: MapelData = {
             definisi: 'Perpaduan harmonis nilai-nilai ajaran Islam dengan tradisi budaya Nusantara (gamelan, wayang, arsitektur menara, tembang suluk) secara damai tanpa menghilangkan identitas keislaman maupun kerukunan warga.',
             penekanan: 'Keenam wali membuktikan bahwa dakwah dapat hadir lewat musik indah, pertunjukan wayang bermakna, penghormatan keyakinan tetangga, hingga pemberdayaan fakir miskin.',
           },
-          artikel: {
-            judul: 'Artikel SIBER: Toleransi Menara Kudus dan Kepedulian Sosial Sunan Drajat',
+          teksBacaan: {
+            judul: 'Catur Piwulang Sunan Drajat dan Toleransi Menara Kudus',
             isi: [
-              'Di Kabupaten Lamongan—tidak jauh dari Gresik dan Sidoarjo—Raden Qasim atau Sunan Drajat mengajarkan filosofi kepedulian sosial Catur Piwulang: berilah tongkat kepada yang buta, makan kepada yang lapar, pakaian kepada yang telanjang, dan payung kepada yang kehujanan. Artinya, ilmu harus berujung pada pertolongan nyata bagi kaum lemah.',
-              'Sementara itu, Sunan Kalijaga dan Sunan Bonang menggubah gamelan serta cerita wayang kulit menjadi syiar akhlak. Di Kudus, Ja’far Shadiq atau Sunan Kudus membangun Menara Kudus menyerupai candi dan mengimbau umat Islam menghormati umat Hindu setempat dengan tidak menyembelih sapi—wujud toleransi luhur bangsa Indonesia.',
+              'Di pesisir Lamongan, Raden Qasim atau Sunan Drajat terkenal sangat peduli kepada kaum dhuafa melalui ajaran Catur Piwulang: berilah tongkat kepada yang buta, pangan kepada yang lapar, sandang kepada yang membutuhkan, dan payung kepada yang kehujanan.',
+              'Sementara di Kudus, Ja’far Shadiq (Sunan Kudus) membangun Menara Kudus yang memadukan arsitektur Jawa-Hindu dengan masjid, serta mengimbau umat Islam tidak menyembelih sapi demi menghormati perasaan umat Hindu setempat dan menggantinya dengan kerbau.',
+            ],
+            sumber: 'Adaptasi Buku SKI MI Kelas VI Kemenag RI',
+          },
+          artikel: {
+            judul: 'Ringkasan Pintar: Hafal Cepat Enam Wali Songo & Media Dakwahnya',
+            isi: [
+              'Hafalkan pasangan nama wali dan ciri khasnya: Bonang = gamelan bonang & suluk; Drajat = sosial Catur Piwulang; Kalijaga = wayang kulit & Sekaten; Kudus = Menara Kudus & toleransi sapi-kerbau; Muria = lereng gunung bersama petani & tembang Sinom-Kinanti; Gunung Jati = ulama sekaligus pemimpin Kesultanan Cirebon-Banten.',
+              'Keenam wali membuktikan bahwa dakwah dapat hadir lewat musik indah, pertunjukan wayang bermakna, penghormatan keyakinan tetangga, hingga pemberdayaan fakir miskin.',
             ],
             pesanInti: 'Dakwah Wali Songo mengajarkan seni yang mendidik, toleransi antarumat beragama, dan keberpihakan kepada rakyat kecil.',
           },
@@ -271,25 +310,49 @@ export const MAPEL_SKI: MapelData = {
           ],
           pilganKhusus: [
             {
-              soal: 'Wali Songo yang sangat terkenal menjunjung toleransi dengan membangun Menara Kudus serta mengimbau penyembelihan kerbau sebagai pengganti sapi adalah ....',
-              benar: 'Sunan Kudus',
-              salah: ['Sunan Gresik', 'Sunan Bonang', 'Sunan Ampel'],
-              pembahasan: 'Ja’far Shadiq (Sunan Kudus) menghormati umat Hindu setempat dengan tidak menyembelih sapi saat berkurban.',
+              soal: 'Berdasarkan teks bacaan di atas, alasan Sunan Kudus mengimbau umat Islam berkurban kerbau sebagai pengganti sapi di Kudus adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Toleransi Sunan Kudus',
+                paragraf: [
+                  'Sunan Kudus membangun Menara Kudus bergaya akulturasi dan mengimbau umat Islam mengganti hewan kurban sapi menjadi kerbau demi menghormati keyakinan umat Hindu di sekitarnya.',
+                ],
+              },
+              benar: 'Menghormati keyakinan tetangga umat Hindu demi menjaga kerukunan dan toleransi',
+              salah: ['Karena di Jawa Tengah tidak pernah ada hewan sapi', 'Untuk melarang warga memasak daging saat hari raya', 'Agar bangunan Menara Kudus terlihat lebih tinggi'],
+              pembahasan: 'Larangan menyembelih sapi di Kudus merupakan teladan toleransi budaya dan agama dari Sunan Kudus.',
               level: 'mudah',
             },
             {
-              soal: 'Ajaran kepedulian sosial "Catur Piwulang" (memberi tongkat bagi yang buta, pangan bagi yang lapar, sandang, dan payung) dipopulerkan oleh ....',
-              benar: 'Sunan Drajat',
-              salah: ['Sunan Kalijaga', 'Sunan Muria', 'Sunan Gunung Jati'],
-              pembahasan: 'Raden Qasim (Sunan Drajat) di Lamongan terkenal karena keberpihakannya pada pengentasan kemiskinan melalui Catur Piwulang.',
-              level: 'sedang',
-            },
-            {
-              soal: 'Satu-satunya tokoh Wali Songo yang berkiprah di Jawa Barat serta merangkap sebagai pemimpin pemerintahan di Cirebon adalah ....',
+              soal: 'Perhatikan tabel di atas! Tokoh Wali Songo yang berdakwah hingga menjadi pemimpin pemerintahan di Kesultanan Cirebon dan Banten adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Enam Wali Songo dan Ciri Khas Dakwahnya',
+                kolom: ['Nama Wali', 'Wilayah', 'Ciri Khas Utama'],
+                baris: [
+                  ['Sunan Bonang', 'Tuban', 'Gamelan bonang & Suluk Wijil'],
+                  ['Sunan Drajat', 'Lamongan', 'Kepedulian sosial Catur Piwulang'],
+                  ['Sunan Kalijaga', 'Demak & Jateng', 'Wayang kulit & gamelan Sekaten'],
+                  ['Sunan Gunung Jati', 'Cirebon & Banten', 'Pemimpin kesultanan adil & syiar Islam'],
+                ],
+              },
               benar: 'Sunan Gunung Jati (Syarif Hidayatullah)',
-              salah: ['Sunan Giri', 'Sunan Bonang', 'Sunan Kudus'],
-              pembahasan: 'Sunan Gunung Jati berperan sebagai ulama sekaligus pemimpin Kesultanan Cirebon dan penyebar Islam ke Banten.',
+              salah: ['Sunan Bonang', 'Sunan Drajat', 'Sunan Kalijaga'],
+              pembahasan: 'Sunan Gunung Jati adalah satu-satunya Wali Songo yang juga berperan sebagai kepala pemerintahan (Sultan) di Cirebon.',
               level: 'mudah',
+            },
+            {
+              soal: 'Amati ilustrasi seni budaya Nusantara di atas! Tokoh Wali Songo yang sangat mahir berdakwah menggunakan pertunjukan seni wayang kulit di Demak adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Akulturasi Seni Budaya Nusantara',
+                gambarFile: GENERATED_IMAGES.budayaBatikRemo,
+                keterangan: 'Seni budaya tradisional dimanfaatkan Wali Songo untuk menanamkan nilai kebaikan.',
+              },
+              benar: 'Sunan Kalijaga (Raden Mas Syahid)',
+              salah: ['Maulana Malik Ibrahim', 'Sunan Giri', 'Sunan Gunung Jati'],
+              pembahasan: 'Sunan Kalijaga terkenal menyempurnakan wayang kulit sebagai media dakwah Islam yang santun.',
+              level: 'sedang',
             },
           ],
         }),

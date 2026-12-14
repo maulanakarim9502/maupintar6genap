@@ -70,6 +70,14 @@ export const MAPEL_FIKIH: MapelData = {
             ],
             pesanInti: 'Pastikan setiap makanan dan minuman memenuhi tiga syarat: halal zatnya, halal cara mendapatkannya, dan thayyib bagi kesehatan.',
           },
+          teksBacaan: {
+            judul: 'Memilih Jajanan Halal dan Thayyib di Pasar Porong',
+            isi: [
+              'Saat jam pulang madrasah, Hasan dan Farhan mampir ke sentra kuliner dekat Pasar Porong untuk membeli camilan. Mereka memilih stan olahan kerupuk ikan dan bandeng presto yang memasang sertifikat Halal resmi dari Kemenag.',
+              'Farhan juga memeriksa tanggal kedaluwarsa dan kemasan makanan agar tidak rusak atau berjamur. Hasan mengingat pesan guru Fikih bahwa seorang muslim wajib memastikan apa yang masuk ke dalam tubuhnya berstatus halalan thayyiban: halal zatnya, diperoleh dengan uang jujur, dan menyehatkan tubuh.',
+            ],
+            sumber: 'Teks bacaan Fikih MI Kelas VI berkonteks pasar tradisional Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Olahan bandeng dan udang tambak', uraian: 'Ikan bandeng asap dan kerupuk udang Sidoarjo halal dikonsumsi meski ikan sudah mati di darat tanpa disembelih.' },
             { konteks: 'Sekolah', judul: 'Memeriksa label Halal & tanggal kedaluwarsa', uraian: 'Membaca kemasan minuman kotak di kantin madrasah sebelum membayar kepada penjual.' },
@@ -135,6 +143,36 @@ export const MAPEL_FIKIH: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Memilih Jajanan Halal dan Thayyib di Pasar Porong", dua tindakan cermat yang dilakukan oleh Farhan sebelum membeli jajanan adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Memilih Jajanan Halal dan Thayyib di Pasar Porong',
+                paragraf: [
+                  'Mereka memilih stan olahan kerupuk ikan dan bandeng presto yang memasang sertifikat Halal resmi dari Kemenag. Farhan juga memeriksa tanggal kedaluwarsa dan kemasan makanan agar tidak rusak atau berjamur.',
+                ],
+              },
+              benar: 'Memilih produk bersertifikat Halal dan memeriksa tanggal kedaluwarsa kemasan',
+              salah: ['Memilih jajanan termurah tanpa melihat label halal', 'Membeli makanan yang kemasannya sudah rusak', 'Meminta diskon besar tanpa memeriksa mutu makanan'],
+              pembahasan: 'Sikap teliti seorang muslim ditunjukkan dengan memeriksa sertifikat Halal resmi dan masa kedaluwarsa kemasan.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel klasifikasi halal dan haram di atas! Makanan yang zat asalnya halal tetapi menjadi haram karena didapat melalui cara yang melanggar syariat (seperti mencuri) disebut ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Klasifikasi Halal dan Haram dalam Hukum Fikih',
+                kolom: ['Kategori', 'Penjelasan Fikih', 'Contoh Nyata'],
+                baris: [
+                  ['Haram Lidzatihi', 'Dilarang karena zat aslinya haram', 'Daging babi, darah cair, minuman keras'],
+                  ['Haram Lighairihi', 'Zatnya halal namun didapat dengan cara batil', 'Makanan hasil mencuri, menipu, uang haram'],
+                ],
+              },
+              benar: 'Haram lighairihi',
+              salah: ['Haram lidzatihi', 'Halalan thayyiban', 'Halal mutlaqan'],
+              pembahasan: 'Haram lighairihi adalah makanan yang zatnya halal namun berubah haram karena cara perolehannya melanggar syariat.',
+              level: 'mudah',
+            },
             {
               soal: 'Menurut hadis Nabi Muhammad saw., dua jenis bangkai hewan yang tetap halal dikonsumsi meskipun mati tanpa disembelih adalah ....',
               benar: 'Ikan dan belalang',
@@ -204,6 +242,14 @@ export const MAPEL_FIKIH: MapelData = {
             ],
             pesanInti: 'Kejujuran dalam transaksi dan rasa hormat terhadap barang milik orang lain menjaga kepercayaan dan keberkahan hidup.',
           },
+          teksBacaan: {
+            judul: 'Etika Muamalah Jujur di Koperasi Madrasah Porong',
+            isi: [
+              'Di koperasi madrasah, siswa kelas VI mempraktikkan rukun jual beli saat membeli buku tulis dan pensil. Ada akad ijab kabul yang jelas dan penjual menerangkan jika ada barang yang memiliki sedikit cacat produksi.',
+              'Pada saat yang sama, seorang siswa menemukan sebuah tempat pensil tertinggal di atas meja koperasi. Alih-alih membawanya pulang, ia segera menyerahkan barang temuan (luqathah) tersebut kepada pengurus koperasi untuk diumumkan kepada pemiliknya.',
+            ],
+            sumber: 'Teks bacaan Fikih Muamalah MI Kelas VI tentang jual beli dan luqathah.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Kantin kejujuran & koperasi siswa', uraian: 'Siswa mengambil jajanan, membayar pas sesuai harga label, dan tidak menyembunyikan barang.' },
             { konteks: 'Rumah', judul: 'Mengembalikan barang pinjaman (‘ariyah)', uraian: 'Meminjam buku cerita kakak lalu merawatnya agar tidak terlipat dan mengembalikan sesuai janji.' },
@@ -269,6 +315,50 @@ export const MAPEL_FIKIH: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Etika Muamalah Jujur di Koperasi Madrasah Porong", tindakan siswa yang menemukan tempat pensil di meja koperasi dan menyerahkannya ke pengurus merupakan contoh penanganan ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Etika Muamalah Jujur di Koperasi Madrasah Porong',
+                paragraf: [
+                  'Seorang siswa menemukan sebuah tempat pensil tertinggal di atas meja koperasi. Alih-alih membawanya pulang, ia segera menyerahkan barang temuan (luqathah) tersebut kepada pengurus koperasi untuk diumumkan kepada pemiliknya.',
+                ],
+              },
+              benar: 'Barang temuan (luqathah) yang wajib diumumkan',
+              salah: ['Barang pinjaman (‘ariyah) yang boleh dimiliki bebas', 'Perbuatan ghashab yang dihalalkan', 'Hadiah cuma-cuma dari pengurus koperasi'],
+              pembahasan: 'Barang yang tercecer dan tidak diketahui pemiliknya disebut luqathah, wajib dijaga dan diumumkan agar kembali ke pemiliknya.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel perbandingan konsep muamalah di atas, perbuatan mengambil atau memakai barang milik orang lain tanpa izin meskipun berniat mengembalikannya disebut ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Konsep Muamalah Fikih',
+                kolom: ['Istilah Muamalah', 'Pengertian Singkat', 'Hukum & Adab Utama'],
+                baris: [
+                  ['‘Ariyah', 'Meminjam barang dengan izin pemilik', 'Dianjurkan; wajib dirawat dan dikembalikan'],
+                  ['Ghashab', 'Mengambil/memakai hak orang tanpa izin', 'Haram/berdosa; wajib segera dikembalikan'],
+                  ['Luqathah', 'Barang temuan di tempat umum', 'Wajib diumumkan kepada pemiliknya'],
+                ],
+              },
+              benar: 'Ghashab',
+              salah: ['‘Ariyah', 'Jual beli', 'Mudharabah'],
+              pembahasan: 'Ghashab adalah memanfaatkan hak milik orang lain tanpa izin, hukumnya haram dan berdosa.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan gambar ilustrasi tolong-menolong siswa di atas! Nilai utama yang mendasari akad pinjam-meminjam (‘ariyah) antar-teman adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Kejujuran Siswa',
+                gambarFile: GENERATED_IMAGES.gotongRoyong,
+                keterangan: 'Kerja sama, tolong-menolong, dan saling menjaga amanah di madrasah.',
+              },
+              benar: 'Tolong-menolong dalam kebaikan dan menjaga amanah barang pinjaman',
+              salah: ['Mencari keuntungan uang sewa dari teman', 'Memakai barang teman hingga rusak lalu ditinggalkan', 'Menolak meminjamkan barang selamanya'],
+              pembahasan: 'Akad ‘ariyah dibangun atas dasar ta’awun (tolong-menolong) tanpa pamrih dan menjaga keutuhan barang.',
+              level: 'sedang',
+            },
             {
               soal: 'Memakai sandal atau alat tulis teman tanpa meminta izin terlebih dahulu meskipun berniat akan mengembalikannya disebut perbuatan ....',
               benar: 'Ghashab',

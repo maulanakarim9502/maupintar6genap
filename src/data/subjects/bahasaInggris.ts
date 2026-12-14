@@ -67,6 +67,14 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
             ],
             pesanInti: 'Semua subjek + will + Verb 1. Untuk kalimat negatif, gunakan will not atau singkatannya won\'t.',
           },
+          teksBacaan: {
+            judul: "Raka's Plan for Next Sunday",
+            isi: [
+              'Next Sunday morning, Raka will wake up early at 5 a.m. He will pack his jacket, hat, and camera because his family will visit Mount Bromo in East Java.',
+              'Raka will not bring his heavy schoolbooks, but he will write a short diary about the sunrise and share it in his English class on Monday.',
+            ],
+            sumber: 'Original Grade 6 English reading passage.',
+          },
           rumus: [
             { nama: 'Positif (+)', ekspresi: 'Subject + will + Verb 1 + Object', keterangan: 'I will go to Bromo tomorrow.' },
             { nama: 'Negatif (-)', ekspresi: 'Subject + will not (won\'t) + Verb 1', keterangan: 'She will not watch TV tonight.' },
@@ -145,11 +153,31 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
               level: 'mudah',
             },
             {
-              soal: 'Bentuk negatif yang benar dari kalimat "She will cook fried rice tonight" adalah ....',
-              benar: 'She will not cook fried rice tonight.',
-              salah: ['She does not will cook fried rice.', 'She will not cooks fried rice.', 'She will not cooking fried rice.'],
-              pembahasan: 'Bentuk negatif memakai will not (won\'t) + Verb 1 (cook).',
-              level: 'sedang',
+              soal: 'Based on the text "Raka\'s Plan for Next Sunday", what will Raka write and share in his English class on Monday?',
+              stimulus: {
+                jenis: 'teks',
+                judul: "Raka's Plan for Next Sunday",
+                paragraf: [
+                  'His family will visit Mount Bromo in East Java. Raka will not bring schoolbooks, but he will write a short diary about the sunrise and share it on Monday.',
+                ],
+              },
+              benar: 'A short diary about the sunrise at Mount Bromo',
+              salah: ['A math homework about triangles', 'A shopping list for the market', 'A song about rainy days'],
+              pembahasan: 'In the text, Raka will write a short diary about the sunrise.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Look at the Simple Future Tense pattern diagram above. Which sentence follows the correct positive pattern?',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Simple Future Tense Pattern',
+                svgKind: 'kalimat-future',
+                keterangan: 'Pattern: Subject + will + Verb 1 (base form).',
+              },
+              benar: 'They will visit Candi Pari tomorrow.',
+              salah: ['They will visiting Candi Pari tomorrow.', 'They will visited Candi Pari tomorrow.', 'They will visits Candi Pari tomorrow.'],
+              pembahasan: 'After "will", always use base verb (Verb 1) = visit.',
+              level: 'mudah',
             },
           ],
         }),
@@ -192,6 +220,14 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
               'Jangan lupa! Untuk alat transportasi bermesin atau kendaraan umum pakai "by" (by bus, by train, by plane), sedangkan berjalan kaki memakai "on foot" (bukan by foot).',
             ],
             pesanInti: 'Where = tempat, When = waktu, Who = orang, How = cara/kendaraan, What = kegiatan.',
+          },
+          teksBacaan: {
+            judul: 'Going to Malang by Train from Porong Station',
+            isi: [
+              'During the school holiday next month, Aisyah and her parents will go to Malang. They will travel by train from Porong Station in the morning.',
+              'At the amusement park in Batu, Aisyah will take many photos and buy fresh apple chips as souvenirs for her classmates in Sidoarjo.',
+            ],
+            sumber: 'Original Grade 6 English passage with Sidoarjo context.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Naik kereta dari Stasiun Porong', uraian: 'We will go to Malang by train from Porong Station next week.' },
@@ -264,6 +300,23 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
               benar: 'When',
               salah: ['Where', 'What', 'Who'],
               pembahasan: '"Next Sunday morning" adalah keterangan waktu, jadi kata tanyanya "When" (kapan).',
+              level: 'mudah',
+            },
+            {
+              soal: 'Look at the WH-Questions table above. To ask about the PLACE someone will visit on holiday, the right question word is ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'WH-Questions for Holiday Plans',
+                kolom: ['Question Word', 'Meaning', 'Example'],
+                baris: [
+                  ['Where', 'Ke mana / Di mana', 'Where will you go?'],
+                  ['When', 'Kapan', 'When will you go?'],
+                  ['How', 'Naik apa / Bagaimana', 'How will you go?'],
+                ],
+              },
+              benar: 'Where',
+              salah: ['When', 'How', 'Who'],
+              pembahasan: '"Where" asks about a place or destination.',
               level: 'mudah',
             },
             {
@@ -449,6 +502,14 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
             ],
             pesanInti: 'He/She/1 nama → wants to be. I/You/We/They → want to be.',
           },
+          teksBacaan: {
+            judul: 'Reading Passage: Future Dreams in Class VI',
+            isi: [
+              'Today the teacher asks sixth-grade students in Porong about their future jobs. Made says, "I want to be a pilot because I love seeing airplanes at Juanda Airport in Sidoarjo." Cici smiles and says she wants to be a doctor so she can examine and help sick people at a hospital.',
+              'Meanwhile, Budi wants to be an engineer who builds strong bridges and clean solar schools. All students learn to respect every useful profession and study hard to achieve their dreams.',
+            ],
+            sumber: 'Original Grade 6 English reading passage (Juanda Sidoarjo context).',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Menyatakan cita-cita sendiri', uraian: 'I want to be a teacher. I will teach students at school.' },
             { konteks: 'Rumah', judul: 'Menyatakan cita-cita teman/saudara', uraian: 'Made wants to be a pilot. He wants to fly an airplane.' },
@@ -497,6 +558,15 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.profesiCitaCita,
+              caption: 'Ilustrasi empat profesi impian siswa: dokter (doctor), pilot (pilot), guru (teacher), dan ahli pertanian/peneliti (agricultural scientist/farmer). Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Empat profesi: doctor, pilot, teacher, farmer/scientist',
+              prompt: 'Educational illustration of doctor, pilot, teacher, agricultural scientist',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: GENERATED_IMAGES.energiTerbarukan,
               caption: 'Ilustrasi lingkungan sekolah tempat siswa belajar meraih cita-cita. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
               alt: 'Sekolah dasar tempat meraih cita-cita',
@@ -507,6 +577,32 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Look at the profession illustration above! Who flies an airplane at Juanda Airport and wears a dark blue captain uniform with wings badge?',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Look at the Four Professions',
+                gambarFile: GENERATED_IMAGES.profesiCitaCita,
+                keterangan: 'Four future professions: doctor, pilot, teacher, and farmer/agricultural scientist.',
+              },
+              benar: 'A pilot',
+              salah: ['A chef', 'A firefighter', 'A postman'],
+              pembahasan: 'In the second panel, the person wearing a uniform with airplane emblem flies an airplane as a pilot.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Look at the first and third panels in the profession picture above. Where do a doctor and a teacher work respectively?',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Identify Professions & Workplaces',
+                gambarFile: GENERATED_IMAGES.profesiCitaCita,
+                keterangan: 'Panel 1 shows a doctor with a stethoscope; Panel 3 shows a teacher holding "Sejarah Indonesia".',
+              },
+              benar: 'Hospital and School',
+              salah: ['Airport and Market', 'Post office and Kitchen', 'Train station and Bakery'],
+              pembahasan: 'A doctor works at a hospital, while a teacher teaches students at a school.',
+              level: 'mudah',
+            },
             {
               soal: 'Cici ... to be a doctor because she wants to help sick people.',
               benar: 'wants',
@@ -623,6 +719,15 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.profesiCitaCita,
+              caption: 'Ilustrasi profesi impian untuk menginspirasi paragraf "My Dream". Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Empat profesi impian siswa',
+              prompt: 'Educational illustration of four professions',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: GENERATED_IMAGES.tambakSidoarjo,
               caption: 'Ilustrasi Nadia mengamati alam Sidoarjo untuk meraih impiannya menjadi ilmuwan. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
               alt: 'Siswi mengamati alam dengan buku catatan',
@@ -635,9 +740,29 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           pilganKhusus: [
             {
               soal: 'Based on the text "Nadia\'s Dream", what does Nadia want to be?',
+              stimulus: {
+                jenis: 'teks',
+                judul: "Nadia's Dream",
+                paragraf: [
+                  'When I grow up, I want to be a scientist because I want to protect our environment and rivers. To reach my dream, I will study hard and read many books.',
+                ],
+              },
               benar: 'A scientist',
               salah: ['A pilot', 'A chef', 'A firefighter'],
               pembahasan: 'Di dalam teks tertulis: "When I grow up, I want to be a scientist".',
+              level: 'mudah',
+            },
+            {
+              soal: 'Look at the third panel of the picture above. If Dina says "I want to teach History at school when I grow up", her dream profession is ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Look at the Dream Professions Picture',
+                gambarFile: GENERATED_IMAGES.profesiCitaCita,
+                keterangan: 'Panel 3 shows a teacher holding "Sejarah Indonesia" book.',
+              },
+              benar: 'a teacher',
+              salah: ['a pilot', 'a doctor', 'a mechanic'],
+              pembahasan: 'Someone who teaches students at school is a teacher.',
               level: 'mudah',
             },
             {

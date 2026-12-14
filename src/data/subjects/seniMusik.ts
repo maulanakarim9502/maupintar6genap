@@ -69,6 +69,14 @@ export const MAPEL_SENI_MUSIK: MapelData = {
             ],
             pesanInti: 'Ketepatan intonasi, kejelasan artikulasi, dan pernapasan diafragma membuat nyanyian terdengar harmonis baik solo maupun paduan suara.',
           },
+          teksBacaan: {
+            judul: 'Latihan Solfeggio Paduan Suara Kelas VI',
+            isi: [
+              'Bu Laras memulai latihan paduan suara dengan pemanasan pernapasan diafragma. Siswa diminta meletakkan tangan di perut bawah agar terasa mengembang saat menghirup napas dan bahu tetap rileks.',
+              'Setelah itu mereka membaca tangga nada C Mayor 1-2-3-4-5-6-7-1 tinggi sambil berlatih artikulasi huruf hidup A-I-U-E-O sebelum menyanyikan lagu wajib Syukur dengan nuansa khidmat.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis kegiatan seni musik sekolah.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Latihan paduan suara upacara', uraian: 'Siswa kelas 6 menyanyikan lagu Hari Merdeka dengan tempo cepat, dinamika tegas, dan artikulasi vokal yang bulat.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Menyanyikan lagu Rek Ayo Rek', uraian: 'Menampilkan lagu daerah Jawa Timur bertangga nada mayor ceria dengan iringan tepuk ritmis.' },
@@ -156,6 +164,36 @@ export const MAPEL_SENI_MUSIK: MapelData = {
               pembahasan: 'Phrasering mengatur ketepatan berhenti dan mengambil napas sesuai kesatuan kalimat lirik lagu.',
               level: 'sedang',
             },
+            {
+              soal: 'Perhatikan diagram paranada notasi balok C Mayor di atas! Urutan nama nada untuk angka 1–3–5 (akor dasar mayor) adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Tangga Nada C Mayor',
+                svgKind: 'notasi-musik',
+                keterangan: 'Paranada notasi balok beserta padanan notasi angka 1 sampai 7 dan 1 tinggi.',
+              },
+              benar: 'Do – Mi – Sol',
+              salah: ['Re – Fa – La', 'Mi – Sol – Si', 'Fa – La – Do tinggi'],
+              pembahasan: 'Pada tangga nada C = Do, angka 1 adalah Do, angka 3 adalah Mi, dan angka 5 adalah Sol.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel karakter tangga nada di bawah ini, lagu daerah Jawa Timur "Rek Ayo Rek" berkarakter riang gembira karena memakai tangga nada ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Karakter Tangga Nada',
+                kolom: ['Jenis Tangga Nada', 'Susunan / Ciri', 'Contoh Lagu'],
+                baris: [
+                  ['Diatonis Mayor', 'Interval 1-1-1/2-1-1-1-1/2, riang & bersemangat', 'Maju Tak Gentar, Rek Ayo Rek'],
+                  ['Diatonis Minor', 'Interval 1-1/2-1-1-1/2-1-1, syahdu & khidmat', 'Syukur, Gugur Bunga'],
+                  ['Pentatonis', 'Lima nada khas karawitan Nusantara', 'Suwe Ora Jamu'],
+                ],
+              },
+              benar: 'Diatonis mayor',
+              salah: ['Diatonis minor', 'Kromatis delapan belas nada', 'Pentatonis minor sedih'],
+              pembahasan: 'Sesuai tabel, lagu yang bersemangat dan riang gembira menggunakan tangga nada diatonis mayor.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -203,6 +241,14 @@ export const MAPEL_SENI_MUSIK: MapelData = {
               'Agar bunyi ansambel terdengar rapi, dibutuhkan seorang dirigen atau pemimpin ketukan dan latihan mendengarkan bunyi teman di samping kita. Dari latihan ansambel, siswa belajar tanggung jawab, kesabaran, dan saling menghargai peran masing-masing.',
             ],
             pesanInti: 'Ansambel campuran menyatukan fungsi ritmis, melodis, dan harmonis dalam satu kesatuan irama yang teratur.',
+          },
+          teksBacaan: {
+            judul: 'Pertunjukan Ansambel Lagu Daerah di Aula Sekolah',
+            isi: [
+              'Regu musik kelas VI tampil membawakan lagu daerah di aula. Tiga siswa meniup pianika memainkan melodi utama lagu, satu siswa mengiringi akor dengan gitar akustik, dan dua siswa memukul kendang serta marakas untuk menjaga ketukan birama.',
+              'Selama tampil, seluruh pemain selalu menatap gerakan tangan dirigen sehingga tempo awal hingga penutup tetap kompak dan seimbang.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis kegiatan pentas musik kelas VI.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Ansambel campuran kelas 6', uraian: 'Pianika membawakan melodi Ampar-Ampar Pisang sementara kendang dan triangle menjaga ketukan birama 4/4.' },
@@ -288,6 +334,37 @@ export const MAPEL_SENI_MUSIK: MapelData = {
               salah: ['Tifa', 'Angklung', 'Ketipung'],
               pembahasan: 'Sasando merupakan alat musik petik berdawai khas Rote, NTT, dengan resonator anyaman daun lontar.',
               level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Pertunjukan Ansambel Lagu Daerah di Aula Sekolah", peran gitar akustik dan marakas dalam regu musik kelas VI secara berurutan adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Pertunjukan Ansambel Lagu Daerah di Aula Sekolah',
+                paragraf: [
+                  'Pianika memainkan melodi utama, gitar mengiringi akor lagu, sedangkan kendang dan marakas menjaga ketukan birama.',
+                ],
+              },
+              benar: 'Gitar sebagai pengiring harmonis dan marakas sebagai pengatur ritmis',
+              salah: ['Gitar sebagai ritmis dan marakas sebagai melodi utama', 'Keduanya hanya hiasan panggung tanpa suara', 'Marakas sebagai dirigen pemimpin tempo'],
+              pembahasan: 'Gitar memainkan akor pengiring (harmonis) sementara marakas menjaga ketukan (ritmis).',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel klasifikasi fungsi alat musik di bawah ini, pasangan kelompok alat musik yang seluruhnya berfungsi menjaga ketukan ritmis adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Klasifikasi Fungsi Alat Musik',
+                kolom: ['Kelompok Fungsi', 'Peran dalam Ansambel', 'Contoh Alat Musik'],
+                baris: [
+                  ['Ritmis', 'Pengatur irama dan ketukan dasar', 'Kendang, tifa, tamborin, triangle'],
+                  ['Melodis', 'Pembawa rangkaian nada utama', 'Pianika, rekorder, suling bambu'],
+                  ['Harmonis', 'Pengiring akor dan harmoni nada', 'Gitar, sasando, kolintang'],
+                ],
+              },
+              benar: 'Kendang, tifa, dan triangle',
+              salah: ['Pianika, gitar, dan suling', 'Sasando, rekorder, dan tamborin', 'Kolintang, pianika, dan biola'],
+              pembahasan: 'Sesuai tabel, kendang, tifa, tamborin, dan triangle termasuk kelompok alat musik ritmis.',
+              level: 'mudah',
             },
           ],
         }),

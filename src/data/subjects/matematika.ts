@@ -1,3 +1,4 @@
+import { GENERATED_IMAGES } from '../../config/appConfig';
 import type { MapelData, SumberMeta } from '../../types/curriculum';
 import { buildSubBab } from '../builder';
 
@@ -7,7 +8,7 @@ const BUKU_MTK: SumberMeta = {
   penulis: 'Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, dkk.',
   penerbit: 'Pusat Perbukuan, Kemendikbudristek (SIBI)',
   tahun: 2022,
-  halaman: 'Bab 3–4 (Semester Genap)',
+  halaman: 'Bab 3–4 (Semester Genap) & Pengayaan SIBER',
   url: 'https://buku.kemdikbud.go.id',
 };
 
@@ -20,9 +21,9 @@ export const MAPEL_MATEMATIKA: MapelData = {
   warnaBlok: '#d97706',
   warnaAksen: '#f59e0b',
   ikon: 'kubus',
-  deskripsi: 'Kubus dan balok (mengonstruksi, mengurai, visualisasi spasial tampak depan-atas-samping, lokasi pada peta berpetak) serta peluang (skala peluang dan membandingkan peluang kejadian).',
+  deskripsi: 'Sesuai buku SIBI Matematika Kelas VI (Bab 3–4) & modul SIBER: Kubus dan balok, peta berpetak, peluang kejadian, serta pengayaan bangun ruang lengkung (tabung, kerucut, bola), simetri, dan pengolahan data (mean, median, modus).',
   bukuUtama: BUKU_MTK,
-  cpUtama: 'Mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya), mengenali visualisasi spasial, menentukan lokasi pada peta berpetak, serta menentukan dan membandingkan peluang kejadian sederhana.',
+  cpUtama: 'Mengonstruksi dan mengurai kubus/balok, mengenali visualisasi spasial, lokasi pada peta berpetak, menghitung peluang, serta menganalisis volume tabung/kerucut, simetri, dan ukuran pemusatan data.',
   bab: [
     {
       id: 'mtk-b3',
@@ -69,6 +70,14 @@ export const MAPEL_MATEMATIKA: MapelData = {
               'Sementara itu, jika kamu bergeser ke sebelah kanan dan melihat dari samping, balok yang pendek tertutup oleh menara 2 kotak di belakangnya, sehingga yang terlihat hanyalah satu menara tinggi 2 kotak (Tampak Samping). Keterampilan melihat dari tiga arah ini sangat berguna saat mengemas dus oleh-oleh kerupuk udang Sidoarjo maupun merancang denah bangunan!',
             ],
             pesanInti: 'Tampak depan memperlihatkan lebar & tinggi; tampak atas memperlihatkan panjang & lebar; tampak samping memperlihatkan kedalaman & tinggi.',
+          },
+          teksBacaan: {
+            judul: 'Mengemas Kardus Kerupuk Udang & Susunan Blok Satuan',
+            isi: [
+              'Di ruang praktik Matematika kelas VI Porong, setiap kelompok menyiapkan 12 kubus kayu satuan dan sebuah kardus balok oleh-oleh kerupuk udang Sidoarjo berukuran panjang 20 cm, lebar 15 cm, dan tinggi 10 cm (volume 3.000 cm³).',
+              'Siswa menyusun menara bertingkat dari kubus satuan lalu menggambar bentuk 2D-nya dari tiga arah: tampak depan, tampak atas, dan tampak samping. Mereka juga membuktikan bahwa kubus memiliki tepat 11 pola jaring-jaring berbeda tanpa sisi bertumpuk.',
+            ],
+            sumber: 'Teks praktikum Matematika orisinal konteks Sidoarjo/Porong.',
           },
           rumus: [
             { nama: 'Volume Kubus', ekspresi: 'V = s × s × s = s³', keterangan: 's = panjang rusuk/sisi kubus' },
@@ -147,6 +156,15 @@ export const MAPEL_MATEMATIKA: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.jaringJaringKubus,
+              caption: 'Ilustrasi kubus 3×3×3 (27 kubus satuan) dan bentangan jaring-jaring kubus 6 persegi pola 1-4-1. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Kubus satuan 3x3x3 dan jaring-jaring kubus pola T',
+              prompt: 'Educational diagram unit cube 3x3x3 and cube net',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: '',
               caption: 'Diagram skematik akurat kubus dan balok beserta label sisi, rusuk, dan titik sudut (SVG presisi, bukan gambar AI).',
               alt: 'Diagram kubus dan balok',
@@ -168,6 +186,19 @@ export const MAPEL_MATEMATIKA: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Perhatikan gambar kubus besar sebelah kiri dan jaring-jaring berbentuk huruf T sebelah kanan. Jumlah seluruh kubus satuan pada kubus berukuran 3×3×3 tersebut adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Kubus Satuan & Jaring-Jaring Kubus',
+                gambarFile: GENERATED_IMAGES.jaringJaringKubus,
+                keterangan: 'Kiri: susunan kubus 3×3×3. Kanan: bentangan jaring-jaring kubus 6 persegi (pola 1-4-1).',
+              },
+              benar: '27 kubus satuan (dan jaring terdiri atas 6 persegi)',
+              salah: ['9 kubus satuan (dan jaring 4 persegi)', '18 kubus satuan (dan jaring 5 persegi)', '36 kubus satuan (dan jaring 8 persegi)'],
+              pembahasan: 'Volume kubus 3×3×3 = 3 × 3 × 3 = 27 kubus satuan; jaring kubus selalu terdiri atas 6 sisi persegi.',
+              level: 'mudah',
+            },
             {
               soal: 'Sebuah kubus memiliki panjang rusuk 5 cm. Volume kubus tersebut adalah ....',
               benar: '125 cm³',
@@ -287,6 +318,14 @@ export const MAPEL_MATEMATIKA: MapelData = {
             ],
             pesanInti: 'Horizontal (mendatar) lebih dulu, lalu Vertikal (tegak). Jarak petak dihitung mengikuti garis kotak, bukan garis miring.',
           },
+          teksBacaan: {
+            judul: 'Membaca Denah Berpetak Menuju Candi Pari Porong',
+            isi: [
+              'Untuk kegiatan belajar luar kelas di Kecamatan Porong, Pak Guru membagikan peta berpetak kolom A–E dan baris 1–5. Sekolah ditandai di titik (A, 2) dan situs bersejarah Candi Pari ditandai di titik (D, 5).',
+              'Mengikuti aturan "jalan mendatar dulu, baru naik ke atas", siswa menghitung jalur terpendek sepanjang garis petak: bergerak 3 petak ke kanan (timur) dari A ke D, lalu 3 petak ke atas (utara) dari 2 ke 5, sehingga total jaraknya 6 petak.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis konteks lokal Porong.',
+          },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Denah berpetak Kecamatan Porong', uraian: 'Jika Sekolah ada di (A, 2) dan Candi Pari di (D, 5), maka jarak jalur petak = 3 petak ke kanan (timur) dan 3 petak ke atas (utara).' },
             { konteks: 'Sekolah', judul: 'Denah tempat duduk kelas', uraian: 'Meja Rina berada di kolom B baris ke-3, ditulis (B, 3).' },
@@ -377,6 +416,19 @@ export const MAPEL_MATEMATIKA: MapelData = {
               pembahasan: 'Mendatar: B ke F = 4 petak. Tegak: 1 ke 4 = 3 petak. Total = 4 + 3 = 7 petak.',
               level: 'sulit',
             },
+            {
+              soal: 'Amati diagram peta berpetak di atas! Jika seorang siswa berjalan dari Sekolah (A, 2) menuju Candi Pari (D, 5) mengikuti garis petak, total langkah terpendek yang ditempuh adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Peta Berpetak Lokasi Porong',
+                svgKind: 'peta-grid',
+                keterangan: 'Sekolah berada di koordinat (A, 2) dan Candi Pari berada di koordinat (D, 5).',
+              },
+              benar: '6 petak (3 ke kanan, 3 ke atas)',
+              salah: ['3 petak saja', '8 petak (4 ke kanan, 4 ke atas)', '5 petak ke kiri'],
+              pembahasan: 'Dari kolom A ke D = 3 petak ke kanan, dan dari baris 2 ke 5 = 3 petak ke atas. Total = 3 + 3 = 6 petak.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -426,6 +478,14 @@ export const MAPEL_MATEMATIKA: MapelData = {
               'Supaya adil, peluang setiap peserta harus sama besar (masing-masing 4/8 atau 1/2). Prinsip skala peluang inilah yang dipakai wasit sepak bola saat melempar koin sebelum pertandingan dimulai!',
             ],
             pesanInti: 'Permainan acak disebut adil jika semua pemain mempunyai peluang menang yang sama persis.',
+          },
+          teksBacaan: {
+            judul: 'Roda Putar Undian di Bazar Sekolah Kelas VI',
+            isi: [
+              'Saat bazar kewirausahaan kelas VI di Porong, kelompok Rina membuat roda putar berhadiah pembatas buku. Roda dibagi 8 juring sama besar: 4 berwarna hijau dan 4 berwarna biru, sehingga peluang masing-masing warna sama-sama 4/8 atau 1/2 (adil).',
+              'Di sebelahnya ada kantong tertutup berisi 7 kelereng merah, 2 biru, dan 1 hijau. Rina menjelaskan bahwa terambilnya kelereng merah berada di kategori sangat mungkin (7/10), sedangkan kelereng kuning bernilai 0 (tidak mungkin) karena tidak ada di kantong.',
+            ],
+            sumber: 'Teks bacaan Matematika orisinal berbasis kegiatan sekolah.',
           },
           rumus: [
             { nama: 'Peluang Kejadian A', ekspresi: 'P(A) = n(A) / n(S)', keterangan: 'n(A) = banyak hasil yang diharapkan, n(S) = total semua hasil mungkin' },
@@ -533,6 +593,238 @@ export const MAPEL_MATEMATIKA: MapelData = {
               salah: ['Ditambah 2 bagian hijau lagi', 'Ungu dikurangi menjadi 1 bagian', 'Semua bagian diwarnai hijau'],
               pembahasan: 'Permainan adil jika kedua pemain memiliki peluang sama, yaitu 4/8 = 1/2 untuk masing-masing warna.',
               level: 'sulit',
+            },
+            {
+              soal: 'Perhatikan diagram garis skala peluang di atas! Kejadian yang pasti selalu terjadi (nilai peluang = 1) terletak pada ujung paling kanan berlabel ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Skala Peluang',
+                svgKind: 'peluang',
+                keterangan: 'Garis skala peluang mulai dari nilai 0 hingga 1.',
+              },
+              benar: 'Pasti',
+              salah: ['Tidak Mungkin', 'Kurang Mungkin', 'Sama Mungkin'],
+              pembahasan: 'Pada skala peluang 0 sampai 1, nilai 0 berarti tidak mungkin dan nilai 1 berarti pasti terjadi.',
+              level: 'mudah',
+            },
+          ],
+        }),
+      ],
+    },
+    {
+      id: 'mtk-b5',
+      mapelId: 'matematika',
+      babNo: 5,
+      judul: 'Pengayaan SIBER: Bangun Lengkung, Simetri & Pengolahan Data',
+      ringkasan: 'Tabung, kerucut, bola, simetri lipat/putar, serta menghitung Mean, Median, dan Modus dari tabel dan diagram data.',
+      ikon: 'kubus',
+      verifikasi: true,
+      catatanVerifikasi: 'Pengayaan wajib modul SIBER Sidoarjo & buku Matematika Vol. 2 (Simetri, Tabung/Kerucut/Bola, dan Statistika Dasar Mean-Median-Modus).',
+      halamanBuku: 'Pengayaan SIBER Sem 2',
+      subBab: [
+        buildSubBab({
+          id: 'mtk-b5-s1',
+          mapelId: 'matematika',
+          mapelNama: 'Matematika',
+          babNo: 5,
+          babJudul: 'Bangun Lengkung, Simetri & Pengolahan Data',
+          subBabNo: 1,
+          subBabJudul: 'Tabung, Kerucut, Bola, Simetri & Mean-Median-Modus',
+          halamanBuku: 'Pengayaan SIBER Sem 2',
+          sumberBuku: {
+            jenis: 'modul-lokal',
+            judul: 'Modul Pendamping Sigap Belajar (SIBER) Matematika Kelas VI Semester 2',
+            penerbit: 'SIBER Sidoarjo / Pengayaan Matematika Vol. 2',
+            tahun: 2025,
+            halaman: 'Pengayaan Bangun Lengkung, Simetri & Statistika',
+          },
+          cp: ['Menghitung volume tabung dan kerucut sederhana, menentukan simetri bangun datar, serta menghitung rata-rata (mean), median, dan modus suatu data.'],
+          atp: [
+            'Menyebutkan sifat dan rumus volume tabung serta kerucut sederhana.',
+            'Menentukan jumlah sumbu simetri lipat dan tingkat simetri putar bangun datar.',
+            'Menghitung mean (rata-rata), median (nilai tengah), dan modus (nilai tersering) dari tabel data.',
+          ],
+          pengantarSuara: 'Selain kubus, balok, dan peluang, ujian sekolah dan modul SIBER juga sering menguji volume tabung, simetri bangun, serta Mean, Median, dan Modus! Ayo taklukkan bersama!',
+          pemantik: [
+            'Bagaimana cara cepat menghitung nilai rata-rata ulangan Matematikamu selama 5 kali tes?',
+            'Bangun datar apa yang memiliki sumbu simetri lipat paling banyak?',
+          ],
+          pengertian: {
+            istilahUtama: 'Bangun Lengkung, Simetri, dan Ukuran Pemusatan Data',
+            definisi: 'Tabung dan kerucut adalah bangun ruang dengan alas lingkaran; Simetri adalah kesebangunan lipatan/putaran bangun datar; Mean adalah rata-rata, Median adalah nilai tengah setelah data diurutkan, dan Modus adalah data yang paling sering muncul.',
+            penekanan: 'INGAT! Sebelum mencari MEDIAN, data WAJIB diurutkan dulu dari yang paling kecil ke paling besar!',
+          },
+          artikel: {
+            judul: 'Artikel Ringkas SIBER: Trik Cepat Ruangguru Hafal Mean, Median, Modus & Tabung',
+            isi: [
+              'Agar tidak tertukar saat mengerjakan soal statistika kelas 6: ingat "Mo = Most" (Modus = paling banyak muncul), "Me-di-an = Di tengah" (wajib urutkan kecil→besar dulu), dan "Mean = Rata-rata" (Jumlah semua data ÷ Banyak data).',
+              'Untuk bangun ruang lengkung: Tabung punya 3 sisi (2 lingkaran + 1 selimut) tanpa titik sudut, dengan volume Luas Alas × tinggi = π × r² × t. Kerucut punya 2 sisi (1 alas lingkaran + 1 selimut) dan 1 titik puncak, volumenya 1/3 × π × r² × t. Gunakan π = 22/7 jika jari-jari (r) kelipatan 7, atau 3,14 jika bukan kelipatan 7!',
+            ],
+            pesanInti: 'Mean = Jumlah ÷ Banyak · Median = Tengah (urutkan dulu!) · Modus = Terbanyak.',
+          },
+          teksBacaan: {
+            judul: 'Panen Bandeng dan Latihan Soal Kelas VI Porong',
+            isi: [
+              'Kelompok belajar MauPintar di Kecamatan Porong mencatat skor latihan Matematika tujuh siswa berturut-turut: 70, 80, 90, 80, 100, 80, dan 60. Mereka juga mengukur kaleng kerupuk udang berbentuk tabung berjari-jari 7 cm dan tinggi 20 cm.',
+              'Dengan mengurutkan skor menjadi 60, 70, 80, 80, 80, 90, 100, langsung terlihat bahwa nilai yang paling sering muncul (modus) dan nilai tengah (median) adalah 80, sedangkan rata-ratanya (mean) adalah 560 ÷ 7 = 80.',
+            ],
+            sumber: 'Teks soal cerita kontekstual MauPintar Porong.',
+          },
+          rumus: [
+            { nama: 'Keliling & Luas Lingkaran', ekspresi: 'K = π × d  |  L = π × r²', keterangan: 'd = 2 × r; π = 22/7 (kelipatan 7) atau 3,14' },
+            { nama: 'Volume Tabung', ekspresi: 'V = π × r² × t', keterangan: 'π = 22/7 (r kelipatan 7) atau 3,14; r = jari-jari' },
+            { nama: 'Volume Kerucut', ekspresi: 'V = 1/3 × π × r² × t', keterangan: 'Sepertiga volume tabung berjari-jari & tinggi sama' },
+            { nama: 'Mean (Rata-rata)', ekspresi: 'Mean = Jumlah semua nilai / Banyak data', keterangan: 'Statistika pemusatan data' },
+            { nama: 'Median (Nilai Tengah)', ekspresi: 'Urutkan data lalu ambil nilai tengah', keterangan: 'Jika genap: rata-rata 2 nilai tengah' },
+          ],
+          contoh: [
+            { konteks: 'Sidoarjo / Porong', judul: 'Kaleng kerupuk tabung', uraian: 'Kaleng tabung berjari-jari r = 7 cm dan t = 20 cm memiliki volume = (22/7) × 7 × 7 × 20 = 3.080 cm³.' },
+            { konteks: 'Sekolah', judul: 'Mencari Mean & Modus nilai ulangan', uraian: 'Data 70, 80, 80, 90 memiliki Mean = 320 ÷ 4 = 80 dan Modus = 80.' },
+            { konteks: 'Rumah', judul: 'Melipat kertas origami persegi', uraian: 'Kertas persegi tepat saling menutupi melalui 4 garis lipatan (4 simetri lipat) dan 4 posisi putar.' },
+          ],
+          kosakata: [
+            { istilah: 'Tabung', arti: 'Bangun ruang 3 sisi dengan alas dan tutup lingkaran kongruen sejajar serta 2 rusuk lengkung.', contohKalimat: 'Kaleng susu berbentuk tabung tidak memiliki titik sudut.' },
+            { istilah: 'Kerucut', arti: 'Bangun ruang beralas lingkaran dan memiliki 1 titik puncak meruncing (contoh: topi ulang tahun).', contohKalimat: 'Volume kerucut adalah sepertiga dari volume tabung.' },
+            { istilah: 'Simetri Lipat', arti: 'Jumlah lipatan pada bangun datar yang membagi bangun menjadi dua bagian tepat saling menutupi.', contohKalimat: 'Persegi panjang memiliki 2 sumbu simetri lipat.' },
+            { istilah: 'Median', arti: 'Nilai tengah dari kumpulan data yang telah diurutkan.', contohKalimat: 'Urutkan angka sebelum menentukan median.' },
+            { istilah: 'Modus', arti: 'Nilai atau data dengan frekuensi terbanyak (paling sering muncul).', contohKalimat: 'Jika angka 80 muncul 4 kali dan lainnya 1 kali, modusnya 80.' },
+          ],
+          penjelasan: [
+            {
+              subjudul: '1. Simetri Lipat & Simetri Putar Bangun Datar Utama',
+              paragraf: [
+                'Persegi: 4 simetri lipat, 4 simetri putar. Persegi panjang: 2 lipat, 2 putar. Segitiga sama sisi: 3 lipat, 3 putar. Segitiga sama kaki: 1 lipat, 1 putar. Belah ketupat: 2 lipat, 2 putar. Jajar genjang: 0 simetri lipat, 2 simetri putar. Lingkaran: tak terhingga!',
+              ],
+            },
+            {
+              subjudul: '2. Pengayaan SIBER: Lingkaran & Pecahan-Persen Sehari-hari',
+              paragraf: [
+                'Untuk mencari volume tabung/kerucut, terlebih dulu kuasai luas lingkaran alasnya (L = π × r²) dan kelilingnya (K = π × d). Pada soal cerita SIBER, diskon atau bagian data sering ditulis dalam persen: ingat 25% = 1/4, 50% = 1/2, dan 75% = 3/4.',
+              ],
+            },
+          ],
+          tabel: {
+            judul: 'Data Nilai Ulangan Matematika Siswa Kelas VI Porong',
+            kolom: ['Nilai Ulangan', 'Banyak Siswa (Frekuensi)', 'Nilai × Frekuensi'],
+            baris: [
+              ['70', '2 anak', '140'],
+              ['80', '5 anak', '400'],
+              ['90', '2 anak', '180'],
+              ['100', '1 anak', '100'],
+              ['Total', '10 anak', '820 (Mean = 82)'],
+            ],
+          },
+          hafalkan: [
+            { judul: 'Mean (Rata-rata)', isi: 'Jumlah seluruh nilai dibagi banyaknya data.' },
+            { judul: 'Median (Nilai Tengah)', isi: 'WAJIB urutkan dari kecil ke besar dulu, lalu ambil nilai tengah.' },
+            { judul: 'Modus (Terbanyak)', isi: 'Data yang frekuensinya paling besar / paling sering muncul.' },
+            { judul: 'Volume Tabung', isi: 'V = π × r × r × t (3 sisi, 2 rusuk lengkung, 0 titik sudut).' },
+            { judul: 'Volume Kerucut', isi: 'V = 1/3 × π × r × r × t (2 sisi, 1 rusuk lengkung, 1 titik puncak).' },
+            { judul: 'Simetri Jajar Genjang', isi: '0 simetri lipat dan 2 simetri putar.' },
+          ],
+          latihanBerpikir: [
+            'Hitunglah mean, median, dan modus dari data tinggi bibit mangrove (cm): 30, 40, 35, 40, 45!',
+            'Mengapa jajar genjang tidak memiliki simetri lipat meskipun punya 2 simetri putar?',
+          ],
+          tahukahKamu: 'Bola adalah satu-satunya bangun ruang yang hanya memiliki 1 sisi lengkung tertutup, 0 rusuk, dan 0 titik sudut!',
+          persiapanSMP: 'Di kelas 7–9 SMP kamu akan memperluas statistika dengan kuartil, jangkauan, dan diagram lingkaran serta bangun ruang sisi lengkung.',
+          rangkuman: [
+            'Volume tabung = π×r²×t, kerucut = 1/3×π×r²×t.',
+            'Persegi punya 4 simetri lipat/putar; persegi panjang punya 2; jajar genjang punya 0 lipat dan 2 putar.',
+            'Mean = jumlah÷banyak, Median = nilai tengah data terurut, Modus = nilai terbanyak.',
+          ],
+          gambar: [
+            {
+              file: '',
+              caption: 'Diagram skematik tabung, kerucut, dan ringkasan rumus Mean-Median-Modus (SVG presisi).',
+              alt: 'Diagram tabung kerucut dan statistika',
+              prompt: 'SVG presisi bangun lengkung dan statistika',
+              model: 'SVG Skematik Akurat',
+              dibuatAI: false,
+              statusCek: 'ok',
+              svgKind: 'simetri-data',
+            },
+          ],
+          pilganKhusus: [
+            {
+              soal: 'Berdasarkan diagram SVG di atas, rumus yang benar untuk menghitung volume tabung berjari-jari r dan tinggi t adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Tabung, Kerucut & Data',
+                svgKind: 'simetri-data',
+                keterangan: 'Perhatikan rumus tabung, kerucut, dan pengolahan data.',
+              },
+              benar: 'V = π × r² × t',
+              salah: ['V = p × l × t', 'V = s × s × s', 'V = 1/2 × a × t'],
+              pembahasan: 'Tabung memiliki alas lingkaran (luas = π × r²) dikalikan tinggi t.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel nilai ulangan Matematika di atas (total 10 siswa dengan jumlah nilai 820). Nilai MODUS dan MEAN dari tabel tersebut berturut-turut adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Data Nilai Ulangan Matematika (10 Siswa)',
+                kolom: ['Nilai', 'Banyak Siswa'],
+                baris: [
+                  ['70', '2 anak'],
+                  ['80', '5 anak'],
+                  ['90', '2 anak'],
+                  ['100', '1 anak'],
+                ],
+              },
+              benar: 'Modus = 80 dan Mean = 82',
+              salah: ['Modus = 100 dan Mean = 85', 'Modus = 70 dan Mean = 80', 'Modus = 90 dan Mean = 82'],
+              pembahasan: 'Nilai 80 muncul paling sering (5 anak = Modus). Mean = (140 + 400 + 180 + 100) ÷ 10 = 820 ÷ 10 = 82.',
+              level: 'sulit',
+            },
+            {
+              soal: 'Sebuah kaleng kerupuk udang berbentuk tabung berjari-jari 7 cm dan tinggi 10 cm (π = 22/7). Volume kaleng tersebut adalah ....',
+              benar: '1.540 cm³',
+              salah: ['770 cm³', '440 cm³', '3.080 cm³'],
+              pembahasan: 'V = (22/7) × 7 × 7 × 10 = 22 × 7 × 10 = 1.540 cm³.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Data usia anggota klub sains: 12, 10, 11, 12, 13. Nilai MEDIAN dari data tersebut adalah ....',
+              benar: '12',
+              salah: ['10', '11', '13'],
+              pembahasan: 'Urutkan dari terkecil: 10, 11, 12, 12, 13. Nilai paling tengah (data ke-3) adalah 12.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Banyak sumbu simetri lipat pada bangun datar PERSEGI dan JAJAR GENJANG berturut-turut adalah ....',
+              benar: '4 dan 0',
+              salah: ['2 dan 2', '4 dan 2', '1 dan 4'],
+              pembahasan: 'Persegi memiliki 4 sumbu simetri lipat, sedangkan jajar genjang (tidak sama sisi/siku-siku) memiliki 0 simetri lipat.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Panen Bandeng dan Latihan Soal Kelas VI Porong", jumlah tujuh skor latihan siswa sebelum dibagi tujuh adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Panen Bandeng dan Latihan Soal Kelas VI Porong',
+                paragraf: [
+                  'Skor tujuh siswa berturut-turut: 70, 80, 90, 80, 100, 80, dan 60. Setelah diurutkan, modus dan mediannya adalah 80.',
+                ],
+              },
+              benar: '560',
+              salah: ['480', '520', '600'],
+              pembahasan: '70 + 80 + 90 + 80 + 100 + 80 + 60 = 560, sehingga mean = 560 ÷ 7 = 80.',
+              level: 'mudah',
+            },
+          ],
+          uraianKhusus: [
+            {
+              soal: 'Tuliskan kembali pengertian Mean, Median, dan Modus dengan bahasamu sendiri!',
+              kunci: 'Mean adalah nilai rata-rata (jumlah data dibagi banyak data); Median adalah nilai tengah setelah data diurutkan; Modus adalah nilai yang paling sering muncul.',
+              tulisKembali: true,
+              garisJawaban: 3,
+            },
+            {
+              soal: 'Diketahui nilai 5 kali ulangan Rina: 70, 85, 80, 95, 70. Tentukan Mean, Median, dan Modusnya lengkap dengan caranya!',
+              kunci: 'Urutan: 70, 70, 80, 85, 95. Mean = (70+85+80+95+70)÷5 = 400÷5 = 80. Median = 80. Modus = 70.',
+              tulisKembali: false,
+              garisJawaban: 4,
             },
           ],
         }),

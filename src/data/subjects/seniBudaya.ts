@@ -63,6 +63,14 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
             ],
             pesanInti: 'Simetris = sama persis; Asimetris = beda ukuran/jumlah tapi tetap seimbang; Radial = memancar dari pusat.',
           },
+          teksBacaan: {
+            judul: 'Mengamati Tiga Prinsip Keseimbangan di Candi Pari dan Taman Sekolah',
+            isi: [
+              'Saat menggambar tampak depan Candi Pari di Porong, guru meminta siswa membuat garis bantu tipis tepat di tengah kertas. Sisi kiri dan kanan bangunan bata merah tersebut dibuat sama besar seperti bercermin menggunakan keseimbangan simetris.',
+              'Di kertas lain, kelompok Rani menggambar satu pohon rindang besar di sisi kiri yang diimbangi rumah kecil dan burung terbang di sisi kanan (keseimbangan asimetris), lalu menghias tepinya dengan bunga matahari mekar melingkar dari titik tengah (keseimbangan radial).',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis konteks Candi Pari Porong.',
+          },
           contoh: [
             { konteks: 'Lingkungan', judul: 'Sayap kupu-kupu & daun (Simetris)', uraian: 'Sisi kiri dan kanan memiliki bentuk, pola, dan ukuran yang sama persis.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Bangunan Candi Pari (Simetris)', uraian: 'Tampak depan Candi Pari di Porong memperlihatkan susunan batu bata yang seimbang antara kiri dan kanan.' },
@@ -183,6 +191,14 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
             ],
             pesanInti: 'Proporsi = perbandingan ukuran antarbagian objek agar terlihat wajar dan alami.',
           },
+          teksBacaan: {
+            judul: 'Sketsa Pohon Mangga dan Tanaman Pot dengan Teknik Pensil',
+            isi: [
+              'Pagi itu pelajaran Seni Rupa diadakan di halaman sekolah. Pak Guru mencontohkan cara membidik tinggi tanaman lidah mertua terhadap tinggi potnya memakai ujung pensil yang diluruskan dengan satu mata tertutup.',
+              'Siswa menggambar batang utama paling kokoh di bagian pangkal, bercabang lebih ramping ke atas, dan menambahkan arsiran gelap-terang di sisi yang membelakangi matahari agar proporsi tumbuhan terlihat wajar dan hidup.',
+            ],
+            sumber: 'Teks bacaan praktik Seni Rupa Kelas VI.',
+          },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Menggambar pohon mangga & mangrove', uraian: 'Batang pohon mangga digambar kokoh, tajuk daun rimbun sebanding dengan tinggi batang, dan buah mangga tidak lebih besar dari batang utama.' },
             { konteks: 'Sekolah', judul: 'Sketsa tanaman pot di taman kelas', uraian: 'Tinggi tanaman dan lebar pot diukur perbandingannya menggunakan pensil.' },
@@ -295,6 +311,14 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
             ],
             pesanInti: 'Hari Batik Nasional diperingati setiap tanggal 2 Oktober sejak ditetapkan UNESCO pada tahun 2009.',
           },
+          teksBacaan: {
+            judul: 'Berkunjung ke Kampung Batik Jetis Sidoarjo',
+            isi: [
+              'Sore itu siswa kelas VI belajar langsung di Kampung Batik Jetis, Sidoarjo. Mereka mengamati perajin memanaskan malam di wajan kecil lalu menorehkan motif udang, bandeng, beras utah, dan kembang tebu menggunakan canting di atas kain mori.',
+              'Perajin menjelaskan bahwa udang dan bandeng termasuk ragam hias fauna, kembang tebu dan beras utah termasuk flora, sedangkan bingkai segitiga berulang di tepi kain disebut motif geometris tumpal.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis sentra budaya Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Batik Jetis Sidoarjo', uraian: 'Terkenal dengan warna cerah dan motif khas seperti Beras Utah (beras tumpah), Kembang Tebu, Udang, dan Bandeng.' },
             { konteks: 'Masyarakat', judul: 'Motif Kawung & Parang (Geometris)', uraian: 'Pola berulang berbentuk bulatan lonjong atau garis miring dari Jawa.' },
@@ -342,6 +366,15 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.budayaBatikRemo,
+              caption: 'Ilustrasi keindahan ragam hias Batik Jetis Sidoarjo beserta budaya Tari Remo Jawa Timur. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Ilustrasi Batik Jetis Sidoarjo dan Tari Remo',
+              prompt: 'Flat vector Batik Jetis Sidoarjo and Tari Remo cultural art',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: '',
               caption: 'Diagram skematik pola simetris dasar ragam hias geometris (SVG).',
               alt: 'Diagram pola ragam hias geometris',
@@ -372,6 +405,50 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
               benar: '2 Oktober',
               salah: ['17 Agustus', '21 April', '28 Oktober'],
               pembahasan: '2 Oktober ditetapkan sebagai Hari Batik Nasional sejak pengakuan UNESCO pada 2 Oktober 2009.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan ilustrasi budaya Jawa Timur pada gambar di atas, penggabungan motif tumbuh-tumbuhan/hewan pada kain tradisi Sidoarjo dikenal sebagai ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Warisan Budaya Lokal',
+                gambarFile: GENERATED_IMAGES.budayaBatikRemo,
+                keterangan: 'Karya batik daerah Jawa Timur bersanding dengan seni pertunjukan tradisi.',
+              },
+              benar: 'Ragam hias Nusantara pada Batik Jetis (flora dan fauna)',
+              salah: ['Kriya cetakan logam pabrik modern', 'Lukisan abstrak digital tanpa pola', 'Patung batu candi purbakala'],
+              pembahasan: 'Batik Jetis memadukan ragam hias flora (kembang tebu, beras utah) dan fauna (udang, bandeng).',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Berkunjung ke Kampung Batik Jetis Sidoarjo", fungsi alat bernama canting saat membatik tulis adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Berkunjung ke Kampung Batik Jetis Sidoarjo',
+                paragraf: [
+                  'Perajin memanaskan malam di wajan kecil lalu menorehkan motif udang, bandeng, beras utah, dan kembang tebu menggunakan canting di atas kain mori.',
+                ],
+              },
+              benar: 'Menorehkan malam (lilin cair panas) mengikuti pola motif pada kain mori',
+              salah: ['Memotong kain mori menjadi potongan segitiga kecil', 'Menjahit tepi kain dengan benang tebal', 'Menjemur kain di bawah sinar matahari langsung'],
+              pembahasan: 'Canting dipakai untuk menorehkan malam cair di atas pola kain batik tulis.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel ragam hias Nusantara di bawah ini, pasangan sumber inspirasi dan contoh motif yang paling tepat adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Empat Jenis Ragam Hias Nusantara',
+                kolom: ['Jenis Motif', 'Sumber Inspirasi', 'Contoh Motif'],
+                baris: [
+                  ['Flora (Vegetal)', 'Tumbuhan (bunga, daun, sulur)', 'Kembang Tebu, Beras Utah, teratai'],
+                  ['Fauna (Animal)', 'Hewan yang digayakan', 'Bandeng & Udang Sidoarjo, Cenderawasih'],
+                  ['Geometris', 'Garis & bangun datar berulang', 'Tumpal (segitiga), Kawung, Meander'],
+                ],
+              },
+              benar: 'Motif Tumpal (segitiga berulang) termasuk jenis motif geometris',
+              salah: ['Motif Kembang Tebu termasuk jenis fauna', 'Motif Bandeng & Udang termasuk jenis flora', 'Motif Kawung berasal dari bentuk hewan laut'],
+              pembahasan: 'Sesuai tabel, motif Tumpal berasal dari bangun datar segitiga berulang sehingga masuk kelompok geometris.',
               level: 'sedang',
             },
           ],
@@ -418,6 +495,14 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
               'Langkah 3: Tentukan pola penyusunannya—bisa pola beraturan sejajar, pola zig-zag, atau pola berselang-seling (misal motif bandeng berseling bunga teratai). Langkah 4: Tebalkan garis dan beri warna kontras yang serasi.',
             ],
             pesanInti: 'Stilisasi menjaga ciri bentuk asli sambil membuatnya lebih indah dengan garis dan warna harmonis.',
+          },
+          teksBacaan: {
+            judul: 'Merancang Pembatas Buku Motif Udang dan Teratai',
+            isi: [
+              'Untuk memperingati pameran kelas, siswa kelas VI di Sidoarjo membuat pembatas buku bermotif kreasi daerah. Mereka menggambar garis bantu berpetak tipis dahulu supaya jarak pengulangan motif seragam dan rapi.',
+              'Bentuk ikan bandeng dan udang distilisasi dengan garis lengkung halus tanpa menghilangkan bentuk khasnya, lalu disusun pola selang-seling A–B–A–B bersama motif daun teratai dan isen-isen titik cecek yang diberi warna kontras.',
+            ],
+            sumber: 'Teks bacaan SIBER kreasi ragam hias Sidoarjo.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Kreasi motif Udang & Teratai', uraian: 'Menggambar stilisasi udang melengkung dikelilingi daun teratai dan titik-titik cecek pada kotak berpola.' },
@@ -540,6 +625,14 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
             ],
             pesanInti: 'Limbah rumah tangga harus dibersihkan dahulu sebelum dipotong dan dirangkai menjadi seni kriya terapan.',
           },
+          teksBacaan: {
+            judul: 'Bengkel Upcycle Botol Bekas dan Perca Tanggulangin',
+            isi: [
+              'Pada akhir semester genap, kelas VI mengumpulkan botol air mineral bekas, kardus pasta gigi, dan sisa potongan kain perca dari penjahit sekitar Porong–Tanggulangin. Semua botol dicuci bersih dan dijemur hingga kering sebelum dipotong.',
+              'Dengan pendampingan guru saat memakai lem panas, botol-botol itu di-upcycle menjadi pot tanaman gantung ceria, sementara perca kain dijadikan dompet koin kriya terapan yang rapi melalui tahap finishing.',
+            ],
+            sumber: 'Teks bacaan SIBER berkonteks lokal Porong–Tanggulangin.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Pot tanaman dari botol plastik bekas', uraian: 'Botol air mineral bersih dipotong rapi, dilukis cat akrilik ceria, lalu dijadikan pot tanaman hias kelas.' },
             { konteks: 'Rumah', judul: 'Organizer meja dari kardus bekas', uraian: 'Kardus susu dan pasta gigi disatukan lalu dilapisi kertas warna menjadi kotak penyimpanan alat tulis.' },
@@ -619,6 +712,153 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
             },
           ],
         }),
+        buildSubBab({
+          id: 'seni-b11-s2',
+          mapelId: 'seni',
+          mapelNama: 'Seni dan Budaya (Seni Rupa)',
+          babNo: 11,
+          babJudul: 'Membuat Karya Seni dari Daur Ulang Limbah Rumah Tangga',
+          subBabNo: 2,
+          subBabJudul: 'Teknik Ikatan, Simpul Dasar & Karya Makrame',
+          halamanBuku: 'Unit 11 (SIBI Makrame & Simpul)',
+          sumberBuku: { ...BUKU_SENI, halaman: 'Unit Simpul, Ikatan & Makrame Kelas VI' },
+          cp: ['Mengenal teknik simpul dan ikatan tali serta menciptakan karya makrame sederhana yang rapi dan fungsional.'],
+          atp: [
+            'Membedakan jenis simpul dasar makrame (simpul kepala, simpul tunggal/spiral, simpul ganda/pipih, dan simpul mati).',
+            'Memilih jenis tali yang kuat dan lentur (katun, nilon, atau tali rami/goni) untuk membuat gantungan pot atau gelang.',
+          ],
+          pengantarSuara: 'Tali sederhana bisa disulap jadi gantungan pot, gelang cantik, atau hiasan dinding lho! Ayo kuasai teknik simpul dan makrame sesuai buku paket Seni Rupa!',
+          pemantik: [
+            'Mengapa gantungan pot dari anyaman simpul tali bisa menopang pot bunga dengan kuat?',
+            'Apa bedanya simpul tali yang membentuk tangga berputar (spiral) dengan simpul datar (pipih)?',
+          ],
+          pengertian: {
+            istilahUtama: 'Makrame (Teknik Simpul & Ikatan)',
+            definisi: 'Karya seni kerajinan tekstil yang dibuat dengan teknik menyimpul, mengikat, dan menjalin berbagai jenis tali tanpa menggunakan jarum atau alat tenun hingga membentuk pola indah dan kuat.',
+            penekanan: 'Empat simpul pokok makrame tingkat SD adalah: simpul kepala (memasang tali pada tongkat), simpul tunggal (pola memutar spiral), simpul ganda/pipih (pola datar kokoh), dan simpul mati (mengunci ujung tali).',
+          },
+          artikel: {
+            judul: 'Artikel Ringkas SIBER: Cara Menghafal 4 Simpul Dasar Makrame Anti Tertukar',
+            isi: [
+              'Trik cepat Ruangguru untuk simpul makrame: pertama selalu pasang tali ke kayu/ring dengan SIMPUL KEPALA (membuat dua tali menggantung sama panjang). Untuk membentuk pilinan berputar seperti ulir tangga, ulangi simpul dari satu sisi saja—itulah SIMPUL TUNGGAL (spiral).',
+              'Jika simpul disilang bergantian kiri dan kanan, hasilnya pipih datar seperti tali ikat pinggang—itulah SIMPUL GANDA (pipih). Di bagian akhir, kunci seluruh jalinan dengan SIMPUL MATI supaya tidak mudah lepas saat menopang pot tanaman!',
+            ],
+            pesanInti: 'Simpul tunggal berputar spiral (1 arah); simpul ganda rata pipih (2 arah kiri-kanan bergantian).',
+          },
+          teksBacaan: {
+            judul: 'Proyek Gantungan Pot Makrame di Kelas VI',
+            isi: [
+              'Pada pelajaran SBdP hari Jumat, kelompok Rani menyiapkan empat utas tali katun putih sepanjang 2 meter dan sebuah kayu ranting bersih. Mereka memasang seluruh tali memakai simpul kepala di kayu pengait, lalu menyimpul bergantian kiri dan kanan menggunakan simpul ganda agar talinya datar dan kuat.',
+              'Setelah panjangnya cukup melingkari pot botol daur ulang, keempat ujung tali disatukan di bagian bawah pot menggunakan simpul mati yang kencang. Gantungan pot makrame itu kini mempercantik teras kelas VI.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks praktik Seni Rupa Kelas VI.',
+          },
+          contoh: [
+            { konteks: 'Sekolah', judul: 'Gantungan pot tanaman kelas', uraian: 'Menggantung pot botol daur ulang menggunakan tali kur/katun dengan simpul ganda dan simpul mati.' },
+            { konteks: 'Rumah', judul: 'Gelang persahabatan simpul spiral', uraian: 'Menjalin dua benang sulam berwarna kontras memakai simpul tunggal satu arah sehingga tampak melilit cantik.' },
+            { konteks: 'Sidoarjo / Porong', judul: 'Tas jaring & hiasan dinding rami', uraian: 'Perajin lokal memadukan tali goni/rami dengan ranting kayu untuk hiasan dinding bernilai jual.' },
+          ],
+          kosakata: [
+            { istilah: 'Makrame', arti: 'Kerajinan menyimpul tali dengan tangan menjadi karya fungsional seperti gantungan pot, tas, atau hiasan dinding.', contohKalimat: 'Makrame terbuat dari tali yang diikat dengan pola simpul berulang.' },
+            { istilah: 'Simpul Kepala', arti: 'Simpul awal untuk mengaitkan tali pada batang kayu, cincin besi, atau tali pembentang.', contohKalimat: 'Langkah pertama membuat hiasan dinding makrame adalah mengikatkan simpul kepala.' },
+            { istilah: 'Simpul Tunggal', arti: 'Simpul satu arah berulang yang menghasilkan jalinan berpilin (spiral/ulir).', contohKalimat: 'Gelang berpola melintir dibuat dengan teknik simpul tunggal terus-menerus.' },
+            { istilah: 'Simpul Ganda (Pipih)', arti: 'Simpul dua arah bergantian kanan-kiri sehingga hasilnya rata, lebar, dan kokoh.', contohKalimat: 'Tali penyangga gantungan pot memakai simpul ganda agar lebih kuat.' },
+            { istilah: 'Simpul Mati', arti: 'Ikatan pengunci kuat untuk mengikat dua ujung tali agar tidak terlepas.', contohKalimat: 'Bagian dasar penyangga pot dikunci dengan simpul mati.' },
+          ],
+          penjelasan: [
+            {
+              subjudul: '1. Memilih Bahan Tali untuk Makrame',
+              paragraf: [
+                'Tali yang cocok untuk makrame harus cukup kuat menahan tarikan dan tidak mudah licin: tali katun (lembut dan rapi untuk hiasan), tali kur (kuat dan mengkilap untuk tas/gantungan), serta tali rami/goni (alami dan bertekstur kasar artistik).',
+              ],
+            },
+          ],
+          tabel: {
+            judul: 'Perbedaan Empat Simpul Dasar Makrame Kelas VI',
+            kolom: ['Nama Simpul', 'Cara Membuat', 'Hasil Bentuk & Kegunaan'],
+            baris: [
+              ['Simpul Kepala', 'Lipat tali jadi 2, kaitkan ke batang pengait', 'Dasar pemasangan tali awal makrame'],
+              ['Simpul Tunggal', 'Ikat berulang dari satu arah saja (selalu kiri atau kanan)', 'Pola berputar spiral/ulir (gelang, hiasan)'],
+              ['Simpul Ganda (Pipih)', 'Ikat bergantian kiri lalu kanan secara seimbang', 'Pola rata/pipih kuat (gantungan pot, sabuk)'],
+              ['Simpul Mati', 'Ikat silang dua ujung tali dengan kencang', 'Pengunci akhir agar simpul tidak terurai'],
+            ],
+          },
+          hafalkan: [
+            { judul: 'Pengertian Makrame', isi: 'Karya seni kerajinan dari teknik simpul-menyimpul tali.' },
+            { judul: 'Simpul Awal Pengait', isi: 'Simpul kepala untuk menempelkan tali pada kayu atau ring.' },
+            { judul: 'Simpul Tunggal', isi: 'Disimpul satu arah berulang → hasil berbentuk spiral/berputar.' },
+            { judul: 'Simpul Ganda', isi: 'Disimpul kiri-kanan bergantian → hasil berbentuk pipih/datar dan kokoh.' },
+            { judul: 'Bahan Tali Makrame', isi: 'Tali katun, tali kur (nilon), tali rami/goni, atau benang kasur.' },
+          ],
+          latihanBerpikir: [
+            'Mengapa saat menyimpul simpul tunggal hanya dari arah kiri terus-menerus, tali otomatis memutar seperti spiral?',
+          ],
+          tahukahKamu: 'Teknik makrame tidak hanya dipakai untuk hiasan modern, tetapi juga berkerabat dekat dengan tali-temali simpul pelaut dan pramuka!',
+          persiapanSMP: 'Penguasaan teknik simpul tali dan makrame berguna langsung dalam pelajaran Prakarya Kerajinan Serat/Tekstil serta kegiatan Kepramukaan di SMP.',
+          rangkuman: [
+            'Makrame mengandalkan variasi ikatan dan simpul tali seperti simpul kepala, tunggal, ganda, dan mati.',
+            'Pemilihan jenis tali (katun, kur, rami) disesuaikan dengan fungsi karya yang dibuat.',
+          ],
+          gambar: [
+            {
+              file: GENERATED_IMAGES.kriyaDaurUlang,
+              caption: 'Kreasi makrame dari tali katun/kur bisa dipadukan dengan pot botol plastik daur ulang untuk menghias kelas. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Kreasi kerajinan ramah lingkungan di atas meja',
+              prompt: 'Flat vector recycled craft with rope and pot',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+          ],
+          pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Proyek Gantungan Pot Makrame di Kelas VI", jenis simpul yang dipakai kelompok Rani untuk mengaitkan tali awal ke ranting kayu adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Proyek Gantungan Pot Makrame di Kelas VI',
+                paragraf: [
+                  'Kelompok Rani memasang empat utas tali memakai simpul kepala di kayu pengait, menyimpul bergantian dengan simpul ganda, lalu mengunci ujung bawah dengan simpul mati.',
+                ],
+              },
+              benar: 'Simpul kepala',
+              salah: ['Simpul tunggal', 'Simpul gorden', 'Simpul jangkar longgar'],
+              pembahasan: 'Sesuai bacaan, simpul kepala dipasang pertama kali pada kayu pengait.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel simpul dasar di atas, apabila kita ingin membuat hiasan tali yang berpilin memutar seperti spiral, teknik yang harus dipilih adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Simpul Dasar Makrame',
+                kolom: ['Nama Simpul', 'Cara Membuat', 'Hasil Bentuk & Kegunaan'],
+                baris: [
+                  ['Simpul Kepala', 'Lipat tali jadi 2, kaitkan ke batang', 'Dasar pemasangan tali awal'],
+                  ['Simpul Tunggal', 'Ikat berulang dari satu arah saja', 'Pola berputar spiral/ulir'],
+                  ['Simpul Ganda', 'Ikat bergantian kiri lalu kanan', 'Pola rata/pipih dan kuat'],
+                ],
+              },
+              benar: 'Simpul tunggal (mengikat dari satu arah terus-menerus)',
+              salah: ['Simpul ganda bergantian kiri-kanan', 'Simpul kepala di ranting kayu', 'Memotong tali menjadi bagian terpisah'],
+              pembahasan: 'Simpul tunggal yang diulang dari satu arah menghasilkan bentuk berpilin spiral.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Karya seni rupa terapan berupa gantungan pot, tas tali, atau hiasan dinding yang dibuat dengan teknik menyimpul tali tanpa jarum disebut ....',
+              benar: 'Makrame',
+              salah: ['Patung pahat', 'Sablon cetak tinggi', 'Lukis cat minyak'],
+              pembahasan: 'Makrame adalah seni kerajinan menyimpul dan mengikat tali membentuk jalinan hias atau pakai.',
+              level: 'mudah',
+            },
+          ],
+          uraianKhusus: [
+            {
+              indikator: 'Membedakan dua simpul dasar makrame dan langkah keamanannya',
+              soal: 'Jelaskan perbedaan hasil bentuk antara simpul tunggal dan simpul ganda dalam pembuatan makrame, lalu sebutkan bahan tali yang cocok dipakai untuk gantungan pot!',
+              kunci: 'Simpul tunggal menghasilkan pola berpilin/spiral karena disimpul satu arah, sedangkan simpul ganda menghasilkan pola pipih/datar karena disimpul kiri-kanan bergantian; tali yang cocok adalah tali katun, tali kur, atau tali rami yang kuat.',
+              pedoman: 'Skor penuh jika menjelaskan perbedaan bentuk keduanya serta menyebutkan minimal dua jenis tali makrame dengan tepat.',
+            },
+          ],
+        }),
       ],
     },
     {
@@ -661,6 +901,14 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
               'Lapisi bagian luar mangkuk plastik cetakan dengan plastik tipis/vaselin supaya mudah dilepas. Tempelkan adonan bubur kertas merata setebal ±0,5 cm, jemur hingga benar-benar kering dan mengeras, lepas dari cetakan, lalu cat dengan motif ragam hias!',
             ],
             pesanInti: 'Peras air rendaman kertas hingga tuntas sebelum dicampur lem agar cepat kering dan tidak berjamur.',
+          },
+          teksBacaan: {
+            judul: 'Pameran Mangkuk Bubur Kertas Kelas VI',
+            isi: [
+              'Di meja pameran kelas VI berjejer karya mangkuk dan topeng dari kertas koran bekas yang telah dicat rapi. Setiap karya dilengkapi label berisi nama pembuat, judul karya, serta keterangan teknik papier-mâché.',
+              'Saat berkeliling, siswa menuliskan apresiasi santun di kartu komentar, misalnya memuji perpaduan warna yang rapi sambil memberi saran halus agar lapisan kertas di tepi mangkuk diratakan lebih halus.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis kegiatan pameran kelas.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Mangkuk dan topeng bubur kertas', uraian: 'Siswa membentuk mangkuk hias dan topeng tari dari bubur koran bekas lalu memamerkannya di kelas.' },
@@ -738,6 +986,37 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
               benar: 'Memberikan pujian atas kreativitasnya dan saran perbaikan yang sopan',
               salah: ['Menertawakan bagian gambar yang belum rapi', 'Merusak karya teman saat tidak ada guru', 'Menyobek label nama pembuat karya'],
               pembahasan: 'Apresiasi seni berarti menghargai karya secara positif, jujur, dan santun.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Pameran Mangkuk Bubur Kertas Kelas VI", informasi yang wajib dicantumkan pada label karya pameran adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Pameran Mangkuk Bubur Kertas Kelas VI',
+                paragraf: [
+                  'Setiap karya di meja pameran kelas VI dilengkapi label berisi nama pembuat, judul karya, serta keterangan teknik papier-mâché.',
+                ],
+              },
+              benar: 'Nama pembuat, judul karya, dan teknik atau bahan pembuatan',
+              salah: ['Nomor telepon pribadi dan alamat lengkap rumah', 'Harga jual paksa dan denda pengunjung', 'Nilai ujian matematika siswa'],
+              pembahasan: 'Label kurasi pameran memuat identitas pembuat, judul karya, bahan/teknik, dan tahun pembuatan.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel teknik karya kertas bekas di bawah ini, teknik yang menghasilkan karya 2 dimensi dengan cara menempel sobekan kertas adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Beragam Teknik Karya Seni Kertas Bekas',
+                kolom: ['Nama Teknik', 'Bentuk Karya', 'Cara Pengerjaan Singkat'],
+                baris: [
+                  ['Bubur Kertas (Papier-mâché)', '3 Dimensi', 'Kertas direndam, dicampur lem, dicetak'],
+                  ['Origami', '3 Dimensi / Lipat', 'Melipat kertas persegi menjadi bentuk hewan'],
+                  ['Kolase Kertas', '2 Dimensi', 'Menempel sobekan kertas mengikuti sketsa'],
+                ],
+              },
+              benar: 'Kolase kertas',
+              salah: ['Origami lipat', 'Bubur kertas papier-mâché', 'Pahat batu'],
+              pembahasan: 'Kolase menghasilkan karya 2 dimensi pada bidang datar dengan menempel potongan atau sobekan kertas.',
               level: 'mudah',
             },
           ],

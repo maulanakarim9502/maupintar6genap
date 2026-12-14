@@ -92,10 +92,11 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           ],
           penjelasan: [
             {
-              subjudul: '1. Struktur Teks Biografi & Naskah Pidato',
+              subjudul: '1. Struktur Teks Biografi, Pidato & Kalimat Efektif',
               paragraf: [
                 'Teks biografi tersusun atas: Orientasi (pengenalan tokoh) → Peristiwa Penting (perjuangan & prestasi) → Reorientasi (kesimpulan/keteladanan).',
                 'Pidato terdiri atas 5 bagian: Salam pembuka, Pendahuluan (sapaan hormat & syukur), Isi pidato (gagasan/ajakan), Penutup (simpulan, harapan, permohonan maaf), dan Salam penutup.',
+                'Tips SIBER Kalimat Efektif: hindari kata ganda yang boros! Contoh tidak efektif: "Para hadirin sekalian dimohon agar supaya berdiri." Efektif: "Hadirin dimohon berdiri."',
               ],
             },
           ],
@@ -164,10 +165,34 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
             },
             {
               soal: 'Berdasarkan teks "Aksi Kecil dari Tepi Sungai Porong", masalah utama yang melatarbelakangi gerakan Nadia adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Aksi Kecil dari Tepi Sungai Porong',
+                paragraf: [
+                  'Nadia, siswi kelas 6 SD di Kecamatan Porong, prihatin melihat banyak botol plastik bekas minuman di selokan dekat sekolahnya. Ia memulai gerakan "Satu Anak Satu Tumbler".',
+                ],
+              },
               benar: 'Banyaknya sampah botol plastik di selokan dekat sekolah',
               salah: ['Kurangnya buku cerita di perpustakaan', 'Kantin sekolah tutup pada hari Jumat', 'Lapangan upacara belum memiliki tiang bendera'],
               pembahasan: 'Paragraf pertama menjelaskan Nadia prihatin melihat banyak botol plastik bekas di selokan dekat sekolah.',
               level: 'sedang',
+            },
+            {
+              soal: 'Perhatikan tabel struktur pidato di atas. Kalimat ajakan "Mari kita bawa tumbler mulai besok!" termasuk pada bagian ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Bagian Teks Pidato',
+                kolom: ['Bagian Pidato', 'Fungsi'],
+                baris: [
+                  ['Pendahuluan', 'Sapaan hormat dan ucapan syukur'],
+                  ['Isi Pidato', 'Menyampaikan gagasan dan ajakan utama'],
+                  ['Penutup', 'Kesimpulan, harapan, dan permintaan maaf'],
+                ],
+              },
+              benar: 'Isi Pidato',
+              salah: ['Pendahuluan', 'Penutup', 'Daftar Pustaka'],
+              pembahasan: 'Sesuai tabel, ajakan utama kepada pendengar merupakan bagian Isi Pidato.',
+              level: 'mudah',
             },
           ],
         }),
@@ -217,6 +242,14 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               'Sementara saat menulis karangan fiksi bertema liburan, lengkapi unsur intrinsiknya: Tema (gagasan utama), Tokoh & Penokohan, Latar (tempat, waktu, suasana), Alur (jalannya cerita), dan Amanat (pesan moral).',
             ],
             pesanInti: 'Kata baku: kuitansi (bukan kwitansi). Penulisan Rp: Rp250.000,00 (tanpa titik dan spasi setelah Rp).',
+          },
+          teksBacaan: {
+            judul: 'Brosur Wisata Edukasi & Kuitansi Kelas VI Porong',
+            isi: [
+              'Menjelang perpisahan, panitia siswa kelas VI di Porong membandingkan dua brosur wisata edukasi. Paket A menawarkan kunjungan ke Candi Pari Porong dan Museum Mpu Tantular Sidoarjo seharga Rp75.000,00 per siswa sudah termasuk makan siang. Paket B menawarkan ke luar kota seharga Rp250.000,00 tanpa makan siang.',
+              'Berdasarkan musyawarah dan skala prioritas agar semua teman dapat ikut, kelas memilih Paket A. Setelah melunasi pembayaran tiket rombongan sebesar Rp2.250.000,00 untuk 30 siswa, bendahara meminta kuitansi resmi bermeterai yang ditandatangani petugas pengelola wisata.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal Porong & Sidoarjo.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Kuitansi pembelian oleh-oleh', uraian: 'Panitia wisata membeli 10 bungkus kerupuk udang Sidoarjo seharga Rp250.000 dan menerima kuitansi resmi dari toko.' },
@@ -270,6 +303,15 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.candiPari,
+              caption: 'Ilustrasi destinasi wisata edukasi Candi Pari di Porong, Sidoarjo yang sering dikunjungi siswa kelas 6. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Wisata edukasi Candi Pari Porong',
+              prompt: 'Flat vector Candi Pari Porong',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: GENERATED_IMAGES.tambakSidoarjo,
               caption: 'Ilustrasi wisata edukasi mengenal lingkungan tambak di Sidoarjo. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
               alt: 'Siswa belajar di tepi tambak Sidoarjo',
@@ -292,6 +334,33 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               benar: 'Rp125.000,00',
               salah: ['Rp. 125.000,-', 'Rp 125,000.00', 'rp.125.000'],
               pembahasan: 'Simbol Rp tidak diikuti titik dan tidak diberi spasi sebelum angka; pemisah ribuan memakai titik.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan teks "Brosur Wisata Edukasi & Kuitansi Kelas VI Porong", alasan utama panitia memilih Paket A ke Candi Pari dan Museum Mpu Tantular adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Brosur Wisata Edukasi & Kuitansi Kelas VI Porong',
+                paragraf: [
+                  'Paket A ke Candi Pari & Museum Mpu Tantular seharga Rp75.000,00 termasuk makan siang. Paket B ke luar kota Rp250.000,00 tanpa makan siang. Kelas memilih Paket A agar semua teman dapat ikut.',
+                ],
+              },
+              benar: 'Biaya lebih terjangkau dan sudah termasuk makan siang sehingga semua teman bisa ikut',
+              salah: ['Paket A lebih mahal dan tidak ada tujuan edukasinya', 'Siswa tidak boleh berkunjung ke Sidoarjo', 'Paket B melarang pembayaran dengan kuitansi'],
+              pembahasan: 'Berdasarkan teks, Paket A hemat (Rp75.000,00) termasuk makan siang sehingga ramah bagi seluruh siswa.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Amati ilustrasi tujuan wisata edukasi di atas. Jika panitia menyusun laporan perjalanan ke Candi Pari di Porong, jenis teks yang berisi catatan fakta hasil kunjungan disebut ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Kunjungan Edukasi Candi Pari Porong',
+                gambarFile: GENERATED_IMAGES.candiPari,
+                keterangan: 'Candi Pari merupakan peninggalan sejarah di Desa Candipari, Porong, Sidoarjo.',
+              },
+              benar: 'teks laporan hasil pengamatan (nonfiksi)',
+              salah: ['cerita dongeng fabel', 'iklan jual beli sepeda', 'puisi jenaka khayalan'],
+              pembahasan: 'Laporan kunjungan berdasarkan fakta pengamatan nyata termasuk karya nonfiksi.',
               level: 'sedang',
             },
             {
@@ -355,6 +424,14 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               'Setelah membaca buku cerita, kita bisa membuat resensi buku berisi: (1) Identitas buku (judul, pengarang, penerbit, jumlah halaman), (2) Ringkasan isi (sinopsis), (3) Kelebihan dan kekurangan buku, serta (4) Kesimpulan rekomendasi pembaca.',
             ],
             pesanInti: 'Mitos = belum terbukti ilmiah · Fakta = terbukti nyata · Resensi = ulasan identitas, isi, kelebihan & kekurangan buku.',
+          },
+          teksBacaan: {
+            judul: 'Puisi "Senja di Kali Porong" dan Mitos Kesehatan',
+            isi: [
+              'Mentari jingga turun perlahan (a) / Menyapa perahu di tepian kali (b) / Riak air membawa kenangan (a) / Tentang usaha keras tiada henti (b). Bait puisi tersebut menggunakan rima silang a-b-a-b dan diksi yang indah untuk menggambarkan ketekunan belajar.',
+              'Sementara itu, di mading sekolah kelas VI memuat kolom cek fakta: banyak siswa mengira membaca sambil tidur di tempat redup menyembuhkan mata lelah. Faktanya, dokter mata menjelaskan kebiasaan itu justru membuat otot mata cepat tegang dan lelah.',
+            ],
+            sumber: 'Puisi & teks literasi orisinal berkonteks lokal Porong.',
           },
           contoh: [
             { konteks: 'Sekolah', judul: 'Mading Mitos vs Fakta', uraian: 'Siswa kelas 6 menempel tabel perbandingan mitos kesehatan dan penjelasan fakta ilmiahnya di majalah dinding sekolah.' },
@@ -430,6 +507,37 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               level: 'mudah',
             },
             {
+              soal: 'Perhatikan cuplikan puisi berikut! Rima akhir (persamaan bunyi) pada keempat larik puisi tersebut berpola ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Puisi: Senja di Kali Porong',
+                paragraf: [
+                  'Mentari jingga turun perlahan / Menyapa perahu di tepian kali / Riak air membawa kenangan / Tentang usaha keras tiada henti.',
+                ],
+              },
+              benar: 'a-b-a-b (perlahan-kali-kenangan-henti)',
+              salah: ['a-a-a-a', 'a-a-b-b', 'a-b-b-a'],
+              pembahasan: 'Bunyi akhir larik ke-1 (-an) sama dengan ke-3 (-an), dan larik ke-2 (-i) sama dengan ke-4 (-i), sehingga berpola a-b-a-b.',
+              level: 'sedang',
+            },
+            {
+              soal: 'Berdasarkan tabel perbandingan Mitos vs Fakta di atas, manakah pernyataan yang berstatus MITOS?',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Perbandingan Mitos vs Fakta Kesehatan',
+                kolom: ['Pernyataan', 'Status', 'Penjelasan'],
+                baris: [
+                  ['Minum air es langsung menyebabkan flu', 'Mitos', 'Flu disebabkan infeksi virus'],
+                  ['Cuci tangan pakai sabun mencegah diare', 'Fakta', 'Sabun membunuh kuman'],
+                  ['Perundungan melukai kesehatan mental', 'Fakta', 'Dibuktikan penelitian psikologi'],
+                ],
+              },
+              benar: 'Minum air es langsung menyebabkan penyakit flu',
+              salah: ['Cuci tangan memakai sabun mencegah diare', 'Perundungan melukai kesehatan mental', 'Sabun mampu membunuh kuman di tangan'],
+              pembahasan: 'Sesuai tabel, flu disebabkan oleh infeksi virus influenza, bukan suhu dingin air es.',
+              level: 'mudah',
+            },
+            {
               soal: 'Bagian identitas buku dalam sebuah resensi biasanya mencantumkan hal berikut, KECUALI ....',
               benar: 'Nomor sepatu penulis buku',
               salah: ['Judul buku dan nama penulis', 'Nama penerbit dan tahun terbit', 'Jumlah halaman buku'],
@@ -463,6 +571,22 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
             istilahUtama: 'Ungkapan, Peribahasa, dan Kalimat Majemuk Bertingkat',
             definisi: 'Ungkapan (idiom) adalah gabungan kata bermakna kiasan; peribahasa adalah susunan kalimat tetap berisi nasihat/perumpamaan; kalimat majemuk bertingkat adalah kalimat gabungan induk dan anak kalimat dengan konjungsi tidak setara.',
             penekanan: 'Makna ungkapan dan peribahasa tidak boleh diartikan kata per kata (harfiah), melainkan secara kiasan.',
+          },
+          artikel: {
+            judul: 'Artikel Ringkas SIBER: Membedakan Ungkapan, Peribahasa & Kalimat Majemuk',
+            isi: [
+              'Trik cepat ala Zenius/Ruangguru: Ungkapan (idiom) terdiri atas 2–3 kata singkat bermakna baru (seperti banting tulang, kambing hitam, meja hijau), sedangkan Peribahasa berbentuk kalimat utuh berisi nasihat atau perumpamaan.',
+              'Untuk kalimat majemuk bertingkat, ingat konjungsi penandanya: karena (sebab), sehingga (akibat), agar/supaya (tujuan), ketika (waktu), dan meskipun (pertentangan).',
+            ],
+            pesanInti: 'Ungkapan = gabungan kata kiasan · Peribahasa = kalimat nasihat/perumpamaan · Majemuk bertingkat = induk + anak kalimat.',
+          },
+          teksBacaan: {
+            judul: 'Semangat Bima di SDN Porong',
+            isi: [
+              'Meskipun kedua orang tuanya harus banting tulang berjualan kue di Pasar Porong sejak subuh, Bima selalu datang ke sekolah tepat waktu. Ia anak yang rendah hati dan ringan tangan membantu teman yang kesulitan pelajaran Matematika.',
+              'Bima rajin mengulang catatan di rumah agar kelak dapat masuk SMP negeri impiannya. Baginya, usaha keras hari ini ibarat peribahasa berakit-rakit ke hulu, berenang-renang ke tepian.',
+            ],
+            sumber: 'Teks bacaan orisinal berkonteks lokal Pasar Porong.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Ungkapan buah tangan', uraian: 'Paman pulang dari Sidoarjo membawa buah tangan (oleh-oleh) berupa bandeng asap dan petis udang.' },
@@ -548,6 +672,20 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               level: 'sedang',
             },
             {
+              soal: 'Berdasarkan cuplikan teks "Semangat Bima di SDN Porong" di atas, arti ungkapan "banting tulang" adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Semangat Bima di SDN Porong',
+                paragraf: [
+                  'Orang tua Bima harus banting tulang berjualan kue di Pasar Porong sejak subuh. Bima rajin belajar agar kelak masuk SMP negeri impiannya.',
+                ],
+              },
+              benar: 'bekerja keras dengan sungguh-sungguh',
+              salah: ['mematahkan tulang saat olahraga', 'bermalas-malasan sepanjang hari', 'pergi berlibur ke luar negeri'],
+              pembahasan: 'Banting tulang adalah ungkapan yang berarti bekerja sangat keras.',
+              level: 'mudah',
+            },
+            {
               soal: 'Meski menang lomba melukis se-Kabupaten Sidoarjo, Farhan tidak pernah besar kepala. Lawan kata ungkapan "besar kepala" adalah ....',
               benar: 'rendah hati',
               salah: ['rendah diri', 'keras kepala', 'tinggi hati'],
@@ -602,6 +740,14 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               'Setelah selesai menulis draf, lakukan penyuntingan: periksa penggunaan huruf kapital, tanda baca koma/titik, kata baku sesuai KBBI (misal: praktik bukan praktek, nasihat bukan nasehat, apotek bukan apotik), lalu lengkapi daftar pustaka di halaman akhir.',
             ],
             pesanInti: 'Kata baku KBBI: praktik, nasihat, apotek, aktivitas, kuitansi, teknik.',
+          },
+          teksBacaan: {
+            judul: 'Saring Sebelum Berbagi di Grup Kelas',
+            isi: [
+              'Suatu siang beredar pesan berantai di grup percakapan siswa yang menyebut besok sekolah diliburkan mendadak tanpa surat resmi kepala sekolah. Beberapa siswa hampir percaya dan langsung meneruskannya ke grup lain.',
+              'Namun Tari mengecek pengumuman resmi sekolah terlebih dahulu sebelum menyebarkannya. Ternyata kabar itu hoaks! Melalui esai singkatnya di majalah dinding, Tari berargumen bahwa setiap pelajar wajib memeriksa kebenaran berita (literasi digital) agar tidak ikut menyebar kepanikan.',
+            ],
+            sumber: 'Teks bacaan orisinal tentang keamanan digital dan verifikasi hoaks.',
           },
           contoh: [
             { konteks: 'Rumah', judul: 'Melindungi kata sandi', uraian: 'Tidak membagikan sandi akun, alamat rumah, atau nomor telepon kepada orang yang tidak dikenal secara daring.' },
@@ -689,6 +835,39 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
               benar: 'Alamat rumah lengkap dan kata sandi akun',
               salah: ['Judul buku cerita favorit', 'Nama buah kesukaan', 'Warna baju favorit'],
               pembahasan: 'Alamat rumah dan kata sandi adalah data pribadi sensitif yang harus dijaga kerahasiaannya.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Saring Sebelum Berbagi di Grup Kelas", sikap tepat Tari saat menerima pesan libur mendadak tanpa surat resmi adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Saring Sebelum Berbagi di Grup Kelas',
+                paragraf: [
+                  'Beredar pesan berantai yang menyebut besok sekolah libur tanpa surat resmi. Tari mengecek pengumuman resmi sekolah sebelum menyebarkannya dan ternyata kabar itu hoaks.',
+                ],
+              },
+              benar: 'Memeriksa kebenarannya terlebih dahulu di pengumuman resmi sekolah',
+              salah: ['Langsung meneruskan ke seluruh grup keluarga', 'Mengajak teman tidak masuk sekolah besok', 'Membuat pesan bohong balasan yang lebih heboh'],
+              pembahasan: 'Sesuai bacaan, Tari menerapkan prinsip saring sebelum sharing dengan mengecek sumber resmi.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel susunan daftar pustaka Na-Ta-Ju-Ko-Pen di atas. Bagian "Jakarta:" pada contoh daftar pustaka menempati unsur ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Urutan Penulisan Daftar Pustaka (Na-Ta-Ju-Ko-Pen)',
+                kolom: ['Urutan', 'Unsur', 'Contoh Penulisan'],
+                baris: [
+                  ['1. Na', 'Nama penulis dibalik', 'Kumalasari, Ade.'],
+                  ['2. Ta', 'Tahun terbit', '2022.'],
+                  ['3. Ju', 'Judul buku (miring)', 'Bahasa Indonesia Kelas VI.'],
+                  ['4. Ko', 'Kota terbit', 'Jakarta:'],
+                  ['5. Pen', 'Penerbit', 'Kemendikbudristek.'],
+                ],
+              },
+              benar: 'Kota terbit (Ko)',
+              salah: ['Nama penerbit (Pen)', 'Tahun terbit (Ta)', 'Judul buku (Ju)'],
+              pembahasan: 'Pada rumus Na-Ta-Ju-Ko-Pen, "Ko" adalah Kota terbit yang ditulis sebelum titik dua dan nama penerbit.',
               level: 'mudah',
             },
             {

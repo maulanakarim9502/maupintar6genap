@@ -59,6 +59,24 @@ for (const m of ALL_MAPEL) {
           mOk = false;
         }
         stems.add(norm);
+        if (q.stimulus) {
+          if (!['teks', 'tabel', 'gambar'].includes(q.stimulus.jenis)) {
+            fail(scope, `Jenis stimulus tidak valid pada ${q.id}`);
+            mOk = false;
+          }
+          if (q.stimulus.jenis === 'teks' && (!q.stimulus.paragraf || q.stimulus.paragraf.length === 0)) {
+            fail(scope, `Stimulus teks kosong pada ${q.id}`);
+            mOk = false;
+          }
+          if (q.stimulus.jenis === 'tabel' && (!q.stimulus.kolom?.length || !q.stimulus.baris?.length)) {
+            fail(scope, `Stimulus tabel kosong pada ${q.id}`);
+            mOk = false;
+          }
+          if (q.stimulus.jenis === 'gambar' && !q.stimulus.gambarFile && !q.stimulus.svgKind) {
+            fail(scope, `Stimulus gambar kosong pada ${q.id}`);
+            mOk = false;
+          }
+        }
       }
 
       for (const k of ['A', 'B', 'C', 'D']) {

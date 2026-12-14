@@ -70,6 +70,14 @@ export const MAPEL_QURAN_HADIS: MapelData = {
             ],
             pesanInti: 'Syukur atas nikmat Allah dibuktikan lewat kasih sayang kepada anak yatim, doa yang khusyuk, dan etos kerja yang gigih.',
           },
+          teksBacaan: {
+            judul: 'Tadabbur Surah Ad-Dhuha dan Al-Insyirah di Madrasah Porong',
+            isi: [
+              'Menjelang ujian akhir semester, siswa kelas VI Madrasah Ibtidaiyah di Porong mengikuti bimbingan tilawah dan tadabbur Al-Qur’an bersama Ustaz Wildan. Mereka mengulang hafalan Surah Ad-Dhuha dan Surah Al-Insyirah dengan memperhatikan hukum mad dan tanda waqaf.',
+              'Ustaz Wildan menjelaskan bahwa Surah Al-Insyirah memberikan ketenangan batin: sesulit apa pun belajar, Allah menjanjikan kemudahan setelah kesungguhan ikhtiar. Sementara Surah Ad-Dhuha mengingatkan para siswa agar selalu bersyukur dan menyantuni anak yatim di sekitar lingkungan tempat tinggal mereka.',
+            ],
+            sumber: 'Teks bacaan materi Al-Qur’an Hadis MI Kelas VI berkonteks madrasah di Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Mengamalkan ayat terakhir Ad-Dhuha', uraian: 'Mengucapkan syukur Alhamdulillah dan berbagi cerita tentang nikmat ilmu kepada orang tua sepulang madrasah.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Santunan yatim di lingkungan kampung', uraian: 'Siswa MI menyisihkan sebagian uang saku hari Jumat untuk kotak santunan anak yatim sekitar sekolah.' },
@@ -136,6 +144,37 @@ export const MAPEL_QURAN_HADIS: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Tadabbur Surah Ad-Dhuha dan Al-Insyirah di Madrasah Porong", pesan penting Surah Al-Insyirah yang memberikan ketenangan batin bagi siswa adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Tadabbur Surah Ad-Dhuha dan Al-Insyirah di Madrasah Porong',
+                paragraf: [
+                  'Ustaz Wildan menjelaskan bahwa Surah Al-Insyirah memberikan ketenangan batin: sesulit apa pun belajar, Allah menjanjikan kemudahan setelah kesungguhan ikhtiar.',
+                ],
+              },
+              benar: 'Allah menjanjikan kemudahan setelah kesungguhan ikhtiar dan kesabaran',
+              salah: ['Siswa boleh menyerah jika menemukan soal ujian sulit', 'Kesulitan belajar tidak akan pernah berakhir', 'Hanya orang kaya yang akan mendapat kemudahan'],
+              pembahasan: 'Surah Al-Insyirah ayat 5–6 menegaskan janji Allah bahwa bersama kesulitan selalu ada kemudahan ganda.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel ringkasan tanda waqaf di atas! Tanda waqaf yang MEWAJIBKAN pembaca berhenti pada kata bertanda tersebut agar maknanya tidak rusak adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Ringkasan Tanda Waqaf dan Bacaan Mad',
+                kolom: ['Simbol / Hukum', 'Nama Istilah', 'Cara Membaca yang Tepat'],
+                baris: [
+                  ['م (Mim kecil)', 'Waqaf Lazim', 'Harus berhenti pada kata bertanda tersebut'],
+                  ['قلى', 'Al-Waqfu Aula', 'Lebih diutamakan berhenti daripada meneruskan'],
+                  ['صلى', 'Al-Washlu Aula', 'Lebih diutamakan meneruskan bacaan tanpa berhenti'],
+                ],
+              },
+              benar: 'Waqaf Lazim bertanda huruf mim kecil (م)',
+              salah: ['Al-Washlu Aula bertanda صلى', 'Mad Wajib Muttashil', 'Mad Jaiz Munfashil'],
+              pembahasan: 'Huruf mim kecil (م) adalah simbol Waqaf Lazim yang mewajibkan pembaca berhenti demi menjaga arti ayat.',
+              level: 'mudah',
+            },
             {
               soal: 'Pesan utama Q.S. Ad-Dhuha ayat 9 ("Fa ammal-yatima fala taqhar") adalah larangan untuk ....',
               benar: 'Berbuat sewenang-wenang atau menyakiti anak yatim',
@@ -205,6 +244,14 @@ export const MAPEL_QURAN_HADIS: MapelData = {
             ],
             pesanInti: 'Kebaikan yang paling dicintai adalah sikap dermawan yang tulus dan manfaat ilmu serta doa bakti kepada orang tua.',
           },
+          teksBacaan: {
+            judul: 'Gerakan Infaq Jum’at dan Doa Bakti di Porong',
+            isi: [
+              'Setiap hari Jumat pagi, pengurus OSIS Madrasah Ibtidaiyah di Kecamatan Porong mengedarkan kotak amal "Jum’at Berkah" ke seluruh ruang kelas. Uang infaq yang terkumpul dibelikan Al-Qur’an dan buku tajwid untuk musala desa terdekat.',
+              'Guru Hadis memuji keteladanan para siswa karena mereka telah mempraktikkan dua amalan mulia sekaligus: membiasakan tangan di atas (al-yadul ‘ulya) dan menanam sedekah jariyah yang pahalanya tidak terputus.',
+            ],
+            sumber: 'Teks bacaan materi Hadis MI Kelas VI berkonteks pembiasaan amal sosial di Sidoarjo.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Infak pembangunan tempat wudu atau buku', uraian: 'Siswa menyisihkan uang jajan untuk membeli buku bacaan islami di pojok baca kelas agar terus dibaca adik kelas.' },
             { konteks: 'Rumah', judul: 'Doa anak saleh setelah salat', uraian: 'Membaca doa "Rabbighfir li wa liwalidayya warhamhuma kama rabbayani shaghira" setiap hari.' },
@@ -269,6 +316,50 @@ export const MAPEL_QURAN_HADIS: MapelData = {
             },
           ],
           pilganKhusus: [
+            {
+              soal: 'Berdasarkan teks "Gerakan Infaq Jum’at dan Doa Bakti di Porong", dua amalan mulia yang dilakukan para siswa secara bersamaan adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Gerakan Infaq Jum’at dan Doa Bakti di Porong',
+                paragraf: [
+                  'Guru Hadis memuji keteladanan para siswa karena mereka telah mempraktikkan dua amalan mulia sekaligus: membiasakan tangan di atas (al-yadul ‘ulya) dan menanam sedekah jariyah yang pahalanya tidak terputus.',
+                ],
+              },
+              benar: 'Membiasakan tangan di atas (al-yadul ‘ulya) dan menanam sedekah jariyah',
+              salah: ['Membeli makanan berlebihan di kantin dan memamerkannya', 'Menghabiskan tabungan untuk kesenangan pribadi', 'Meminta sumbangan tanpa menyalurkannya ke musala'],
+              pembahasan: 'Berinfaq untuk membeli Al-Qur’an musala melatih sikap dermawan (tangan di atas) sekaligus menjadi amal jariyah.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel tiga amal jariyah di atas, contoh pengamalan "Ilmu yang Bermanfaat" yang dapat dilakukan siswa kelas 6 adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Tiga Amal Jariyah dan Contoh Penerapan',
+                kolom: ['Jenis Amal Jariyah', 'Makna Hadis', 'Contoh Praktik Siswa Kelas 6'],
+                baris: [
+                  ['Sedekah Jariyah', 'Harta/fasilitas yang manfaatnya terus dipakai', 'Berinfak sajadah atau Al-Qur’an musala'],
+                  ['Ilmu yang Bermanfaat', 'Pengetahuan benar yang diajarkan & diamalkan', 'Membantu teman memahami pelajaran tajwid'],
+                  ['Anak Saleh yang Mendoakan', 'Doa tulus anak berbakti', 'Taat dan mendoakan ayah-ibu'],
+                ],
+              },
+              benar: 'Membantu mengajari teman memahami bacaan tajwid atau pelajaran madrasah',
+              salah: ['Menyimpan catatan pelajaran sendirian tanpa mau berbagi', 'Mengerjakan ujian dengan menyalin jawaban teman', 'Menjual kunci jawaban latihan soal'],
+              pembahasan: 'Mengajarkan ilmu bermanfaat kepada teman sehingga teman bisa membaca Al-Qur’an dengan benar adalah amal jariyah.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan gambar ilustrasi siswa berbagi dan tolong-menolong di atas! Hadis riwayat Bukhari dan Muslim menegaskan keutamaan orang yang dermawan dengan ungkapan ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Sikap Suka Berbagi',
+                gambarFile: GENERATED_IMAGES.gotongRoyong,
+                keterangan: 'Siswa saling berbagi dan bekerja sama dengan hati gembira.',
+              },
+              benar: 'Al-yadul ‘ulya khairun minal yadis sufla (Tangan di atas lebih baik daripada tangan di bawah)',
+              salah: ['Man jadda wajada (Barang siapa bersungguh-sungguh pasti berhasil)', 'Thalabul ‘ilmi faridhatun (Menuntut ilmu itu wajib)', 'An-nazhafatu minal iman (Kebersihan sebagian dari iman)'],
+              pembahasan: 'Hadis tentang keutamaan memberi berbunyi "al-yadul ‘ulya khairun minal yadis sufla".',
+              level: 'sedang',
+            },
             {
               soal: 'Ungkapan "al-yadul ‘ulya khairun minal yadis sufla" dalam hadis riwayat Bukhari-Muslim mengajarkan bahwa ....',
               benar: 'Orang yang suka memberi lebih mulia daripada orang yang meminta-minta',

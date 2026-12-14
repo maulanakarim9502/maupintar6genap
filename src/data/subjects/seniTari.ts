@@ -69,6 +69,14 @@ export const MAPEL_SENI_TARI: MapelData = {
             ],
             pesanInti: 'Mengatur pola lantai dan variasi level (tinggi, sedang, rendah) menjaga panggung tetap seimbang dari awal hingga akhir tarian.',
           },
+          teksBacaan: {
+            judul: 'Latihan Formasi Tari Kelompok Kelas VI',
+            isi: [
+              'Enam penari kelas VI sedang berlatih untuk acara perpisahan sekolah. Pada hitungan pembuka 1 sampai 8, mereka berdiri sejajar menghadap depan membentuk pola horizontal agar terlihat kompak.',
+              'Memasuki bagian tengah iringan gamelan, tiga penari melangkah maju menyilang sehingga panggung membentuk pola diagonal. Menjelang akhir lagu, semua penari bergeser membentuk lingkaran penuh yang akrab dan harmonis.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis praktik seni tari sekolah.',
+          },
           contoh: [
             { konteks: 'Sekolah', judul: 'Latihan formasi pentas perpisahan kelas 6', uraian: 'Enam penari membuka tarian dengan pola vertikal, berpindah menjadi diagonal, lalu menutup tarian dengan formasi lingkaran.' },
             { konteks: 'Sidoarjo / Porong', judul: 'Mengamati formasi Tari Banjar Kemuning', uraian: 'Penari tarian pesisir khas Sidoarjo menggunakan pola garis lurus dan lengkung untuk menggambarkan ombak laut serta semangat nelayan.' },
@@ -156,6 +164,33 @@ export const MAPEL_SENI_TARI: MapelData = {
               pembahasan: 'Para penari Tari Kecak duduk melingkar mengelilingi pusat pertunjukan dengan irama vokal cak yang kompak.',
               level: 'sedang',
             },
+            {
+              soal: 'Perhatikan diagram pola lantai di atas! Garis yang dibentuk penari berbaris menyamping sejajar depan panggung (A) dan memutar tertutup (D) secara berurutan adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Diagram Pola Lantai Tari',
+                svgKind: 'pola-lantai',
+                keterangan: 'Diagram empat variasi pola lantai dasar pada pementasan tari kelompok.',
+              },
+              benar: 'Pola horizontal dan pola lingkaran',
+              salah: ['Pola diagonal dan pola segitiga', 'Pola zig-zag dan pola vertikal', 'Pola miring dan pola acak'],
+              pembahasan: 'Baris lurus sejajar ke samping disebut pola horizontal, sedangkan formasi melingkar adalah pola lingkaran.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan teks "Latihan Formasi Tari Kelompok Kelas VI", urutan perubahan pola lantai dari awal hingga penutup tarian adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Latihan Formasi Tari Kelompok Kelas VI',
+                paragraf: [
+                  'Pada hitungan pembuka mereka berdiri sejajar membentuk pola horizontal, lalu di tengah iringan membentuk pola diagonal, dan menjelang akhir membentuk lingkaran penuh.',
+                ],
+              },
+              benar: 'Horizontal → Diagonal → Lingkaran',
+              salah: ['Lingkaran → Zig-zag → Vertikal', 'Diagonal → Horizontal → Segitiga', 'Vertikal → Lingkaran → Horizontal'],
+              pembahasan: 'Urutan dalam teks bacaan secara tepat ialah horizontal, kemudian diagonal, dan ditutup lingkaran.',
+              level: 'mudah',
+            },
           ],
         }),
       ],
@@ -203,6 +238,14 @@ export const MAPEL_SENI_TARI: MapelData = {
               'Saat membuat tari kreasi di kelas 6, siswa melalui empat tahap mudah: eksplorasi (mencoba gerak baru dari lingkungan sekitar, seperti gerak petani menanam padi atau ombak tambak), improvisasi (mengembangkan gerak spontan), evaluasi (memilih gerak terbaik), dan komposisi (merangkai gerak menjadi satu tarian utuh).',
             ],
             pesanInti: 'Memadukan gerak tradisi daerah dengan kreativitas siswa melestarikan budaya bangsa sekaligus melatih rasa percaya diri.',
+          },
+          teksBacaan: {
+            judul: 'Gemerincing Gongseng di Panggung Tari Remo',
+            isi: [
+              'Ketika musik jula-juli mulai ditabuh, penari Tari Remo masuk dengan langkah tegap dan ikat kepala merah menyala. Setiap kali kaki kanannya menghentak lantai, gelang lonceng gongseng berbunyi nyaring berpadu dengan kibasan sampur selendang merah.',
+              'Kelompok tari kelas VI mengamati bagaimana penari Remo menjaga keseimbangan level sedang (mendak) serta ekspresi wirasa yang gagah berani sebagai wujud penghormatan tradisi Jawa Timur.',
+            ],
+            sumber: 'Teks bacaan SIBER berbasis seni tradisi Jawa Timur.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Mengenal gongseng dan sampur Tari Remo', uraian: 'Memperhatikan bagaimana gelang lonceng kaki gongseng menghasilkan aksen ritme saat penari melakukan gerak gedrug.' },
@@ -259,6 +302,15 @@ export const MAPEL_SENI_TARI: MapelData = {
           ],
           gambar: [
             {
+              file: GENERATED_IMAGES.budayaBatikRemo,
+              caption: 'Ilustrasi budaya khas Jawa Timur: penari Tari Remo dengan sampur merah dan gongseng kaki bersama motif Batik Jetis. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
+              alt: 'Ilustrasi Tari Remo dan Batik Jetis Sidoarjo',
+              prompt: 'Flat vector Tari Remo Jawa Timur and Batik Jetis Sidoarjo',
+              model: 'Gemini Nano Banana (generate_image)',
+              dibuatAI: true,
+              statusCek: 'ok',
+            },
+            {
               file: GENERATED_IMAGES.tambakSidoarjo,
               caption: 'Kekayaan budaya dan alam pesisir Jawa Timur menjadi inspirasi banyak tari kreasi daerah, termasuk Tari Banjar Kemuning Sidoarjo. Ilustrasi dibuat dengan AI (Gemini Nano Banana).',
               alt: 'Ilustrasi kehidupan pesisir dan tambak Sidoarjo',
@@ -288,6 +340,36 @@ export const MAPEL_SENI_TARI: MapelData = {
               benar: 'Eksplorasi, improvisasi, evaluasi, dan komposisi',
               salah: ['Pementasan, evaluasi, melupakan tema, dan penutupan', 'Tata rias dulu baru menentukan judul tarian', 'Menghafal busana tanpa merancang gerak'],
               pembahasan: 'Penari mencari ide gerak (eksplorasi), mengembangkan (improvisasi), menyeleksi (evaluasi), lalu menyusunnya (komposisi).',
+              level: 'sedang',
+            },
+            {
+              soal: 'Perhatikan gambar budaya Jawa Timur di atas! Properti selendang di pinggang dan gelang lonceng pada pergelangan kaki penari Tari Remo secara berturut-turut disebut ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Amati Ilustrasi Penari Tari Remo',
+                gambarFile: GENERATED_IMAGES.budayaBatikRemo,
+                keterangan: 'Penari tradisional Jawa Timur mengenakan busana khas, sampur merah, dan gelang lonceng kaki.',
+              },
+              benar: 'Sampur dan gongseng',
+              salah: ['Piring dan keris kayu', 'Kipas lipat dan tombak', 'Topeng kayu dan payung'],
+              pembahasan: 'Penari Remo mengenakan selendang bernama sampur serta gelang lonceng kaki bernama gongseng.',
+              level: 'mudah',
+            },
+            {
+              soal: 'Berdasarkan tabel properti tari Nusantara di bawah ini, pasangan tarian asal Jawa Timur dan properti khasnya yang tepat adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Properti Tari Khas Nusantara',
+                kolom: ['Nama Tarian', 'Daerah Asal', 'Properti Khas yang Digunakan'],
+                baris: [
+                  ['Tari Remo', 'Jawa Timur', 'Sampur (selendang), gongseng kaki, udeng'],
+                  ['Tari Piring', 'Sumatera Barat', 'Piring yang digenggam kedua tangan'],
+                  ['Tari Topeng Malangan', 'Malang (Jawa Timur)', 'Topeng kayu berkarakter tokoh Panji'],
+                ],
+              },
+              benar: 'Tari Topeng Malangan menggunakan topeng kayu karakter tokoh Panji',
+              salah: ['Tari Remo berasal dari Sumatera Barat memakai piring', 'Tari Piring berasal dari Jawa Timur memakai sampur', 'Tari Topeng Malangan memakai kipas lipat Sulawesi'],
+              pembahasan: 'Sesuai tabel, Tari Topeng Malangan dari Jawa Timur menggunakan properti topeng kayu tokoh Panji.',
               level: 'sedang',
             },
           ],

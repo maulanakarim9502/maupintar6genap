@@ -7,6 +7,7 @@ import type {
   KosakataItem,
   PenjelasanBagian,
   SoalPG,
+  SoalStimulus,
   SoalUraian,
   SubBabData,
   SumberMeta,
@@ -15,6 +16,7 @@ import type {
 
 export interface HandcraftedPG {
   soal: string;
+  stimulus?: SoalStimulus;
   benar: string;
   salah: [string, string, string];
   pembahasan: string;
@@ -143,21 +145,123 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     rawPG.push(q);
   };
 
-  // 1. Pengertian core concept question
   const kosArtiPool = seed.kosakata.map((k) => k.arti);
   const hafIsiPool = seed.hafalkan.map((h) => h.isi);
   const hafJudulPool = seed.hafalkan.map((h) => h.judul);
+  const hasTeksStimulus = rawPG.some((q) => q.stimulus?.jenis === 'teks');
+  const hasTabelStimulus = rawPG.some((q) => q.stimulus?.jenis === 'tabel');
+  const hasGambarStimulus = rawPG.some((q) => q.stimulus?.jenis === 'gambar');
 
+  // 1. Stimulus Teks Bacaan / Artikel (literasi membaca)
+  const readingTitle = seed.teksBacaan?.judul || seed.artikel?.judul;
+  const readingParagraphs =
+    seed.teksBacaan?.isi?.slice(0, 3) || seed.artikel?.isi?.slice(0, 3);
+  if (!hasTeksStimulus && readingTitle && readingParagraphs && readingParagraphs.length > 0) {
+    const intiBacaan =
+      seed.artikel?.pesanInti || seed.pengertian.penekanan || seed.rangkuman[0];
+    pushUnique({
+      soal: `Perhatikan teks bacaan di atas! Gagasan utama yang paling sesuai dengan isi bacaan "${readingTitle}" adalah ....`,
+      stimulus: {
+        jenis: 'teks',
+        judul: readingTitle,
+        paragraf: readingParagraphs,
+      },
+      benar: intiBacaan,
+      salah: uniqueDistractors(
+        intiBacaan,
+        [...kosArtiPool],
+        [
+          `Siswa tidak perlu memahami isi bacaan ${seed.subBabJudul} untuk kehidupan sehari-hari.`,
+          `Bacaan tersebut hanya membahas peraturan lalu lintas tanpa kaitan dengan materi kelas 6.`,
+          `Semua konsep pada bacaan ini hanya berlaku di luar negeri dan tidak relevan di Sidoarjo.`,
+        ],
+        rand
+      ),
+      pembahasan: `Berdasarkan bacaan "${readingTitle}", gagasan utamanya adalah: ${intiBacaan}`,
+      level: 'sedang',
+      indikator: `Menemukan gagasan utama dari teks bacaan ${seed.subBabJudul}`,
+    });
+  }
+
+  // 2. Stimulus Gambar / Diagram (literasi visual)
+  const primaryImg =
+    seed.gambar.find((g) => !g.file && g.svgKind) || seed.gambar[0];
+  if (!hasGambarStimulus && primaryImg && (primaryImg.file || primaryImg.svgKind)) {
+    const imgAnswer = seed.hafalkan[0]
+      ? `${seed.hafalkan[0].judul}: ${seed.hafalkan[0].isi}`
+      : seed.pengertian.definisi;
+    pushUnique({
+      soal: `Amati gambar/diagram di atas! Konsep penting pada materi "${seed.subBabJudul}" yang dijelaskan melalui ilustrasi tersebut adalah ....`,
+      stimulus: {
+        jenis: 'gambar',
+        judul: seed.subBabJudul,
+        gambarFile: primaryImg.file || undefined,
+        svgKind: primaryImg.file ? undefined : primaryImg.svgKind,
+        keterangan: primaryImg.caption,
+      },
+      benar: imgAnswer,
+      salah: uniqueDistractors(
+        imgAnswer,
+        [...kosArtiPool],
+        [
+          'Urutan jadwal piket kelas dan kegiatan ekstrakurikuler mingguan sekolah.',
+          'Daftar peralatan memasak tradisional yang tidak berkaitan dengan topik pelajaran.',
+          'Aturan permainan bebas tanpa tujuan pembelajaran yang jelas.',
+        ],
+        rand
+      ),
+      pembahasan: `Ilustrasi/diagram tersebut menampilkan konsep utama: ${imgAnswer}`,
+      level: 'sedang',
+      indikator: `Menganalisis konsep materi melalui gambar atau diagram ${seed.subBabJudul}`,
+    });
+  }
+
+  // 3. Stimulus Tabel (2-3 soal analisis data berstimulus tabel utuh)
+  if (seed.tabel.baris.length >= 2 && seed.tabel.kolom.length >= 2) {
+    const maxTableQ = hasTabelStimulus ? 2 : 3;
+    const tableStimulus: SoalStimulus = {
+      jenis: 'tabel',
+      judul: seed.tabel.judul,
+      kolom: seed.tabel.kolom,
+      baris: seed.tabel.baris,
+    };
+    for (let i = 0; i < Math.min(maxTableQ, seed.tabel.baris.length) && rawPG.length < 20; i++) {
+      const row = seed.tabel.baris[i];
+      const col0 = seed.tabel.kolom[0];
+      const col1 = seed.tabel.kolom[1];
+      const otherCol1 = seed.tabel.baris.filter((_, idx) => idx !== i).map((r) => r[1]);
+      pushUnique({
+        soal: `Perhatikan tabel di atas! Berdasarkan tabel tersebut, ${col1.toLowerCase()} untuk ${col0.toLowerCase()} "${row[0]}" adalah ....`,
+        stimulus: tableStimulus,
+        benar: row[1],
+        salah: uniqueDistractors(
+          row[1],
+          [...otherCol1, ...hafIsiPool],
+          [
+            'Tidak berkaitan dengan topik yang dibahas pada bab ini.',
+            'Hanya digunakan untuk tingkat sekolah menengah atas.',
+            'Tidak memiliki fungsi dalam praktik pembelajaran.',
+          ],
+          rand
+        ),
+        pembahasan: `Sesuai tabel "${seed.tabel.judul}", data "${row[0]}" berpasangan dengan "${row[1]}".`,
+        level: i >= 1 ? 'sulit' : 'sedang',
+        indikator: `Membaca dan menganalisis tabel ${seed.tabel.judul}`,
+      });
+    }
+  }
+
+  // 4. Pengertian inti (gaya langsung to the point)
   pushUnique({
-    soal: `Berdasarkan materi "${seed.subBabJudul}", pengertian yang paling tepat dari ${seed.pengertian.istilahUtama} adalah ....`,
+    soal: `Dalam materi "${seed.subBabJudul}", yang dimaksud dengan ${seed.pengertian.istilahUtama} adalah ....`,
     benar: seed.pengertian.definisi,
     salah: uniqueDistractors(
       seed.pengertian.definisi,
       [...kosArtiPool, ...hafIsiPool],
       [
-        'Kegiatan yang dilakukan tanpa aturan atau tujuan yang jelas di luar lingkungan belajar.',
-        'Peristiwa yang hanya terjadi di luar negeri dan tidak berkaitan dengan kehidupan sehari-hari.',
-        'Aturan lama yang sudah tidak digunakan lagi dalam kehidupan bermasyarakat modern.',
+        'Kegiatan tanpa aturan yang dilakukan di luar jam belajar siswa.',
+        'Peristiwa yang tidak berhubungan dengan pengalaman belajar sehari-hari.',
+        'Ketentuan lama yang sudah ditinggalkan dalam kurikulum sekolah dasar.',
       ],
       rand
     ),
@@ -166,108 +270,81 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     indikator: seed.atp[0] || `Menjelaskan pengertian ${seed.pengertian.istilahUtama}`,
   });
 
-  // 2. Kosakata questions (up to 5 unique items)
+  // 5. Kosakata penting
   for (let i = 0; i < seed.kosakata.length && rawPG.length < 20; i++) {
     const k = seed.kosakata[i];
     const otherArti = seed.kosakata.filter((_, idx) => idx !== i).map((x) => x.arti);
     pushUnique({
-      soal: `Istilah "${k.istilah}" dalam pembahasan ${seed.subBabJudul} memiliki arti ....`,
+      soal: `Pada pelajaran ${seed.subBabJudul}, istilah "${k.istilah}" artinya ....`,
       benar: k.arti,
       salah: uniqueDistractors(
         k.arti,
         [...otherArti, ...hafIsiPool],
         [
-          'Kebiasaan menunda pekerjaan sekolah sampai mendekati waktu ujian.',
-          'Alat ukur panjang yang hanya dipakai untuk mengukur jalan raya.',
-          'Nama kegiatan hiburan yang tidak berkaitan dengan topik pelajaran.',
+          'Kebiasaan menunda tugas sekolah hingga hari pengumpulan.',
+          'Alat ukur panjang yang hanya dipakai pada pembangunan jalan.',
+          'Kegiatan hiburan yang tidak berhubungan dengan pembelajaran.',
         ],
         rand
       ),
-      pembahasan: `Dalam tabel kosakata, "${k.istilah}" berarti ${k.arti}. Contohnya: ${k.contohKalimat}`,
+      pembahasan: `"${k.istilah}" berarti ${k.arti}. Contohnya: ${k.contohKalimat}`,
       level: i < 2 ? 'mudah' : 'sedang',
-      indikator: `Memahami kosakata penting pada ${seed.subBabJudul}`,
+      indikator: `Memahami istilah kunci pada ${seed.subBabJudul}`,
     });
   }
 
-  // 3. Hafalkan concept matching questions
+  // 6. Kotak Hafalkan
   for (let i = 0; i < seed.hafalkan.length && rawPG.length < 20; i++) {
     const h = seed.hafalkan[i];
     const otherJudul = seed.hafalkan.filter((_, idx) => idx !== i).map((x) => x.judul);
     pushUnique({
-      soal: `Perhatikan pernyataan berikut: "${h.isi}". Poin inti tersebut menjelaskan tentang ....`,
+      soal: `Pernyataan "${h.isi}" merupakan inti hafalan yang membahas tentang ....`,
       benar: h.judul,
       salah: uniqueDistractors(
         h.judul,
         [...otherJudul, ...seed.kosakata.map((k) => k.istilah)],
         [
-          'Aturan lalu lintas umum',
-          'Daftar piket harian kelas',
-          'Jadwal libur akhir semester',
+          'Jadwal piket kebersihan kelas',
+          'Aturan antrean kantin sekolah',
+          'Kalender libur semester gasal',
         ],
         rand
       ),
-      pembahasan: `Pernyataan tersebut merupakan penjelasan langsung dari poin hafalan "${h.judul}".`,
+      pembahasan: `Pernyataan tersebut menjelaskan poin hafalan "${h.judul}".`,
       level: i % 2 === 0 ? 'sedang' : 'mudah',
-      indikator: seed.atp[Math.min(i, seed.atp.length - 1)] || `Mengingat poin inti ${seed.subBabJudul}`,
+      indikator: seed.atp[Math.min(i, seed.atp.length - 1)] || `Mengingat inti materi ${seed.subBabJudul}`,
     });
   }
 
-  // 4. Contoh penerapan (termasuk konteks Sidoarjo/Porong)
+  // 7. Penerapan / Contoh Nyata
   for (let i = 0; i < seed.contoh.length && rawPG.length < 20; i++) {
     const c = seed.contoh[i];
     const otherContoh = seed.contoh.filter((_, idx) => idx !== i).map((x) => x.judul);
     pushUnique({
-      soal: `Pada konteks ${c.konteks}, kegiatan "${c.uraian}" merupakan contoh nyata dari ....`,
+      soal: `Peristiwa di ${c.konteks}: "${c.uraian}". Sikap atau penerapan tersebut menunjukkan contoh ....`,
       benar: c.judul,
       salah: uniqueDistractors(
         c.judul,
         [...otherContoh, ...hafJudulPool],
         [
-          'Sikap mengabaikan tugas bersama',
+          'Sikap mengabaikan tanggung jawab bersama',
           'Tindakan yang merugikan lingkungan sekitar',
-          'Perilaku tidak disiplin saat belajar',
+          'Kebiasaan tidak tertib saat kegiatan belajar',
         ],
         rand
       ),
-      pembahasan: `Contoh tersebut adalah "${c.judul}" yang dapat diamati langsung di lingkungan ${c.konteks}.`,
+      pembahasan: `Contoh tersebut adalah "${c.judul}" di lingkungan ${c.konteks}.`,
       level: 'sedang',
-      indikator: `Mengidentifikasi contoh penerapan ${seed.pengertian.istilahUtama} di lingkungan sekitar`,
+      indikator: `Mengidentifikasi penerapan ${seed.pengertian.istilahUtama}`,
     });
   }
 
-  // 5. Tabel analisis questions (HOTS / literasi data)
-  if (seed.tabel.baris.length >= 2 && seed.tabel.kolom.length >= 2) {
-    for (let i = 0; i < seed.tabel.baris.length && rawPG.length < 20; i++) {
-      const row = seed.tabel.baris[i];
-      const col0 = seed.tabel.kolom[0];
-      const col1 = seed.tabel.kolom[1];
-      const otherCol1 = seed.tabel.baris.filter((_, idx) => idx !== i).map((r) => r[1]);
-      pushUnique({
-        soal: `Berdasarkan tabel "${seed.tabel.judul}", ${col1.toLowerCase()} yang sesuai untuk ${col0.toLowerCase()} "${row[0]}" adalah ....`,
-        benar: row[1],
-        salah: uniqueDistractors(
-          row[1],
-          [...otherCol1, ...hafIsiPool],
-          [
-            'Tidak memiliki hubungan dengan materi yang dipelajari.',
-            'Hanya berlaku untuk siswa sekolah menengah atas.',
-            'Tidak perlu diperhatikan dalam kehidupan sehari-hari.',
-          ],
-          rand
-        ),
-        pembahasan: `Sesuai tabel "${seed.tabel.judul}", baris "${row[0]}" berpasangan dengan "${row[1]}".`,
-        level: i >= 2 ? 'sulit' : 'sedang',
-        indikator: `Menganalisis informasi dari tabel ${seed.tabel.judul}`,
-      });
-    }
-  }
-
-  // 6. Reverse kosakata & rangkuman questions (penalaran) if still < 20
+  // 8. Penalaran Istilah dalam Kalimat & Rangkuman bila belum 20
   for (let i = 0; i < seed.kosakata.length && rawPG.length < 20; i++) {
     const k = seed.kosakata[i];
     const otherTerms = seed.kosakata.filter((_, idx) => idx !== i).map((x) => x.istilah);
     pushUnique({
-      soal: `Perhatikan kalimat berikut: "${k.contohKalimat}". Istilah kunci yang tepat sesuai makna "${k.arti}" adalah ....`,
+      soal: `Cermati kalimat: "${k.contohKalimat}". Kata kunci yang memiliki arti "${k.arti}" adalah ....`,
       benar: k.istilah,
       salah: uniqueDistractors(
         k.istilah,
@@ -275,7 +352,7 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
         ['Anekdot', 'Kronologi', 'Konveksi'],
         rand
       ),
-      pembahasan: `Istilah yang memiliki arti "${k.arti}" dalam kalimat tersebut adalah "${k.istilah}".`,
+      pembahasan: `Kata kunci yang berarti "${k.arti}" adalah "${k.istilah}".`,
       level: 'sulit',
       indikator: `Menerapkan istilah kunci dalam konteks kalimat`,
     });
@@ -284,24 +361,24 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
   for (let i = 0; i < seed.rangkuman.length && rawPG.length < 20; i++) {
     const r = seed.rangkuman[i];
     pushUnique({
-      soal: `Pernyataan di bawah ini yang paling sesuai dengan rangkuman materi "${seed.subBabJudul}" poin ke-${i + 1} adalah ....`,
+      soal: `Kesimpulan yang benar mengenai "${seed.subBabJudul}" berdasarkan materi yang dipelajari adalah ....`,
       benar: r,
       salah: uniqueDistractors(
         r,
         [
-          `${seed.pengertian.istilahUtama} tidak perlu dipelajari karena tidak ada manfaatnya di kehidupan sehari-hari.`,
-          `Siswa kelas 6 tidak boleh menerapkan ${seed.pengertian.istilahUtama} saat berada di rumah maupun di sekolah.`,
-          `Pembelajaran ${seed.subBabJudul} hanya berisi hafalan nama kota tanpa memahami konsep utamanya.`,
-          `Memahami ${seed.subBabJudul} membuat seseorang mengabaikan aturan kerja sama di masyarakat.`,
+          `${seed.pengertian.istilahUtama} tidak perlu dipahami karena tidak bermanfaat dalam kehidupan sehari-hari.`,
+          `Siswa kelas 6 sebaiknya menghindari penerapan ${seed.pengertian.istilahUtama} di sekolah.`,
+          `Pembelajaran ${seed.subBabJudul} tidak memiliki hubungan dengan praktik kehidupan nyata.`,
+          `Memahami ${seed.subBabJudul} membuat siswa mengabaikan kerja sama dengan teman.`,
         ],
         [
-          'Semua konsep dalam bab ini hanya berlaku pada malam hari.',
-          'Materi ini tidak berkaitan dengan kehidupan di Sidoarjo.',
-          'Konsep ini bertentangan dengan nilai-nilai pelajar Pancasila.',
+          'Konsep ini hanya berlaku pada malam hari saja.',
+          'Materi ini tidak berkaitan dengan lingkungan sekitar.',
+          'Aturan ini bertentangan dengan nilai gotong royong.',
         ],
         rand
       ),
-      pembahasan: `Pernyataan yang benar sesuai rangkuman adalah: ${r}`,
+      pembahasan: `Kesimpulan yang tepat sesuai rangkuman adalah: ${r}`,
       level: 'sulit',
       indikator: `Menyimpulkan isi pokok ${seed.subBabJudul}`,
     });
@@ -332,6 +409,7 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
       id: `${seed.id}-pg-${String(idx + 1).padStart(2, '0')}`,
       indikator: q.indikator || seed.atp[idx % Math.max(1, seed.atp.length)] || `Memahami ${seed.subBabJudul}`,
       soal: cleanText(q.soal),
+      stimulus: q.stimulus,
       pilihan,
       kunci,
       pembahasan: cleanText(q.pembahasan),

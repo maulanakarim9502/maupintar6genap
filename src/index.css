@@ -285,6 +285,14 @@
   page-break-inside: avoid;
 }
 
+.print-document figure svg {
+  max-height: 46mm;
+  max-width: 78%;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+}
+
 .print-page-break {
   break-before: page;
   page-break-before: always;
@@ -336,4 +344,12 @@
     z-index: 0;
     opacity: 0.065;
   }
+
+  .print-guard-only {
+    display: block !important;
+  }
+}
+
+.print-guard-only {
+  display: none;
 }

@@ -62,13 +62,21 @@ export const MAPEL_BAHASA_ARAB: MapelData = {
             definisi: "Kumpulan kosakata dan ungkapan percakapan (hiwar) bahasa Arab yang membahas waktu liburan sekolah (العُطْلَة), kunjungan wisata alam atau edukasi (النُّزْهَة), serta transportasi yang digunakan.",
             penekanan: 'Dalam menyusun kalimat bahasa Arab sederhana, perhatikan kesesuaian kata ganti (dhamir) dan huruf jar seperti إِلى (ila = ke) atau في (fi = di).',
           },
-          artikel: {
-            judul: "Artikel SIBER: Menceritakan Wisata Keluarga di Jawa Timur dengan Bahasa Arab",
+          teksBacaan: {
+            judul: "Hiwar (Percakapan) Singkat Tema Al-'Uthlah (Liburan)",
             isi: [
-              "Pada saat Al-'Uthlah (العُطْلَةُ) tiba, banyak siswa MI di Sidoarjo bertamasya (النُّزْهَةُ) menuju kebun binatang (حَدِيْقَةُ الْحَيَوَانَاتِ) di Surabaya atau ke gunung (الجَبَلُ) di Malang dan pantai (شَاطِئُ البَحْرِ). Sebelum menyusun kalimat panjang, langkah paling cepat ialah menguasai kata kerja pergi yaitu ذَهَبَ (dzahaba) atau أَذْهَبُ (adzhabu).",
-              "Perhatikan contoh kalimat pendek: ذَهَبْتُ مَعَ أُسْرَتِي إِلَى شَاطِئِ البَحْرِ بِالحَافِلَةِ (Dzahabtu ma’a usrati ila syathi’il bahri bil hafilati — Saya pergi bersama keluargaku ke pantai naik bus). Pola sederhana ini sangat sering diujikan dalam ujian semester madrasah.",
+              'حَسَنُ : السَّلَامُ عَلَيْكُمْ يَا أَحْمَدُ، إِلَى أَيْنَ ذَهَبْتَ فِي العُطْلَةِ؟ (Hasan: Assalamu’alaikum Ahmad, ke mana kamu pergi saat liburan?)',
+              'أَحْمَدُ : وَعَلَيْكُمُ السَّلَامُ، ذَهَبْتُ مَعَ أُسْرَتِي إِلَى حَدِيْقَةِ الحَيَوَانَاتِ بِالحَافِلَةِ. رَأَيْنَا هُنَاكَ فِيْلًا كَبِيْرًا وَأَسَدًا. (Ahmad: Wa’alaikumussalam, saya pergi bersama keluargaku ke kebun binatang naik bus. Kami melihat gajah besar dan singa di sana.)',
             ],
-            pesanInti: 'Menghafal mufradat berpasangan dengan huruf sambungnya (ila = ke, bil = dengan) membuat siswa lancar membaca teks Arab pendek.',
+            sumber: 'Adaptasi Buku Bahasa Arab MI Kelas VI KMA 183 Kemenag RI',
+          },
+          artikel: {
+            judul: "Ringkasan Pintar: Rumus Cepat Kalimat Wisata Al-'Uthlah & Al-Nuzhah",
+            isi: [
+              "Cara cepat menyusun kalimat liburan dalam Bahasa Arab: [Kata Kerja ذَهَبْتُ = saya pergi] + [مَعَ أُسْرَتِي = bersama keluarga] + [إِلَى + tempat wisata] + [بِـ + kendaraan]. Contoh: ذَهَبْتُ إِلَى شَاطِئِ البَحْرِ بِالحَافِلَةِ.",
+              'Hafalkan 4 tempat utama: شَاطِئُ البَحْرِ (pantai), الجَبَلُ (gunung), حَدِيْقَةُ الحَيَوَانَاتِ (kebun binatang), الشَّلَّالُ (air terjun), serta 2 kendaraan utama: الحَافِلَةُ (bus) dan القِطَارُ (kereta api).',
+            ],
+            pesanInti: 'Menghafal mufradat berpasangan dengan huruf sambungnya (ila = ke, bi = dengan) membuat siswa lancar membaca teks Arab pendek.',
           },
           contoh: [
             { konteks: 'Sidoarjo / Porong', judul: 'Bertamasya ke laut atau pantai', uraian: 'شَاطِئُ البَحْرِ (Syathi’ul bahri) = Pantai; البَحْرُ (Al-bahru) = Laut; السَّمَكُ (As-samaku) = Ikan.' },
@@ -136,25 +144,49 @@ export const MAPEL_BAHASA_ARAB: MapelData = {
           ],
           pilganKhusus: [
             {
-              soal: 'Arti dari ungkapan bahasa Arab "حَدِيْقَةُ الحَيَوَانَاتِ" (Hadiqatul Hayawanat) adalah ....',
-              benar: 'Kebun binatang',
-              salah: ['Rumah sakit daerah', 'Perpustakaan sekolah', 'Stasiun kereta api'],
-              pembahasan: 'Hadiqah berarti taman/kebun, sedangkan Al-Hayawanat adalah hewan-hewan, sehingga berarti kebun binatang.',
+              soal: 'Berdasarkan percakapan di atas, tempat yang dikunjungi Ahmad bersama keluarganya pada saat liburan adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: "Hiwar Liburan (العُطْلَة)",
+                paragraf: [
+                  'أَحْمَدُ : ذَهَبْتُ مَعَ أُسْرَتِي إِلَى حَدِيْقَةِ الحَيَوَانَاتِ بِالحَافِلَةِ. رَأَيْنَا هُنَاكَ فِيْلًا وَأَسَدًا.',
+                ],
+              },
+              benar: 'Kebun binatang dengan menaiki kendaraan bus',
+              salah: ['Pantai tepi laut menggunakan kereta api', 'Air terjun di pegunungan dengan pesawat', 'Perpustakaan kota naik sepeda'],
+              pembahasan: 'حَدِيْقَةُ الحَيَوَانَاتِ (Hadiqatul hayawanat) berarti kebun binatang, dan بِالحَافِلَةِ berarti dengan naik bus.',
               level: 'mudah',
             },
             {
-              soal: 'Jika teman bertanya "إِلَى أَيْنَ ذَهَبْتَ فِي العُطْلَةِ؟", jawaban yang paling tepat sesuai artinya adalah ....',
-              benar: 'ذَهَبْتُ إِلَى الجَبَلِ (Saya pergi ke gunung)',
-              salah: ['اِسْمِي أَحْمَدُ (Nama saya Ahmad)', 'العُمْرُ اثْنَتَا عَشْرَةَ سَنَةً (Usia dua belas tahun)', 'هَذَا قَلَمٌ أَزْرَقُ (Ini pena biru)'],
-              pembahasan: '"Ila aina dzahabta fil ‘uthlah?" menanyakan tujuan pergi saat liburan.',
+              soal: 'Perhatikan tabel kamus mini di atas! Jika seorang siswa hendak berekreasi ke pantai menggunakan kereta api, ungkapan Arab yang tepat untuk "pantai" dan "kereta api" adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: 'Kamus Mini Wisata & Transportasi',
+                kolom: ['Tulisan Arab', 'Transliterasi', 'Arti'],
+                baris: [
+                  ['شَاطِئُ البَحْرِ', "Syathi'ul Bahri", 'Pantai'],
+                  ['الجَبَلُ', 'Al-Jabalu', 'Gunung'],
+                  ['الحَافِلَةُ', 'Al-Hafilatu', 'Bus'],
+                  ['القِطَارُ', 'Al-Qitharu', 'Kereta Api'],
+                ],
+              },
+              benar: "Syathi'ul Bahri dan Al-Qitharu",
+              salah: ['Al-Jabalu dan Al-Hafilatu', 'Hadiqatul Hayawanat dan Al-Hafilatu', 'Al-Mazra’atu dan Al-Qitharu'],
+              pembahasan: "Pada tabel tertulis jelas: شَاطِئُ البَحْرِ (Syathi'ul Bahri) = pantai, dan القِطَارُ (Al-Qitharu) = kereta api.",
               level: 'sedang',
             },
             {
-              soal: 'Kosakata bahasa Arab untuk alat transportasi kereta api adalah ....',
-              benar: 'القِطَارُ (Al-Qitharu)',
-              salah: ['الشَّلَّالُ (Asy-Syallalu)', 'المَزْرَعَةُ (Al-Mazra’atu)', 'الشَّاطِئُ (Asy-Syathi’u)'],
-              pembahasan: 'Al-Qitharu berarti kereta api; Asy-Syallal adalah air terjun dan Al-Mazra’ah adalah kebun/sawah.',
-              level: 'sedang',
+              soal: 'Amati ilustrasi pemandangan pesisir di atas! Mufradat bahasa Arab yang tepat untuk menyebut tepi laut/pantai tempat berwisata tersebut adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Wisata Alam Pesisir (Al-Nuzhah)',
+                gambarFile: GENERATED_IMAGES.tambakSidoarjo,
+                keterangan: 'Suasana alam pesisir dan perairan sebagai tema cerita liburan.',
+              },
+              benar: "شَاطِئُ البَحْرِ (Syathi'ul bahri)",
+              salah: ['مَكْتَبَةُ المَدْرَسَةِ (Perpustakaan sekolah)', 'مُسْتَشْفَى (Rumah sakit)', 'فَصْلٌ دِرَاسِيٌّ (Ruang kelas)'],
+              pembahasan: "Syathi'ul bahri adalah kosakata bahasa Arab untuk pantai atau tepi laut.",
+              level: 'mudah',
             },
           ],
         }),
@@ -196,11 +228,19 @@ export const MAPEL_BAHASA_ARAB: MapelData = {
             definisi: "Fi'il adalah kata kerja dalam bahasa Arab yang terbagi menjadi tiga waktu/fungsi: Fi'il Madhi (pekerjaan sudah lampau), Fi'il Mudhari' (sedang atau akan dikerjakan), dan Fi'il Amr (kata perintah untuk melakukan pekerjaan).",
             penekanan: "Fi'il Mudhari' ditandai huruf mudhara'ah di awal kata (أ، ن، ي، ت / A-Na-Ya-Ta), sedangkan Fi'il Amr umumnya berharakat sukun di huruf terakhirnya.",
           },
-          artikel: {
-            judul: "Artikel SIBER: Trik Mudah Menghafal Rumus A-Na-Ya-Ta pada Fi'il Mudhari'",
+          teksBacaan: {
+            judul: 'Catatan Harian Yusuf: Kemarin, Sekarang, dan Pesan Guru',
             isi: [
-              "Siswa kelas 6 MI sering bingung kapan harus memakai كَتَبَ (kataba), يَكْتُبُ (yaktubu), atau اُكْتُبْ (uktub). Rahasianya sangat sederhana! Bayangkan garis waktu: kemarin adalah Fi'il Madhi (كَتَبَ = ia telah menulis), hari ini atau besok adalah Fi'il Mudhari' (يَكْتُبُ = ia sedang menulis), dan instruksi guru adalah Fi'il Amr (اُكْتُبْ = tulislah!).",
-              "Untuk mengubah Fi'il Mudhari' menurut subjeknya, ingat singkatan ANAYTA: أَكْتُبُ (aktubu = saya menulis), نَكْتُبُ (naktubu = kami menulis), يَكْتُبُ (yaktubu = dia laki-laki menulis), dan تَكْتُبُ (taktubu = kamu laki-laki atau dia perempuan menulis).",
+              'أَمْسِ ذَهَبَ يُوْسُفُ إِلَى المَكْتَبَةِ وَقَرَأَ كِتَابَ التَّارِيْخِ. (Kemarin Yusuf telah pergi ke perpustakaan dan telah membaca buku sejarah.)',
+              'الآنَ يَكْتُبُ يُوْسُفُ خُلَاصَةَ الدَّرْسِ فِي الفَصْلِ، ثُمَّ قَالَ الأُسْتَاذُ: اِقْرَأْ كِتَابَكَ بِاجْتِهَادٍ! (Sekarang Yusuf sedang menulis ringkasan pelajaran di kelas, lalu guru berkata: Bacalah bukumu dengan sungguh-sungguh!)',
+            ],
+            sumber: 'Adaptasi Buku Bahasa Arab MI Kelas VI KMA 183 Kemenag RI',
+          },
+          artikel: {
+            judul: "Ringkasan Pintar: Trik Rumus ANAYTA untuk Membedakan 3 Jenis Fi'il",
+            isi: [
+              "Cara super cepat membedakan tiga fi'il Arab: 1) Fi'il Madhi = lampau/sudah selesai (pola dasar 3 huruf: كَتَبَ, قَرَأَ, ذَهَبَ), sering bersama أَمْسِ (kemarin); 2) Fi'il Mudhari' = sedang/akan dikerjakan, PASTI diawali huruf ANAYTA (أ، ن، ي، ت) dan sering bersama الآنَ (sekarang); 3) Fi'il Amr = kata perintah, berakhiran sukun (اُكْتُبْ, اِقْرَأْ, اِجْلِسْ).",
+              'Untuk subjek أَنَا (saya), pakai awalan hamzah أَ (أَكْتُبُ); untuk نَحْنُ (kami), pakai نَ (نَكْتُبُ); untuk هُوَ (dia lk), pakai يَ (يَكْتُبُ).',
             ],
             pesanInti: "Mengenali pola awal ANAYTA dan tanda akhiran sukun membuat siswa cepat mengklasifikasikan jenis Fi'il tanpa ragu.",
           },
@@ -270,25 +310,48 @@ export const MAPEL_BAHASA_ARAB: MapelData = {
           ],
           pilganKhusus: [
             {
-              soal: 'Kata kerja bahasa Arab yang tepat untuk melengkapi kalimat "أَنَا ... الدَّرْسَ الآنَ" (Saya sedang menulis pelajaran sekarang) adalah ....',
+              soal: 'Berdasarkan catatan harian Yusuf di atas, kata kerja yang menunjukkan perintah guru kepada Yusuf ("Bacalah!") adalah ....',
+              stimulus: {
+                jenis: 'teks',
+                judul: 'Catatan Harian Yusuf',
+                paragraf: [
+                  'أَمْسِ ذَهَبَ يُوْسُفُ إِلَى المَكْتَبَةِ. الآنَ يَكْتُبُ الدَّرْسَ، ثُمَّ قَالَ الأُسْتَاذُ: اِقْرَأْ كِتَابَكَ!',
+                ],
+              },
+              benar: "اِقْرَأْ (Iqra'!) sebagai Fi'il Amr",
+              salah: ["ذَهَبَ (Dzahaba) sebagai Fi'il Mudhari'", 'يَكْتُبُ (Yaktubu) sebagai kata benda', 'أَمْسِ (Amsi) sebagai kata kerja perintah'],
+              pembahasan: "Kata اِقْرَأْ (Iqra'!) berharakat sukun di akhir merupakan Fi'il Amr (kata kerja perintah) yang berarti 'Bacalah!'.",
+              level: 'mudah',
+            },
+            {
+              soal: 'Perhatikan tabel tasrif di atas! Jika seorang guru meminta siswa menulis di buku catatan ("Tulislah!"), bentuk Fi’il Amr yang tepat adalah ....',
+              stimulus: {
+                jenis: 'tabel',
+                judul: "Tabel Tasrif Fi'il Dasar",
+                kolom: ['Arti', "Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+                baris: [
+                  ['Menulis', 'كَتَبَ', 'يَكْتُبُ', 'اُكْتُبْ'],
+                  ['Membaca', 'قَرَأَ', 'يَقْرَأُ', 'اِقْرَأْ'],
+                  ['Duduk', 'جَلَسَ', 'يَجْلِسُ', 'اِجْلِسْ'],
+                ],
+              },
+              benar: 'اُكْتُبْ (Uktub!)',
+              salah: ['كَتَبَ (Kataba)', 'يَجْلِسُ (Yajlisu)', 'قَرَأَ (Qara’a)'],
+              pembahasan: 'Pada baris Menulis kolom Fi’il Amr tertulis اُكْتُبْ (Uktub!) yang berarti "Tulislah!".',
+              level: 'mudah',
+            },
+            {
+              soal: 'Amati ilustrasi belajar literasi di atas! Kata kerja yang tepat untuk melengkapi kalimat "أَنَا ... الدَّرْسَ الآنَ" (Saya sedang menulis pelajaran sekarang) adalah ....',
+              stimulus: {
+                jenis: 'gambar',
+                judul: 'Kegiatan Menulis di Kelas',
+                gambarFile: GENERATED_IMAGES.literasiDigital,
+                keterangan: 'Aktivitas belajar yang sedang dilakukan sekarang memakai pola Fi’il Mudhari’.',
+              },
               benar: 'أَكْتُبُ (Aktubu)',
               salah: ['كَتَبَ (Kataba)', 'اُكْتُبْ (Uktub)', 'يَكْتُبُ (Yaktubu)'],
-              pembahasan: 'Kata ganti أَنَا (Ana = saya) pada waktu sekarang (الآنَ) memakai Fi’il Mudhari’ berawalan hamzah: أَكْتُبُ.',
+              pembahasan: 'Untuk subjek أَنَا (Ana = saya) pada waktu sekarang (الآنَ), Fi’il Mudhari’ diawali huruf hamzah أَ menjadi أَكْتُبُ.',
               level: 'sedang',
-            },
-            {
-              soal: 'Bentuk Fi’il Amr (kata perintah) dari kata kerja "يَقْرَأُ" (membaca) yang tepat untuk laki-laki tunggal adalah ....',
-              benar: 'اِقْرَأْ (Iqra’!)',
-              salah: ['قَرَأَ (Qara’a)', 'نَقْرَأُ (Naqra’u)', 'تَقْرَأُ (Taqra’u)'],
-              pembahasan: 'اِقْرَأْ (Iqra’!) adalah bentuk Fi’il Amr berharakat sukun di akhir yang artinya "Bacalah!".',
-              level: 'mudah',
-            },
-            {
-              soal: 'Kata kerja "ذَهَبَ" (dzahaba) pada kalimat "ذَهَبَ عَلِيٌّ إِلَى المَدْرَسَةِ أَمْسِ" tergolong jenis kata kerja ....',
-              benar: 'Fi’il Madhi (kata kerja lampau)',
-              salah: ['Fi’il Mudhari’ (kata kerja sekarang)', 'Fi’il Amr (kata perintah)', 'Isim Dhamir (kata ganti)'],
-              pembahasan: 'ذَهَبَ dan keterangan waktu أَمْسِ (kemarin) menunjukkan peristiwa yang sudah selesai di masa lampau.',
-              level: 'mudah',
             },
           ],
         }),
