@@ -65,8 +65,10 @@ export const MAPEL_PA_KRISTEN: MapelData = {
           teksBacaan: {
             judul: 'Kisah Belajar Bersama di Kelas VI-B Porong',
             isi: [
-              'Kelas VI-B di salah satu SD di Porong terdiri dari murid-murid yang beragam suku dan agama. Suatu hari, Rudi tidak bisa masuk sekolah selama tiga hari karena sakit demam, padahal ujian praktik kelompok sudah dekat.',
-              'Damar bersama teman-temannya berinisiatif menyalin catatan penting, mengantarkannya ke rumah Rudi bersama wali kelas, dan mendoakan kesembuhannya. Mereka juga tetap menjaga ketenangan ketika tetangga di gang rumah Rudi sedang beribadah.',
+              'Kelas VI-B di salah satu SD di Porong terdiri atas murid-murid yang berasal dari beragam suku, budaya, dan agama. Suatu hari, Rudi tidak bisa masuk sekolah selama tiga hari berturut-turut karena sakit demam, padahal ujian praktik kelompok sudah semakin dekat.',
+              'Rudi sempat merasa cemas karena tertinggal penjelasan materi dan belum mengetahui pembagian tugas praktik. Melihat kondisi itu, Damar segera mengajak teman-teman sekelompoknya untuk membantu Rudi agar tidak merasa sendirian.',
+              'Sepulang sekolah, Damar bersama teman-temannya berinisiatif menyalin catatan penting dari papan tulis, mengantarkannya ke rumah Rudi bersama wali kelas, serta mendoakan kesembuhannya. Mereka juga membawakan buah segar hasil patungan sukarela kelas sebagai wujud kasih kepada sesama.',
+              'Setibanya di rumah Rudi, mereka tetap menjaga ketenangan dan berbicara dengan sopan ketika tetangga di gang rumah Rudi sedang beribadah. Sikap saling mengasihi dan menghormati antarumat beragama itu membuat suasana lingkungan terasa rukun dan penuh damai.',
             ],
             sumber: 'Adaptasi Materi PA Kristen Kelas VI Kemendikbudristek',
           },
@@ -229,8 +231,10 @@ export const MAPEL_PA_KRISTEN: MapelData = {
           teksBacaan: {
             judul: 'Aksi "Sabtu Hijau" Memelihara Sungai dan Taman Sekolah',
             isi: [
-              'Setiap akhir pekan, murid-murid kelas VI SD melaksanakan kegiatan "Sabtu Hijau". Mereka membawa botol minum isi ulang dari rumah untuk mengurangi sampah plastik, membersihkan saluran air sekolah, serta menanam bibit tanaman toga di botol bekas.',
-              'Guru agama mengingatkan bahwa menjaga kebersihan sungai dan menyayangi hewan di sekitar bukan sekadar aturan sekolah, melainkan tanggung jawab manusia untuk mengusahakan dan memelihara alam ciptaan Tuhan yang sangat baik.',
+              'Setiap akhir pekan, murid-murid kelas VI SD di Kecamatan Porong melaksanakan kegiatan rutin bertajuk "Sabtu Hijau". Mereka membawa botol minum isi ulang dari rumah untuk mengurangi sampah plastik sekali pakai di lingkungan sekolah.',
+              'Selain membawa tumbler sendiri, para siswa dibagi menjadi beberapa regu kerja bakti sesuai jadwal piket. Regu pertama membersihkan saluran air sekolah agar tidak tersumbat saat musim hujan, sedangkan regu kedua menanam bibit tanaman toga di botol bekas yang sudah dicat rapi.',
+              'Regu ketiga bertugas memberi makan ikan di kolam sekolah dan memastikan tidak ada hewan peliharaan maupun burung liar yang terganggu. Melalui pembiasaan kecil tersebut, anak-anak belajar bahwa merawat lingkungan harus dilakukan secara nyata, bukan sekadar diucapkan.',
+              'Guru agama mengingatkan bahwa menjaga kebersihan sungai dan menyayangi hewan di sekitar bukan sekadar aturan tata tertib sekolah, melainkan tanggung jawab manusia untuk mengusahakan dan memelihara alam ciptaan Tuhan yang sangat baik dengan penuh syukur.',
             ],
             sumber: 'Adaptasi Materi PA Kristen Kelas VI Kemendikbudristek',
           },

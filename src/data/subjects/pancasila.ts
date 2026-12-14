@@ -73,8 +73,10 @@ export const MAPEL_PANCASILA: MapelData = {
           teksBacaan: {
             judul: 'Harmoni di Balik Candi Pari Porong',
             isi: [
-              'Pagi itu siswa kelas VI SD di Kecamatan Porong melakukan kunjungan belajar ke Candi Pari di Desa Candipari. Pak Rendra menjelaskan bahwa candi peninggalan abad ke-14 masa Kerajaan Majapahit tersebut menjadi saksi sejarah betapa masyarakat Jawa Timur telah menjunjung toleransi sejak dahulu.',
-              'Saat rombongan beristirahat di pendopo dekat candi, siswa yang berbeda agama tetap duduk rukun berbagi bekal dan saling mengingatkan waktu ibadah sesuai keyakinan masing-masing. Mereka juga berkomitmen menjaga kebersihan cagar budaya Candi Pari agar tetap lestari.',
+              'Pagi itu siswa kelas VI SD di Kecamatan Porong melakukan kunjungan belajar ke Candi Pari di Desa Candipari. Pak Rendra menjelaskan bahwa candi bata merah peninggalan abad ke-14 masa Kerajaan Majapahit tersebut menjadi saksi sejarah bagaimana masyarakat Jawa Timur telah hidup rukun dan menjunjung nilai kemanusiaan sejak ratusan tahun silam.',
+              'Rombongan kelas VI tersebut terdiri atas anak-anak dengan latar belakang suku dan agama yang beragam, mulai dari Islam, Kristen, Hindu, hingga Buddha. Sebelum memasuki pelataran candi, mereka menyimak penjelasan pemandu wisata agar menghormati setiap peninggalan budaya lokal Sidoarjo dan tidak mencoret dinding bangunan bersejarah.',
+              'Saat rombongan beristirahat di pendopo dekat candi, siswa yang berbeda agama tetap duduk rukun berbagi bekal jajanan pasar dan saling mengingatkan waktu ibadah sesuai keyakinan masing-masing. Tidak ada satu pun murid yang mengejek logat bicara daerah atau membeda-bedakan teman dalam kelompok belajar.',
+              'Menjelang pulang, para siswa membuat ikrar bersama untuk menjaga kebersihan cagar budaya Candi Pari serta terus mempraktikkan sikap toleransi aktif—sesuai jaminan Pasal 29 ayat (2) UUD 1945 dan semboyan Bhinneka Tunggal Ika di lingkungan sekolah maupun kampung mereka.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal Kecamatan Porong, Sidoarjo.',
           },
@@ -275,8 +277,10 @@ export const MAPEL_PANCASILA: MapelData = {
           teksBacaan: {
             judul: 'Surat Aspirasi Siswa Porong untuk Bupati Sidoarjo',
             isi: [
-              'Sebagai tugas proyek Pendidikan Pancasila Bab 6, siswa kelas VI di Porong berlatih menulis surat resmi yang santun kepada Bupati Sidoarjo. Dalam suratnya, mereka menceritakan kebanggaan tinggal di Kota Delta Jawa Timur yang kaya hasil tambak bandeng dan kerajinan.',
-              'Mereka kemudian menyampaikan dua usulan baik: penambahan taman bacaan mini di sekitar alun-alun kecamatan dan peremajaan papan informasi sejarah di kawasan Candi Pari agar wisatawan dari luar provinsi makin mengenal Sidoarjo.',
+              'Sebagai tugas proyek Pendidikan Pancasila Bab 6, siswa kelas VI di Porong berlatih menulis surat resmi yang santun kepada Bupati Sidoarjo. Sebelum menyusun draf, guru membimbing mereka mengenali kedudukan Kabupaten Sidoarjo di Provinsi Jawa Timur yang memiliki 29 kabupaten dan 9 kota sebagai bagian utuh dari 38 provinsi di Negara Kesatuan Republik Indonesia.',
+              'Dalam suratnya, para siswa terlebih dahulu menyampaikan rasa bangga tinggal di Kota Delta—sebutan khas Sidoarjo karena diapit dua cabang Sungai Brantas, yaitu Kali Mas dan Kali Porong. Wilayah delta yang subur ini dikenal masyarakat Nusantara berkat hasil tambak bandeng, kerupuk udang, batik Jetis, dan kerajinan kulit Tanggulangin.',
+              'Setelah bagian pembuka yang hormat, mereka menyampaikan dua usulan positif demi kemajuan daerah: penambahan taman bacaan mini ramah anak di sekitar alun-alun kecamatan dan peremajaan papan informasi sejarah di kawasan Candi Pari agar wisatawan dari luar provinsi lebih mudah memahami sejarah Sidoarjo.',
+              'Melalui kegiatan menulis surat kepada kepala daerah ini, siswa memahami bahwa otonomi daerah memberi ruang bagi pemerintah provinsi dan kabupaten untuk melayani warganya, sementara pelajar berperan aktif menyampaikan aspirasi yang membangun dengan bahasa tertib dan santun.',
             ],
             sumber: 'Adaptasi aktivitas surat kepada kepala daerah pada buku Pendidikan Pancasila Kelas VI SIBI Bab 6.',
           },
@@ -460,8 +464,10 @@ export const MAPEL_PANCASILA: MapelData = {
           teksBacaan: {
             judul: 'Gugur Gunung Membersihkan Saluran Air Porong',
             isi: [
-              'Menjelang musim hujan, warga RT 04 di Kecamatan Porong, Sidoarjo mengadakan kegiatan gugur gunung pada Minggu pagi. Bapak-bapak membersihkan endapan lumpur selokan, ibu-ibu menyiapkan minuman hangat, dan anak-anak mengumpulkan ranting kering ke tempat kompos.',
-              'Pekerjaan sepanjang 200 meter yang terasa berat bila dikerjakan sendirian ternyata selesai hanya dalam dua jam. Selain saluran air lancar dan bebas banjir, suasana antarwarga menjadi semakin akrab penuh kekeluargaan.',
+              'Menjelang musim hujan, warga RT 04 di Kecamatan Porong, Sidoarjo mengadakan kegiatan gugur gunung pada Minggu pagi. Sejak pukul enam pagi, warga keluar rumah membawa cangkul, sapu lidi, dan gerobak sampah secara sukarela tanpa menunggu perintah atau imbalan uang.',
+              'Agar pekerjaan berjalan tertib, warga membagi tugas sesuai kemampuan masing-masing: bapak-bapak mengangkat endapan lumpur dari selokan, ibu-ibu menyiapkan minuman hangat dan kudapan sederhana di pos kamling, sedangkan anak-anak kelas VI mengumpulkan ranting kering serta memilah sampah plastik agar tidak menyumbat aliran air.',
+              'Pekerjaan membersihkan saluran sepanjang 200 meter yang terasa berat bila dikerjakan sendirian ternyata selesai hanya dalam dua jam. Melalui kerja sama itu pula, tetangga baru yang jarang bertemu akhirnya saling mengenal dan berbincang hangat, mengikis sikap individualisme di era modern.',
+              'Ketika beristirahat bersama, Pak RT mengingatkan anak-anak bahwa semangat gotong royong yang mencerminkan Sila ke-3 dan ke-5 Pancasila hanya berlaku untuk kebaikan bersama—bukan untuk bekerja sama menyontek saat ujian sekolah ataupun merundung teman.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal Porong, Sidoarjo.',
           },

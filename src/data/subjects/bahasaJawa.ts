@@ -67,8 +67,10 @@ export const MAPEL_BAHASA_JAWA: MapelData = {
           teksBacaan: {
             judul: 'Bakul Krupuk Urang ing Pasar Porong',
             isi: [
-              'Saben dina Minggu esuk, Bima ngrewangi ibune nata dagangan krupuk urang lan petis khas Sidoarjo ing Pasar Porong. Nalika Bu Guru tindak blanja lan mampir ing warunge, Bima langsung nyapa kanthi basa Krama Alus: "Sugeng enjang Bu Guru, mangga pinarak."',
-              'Nalika Bu Guru takon apa Bima wis sarapan, Bima mangsuli sopan nganggo Krama Andhap: "Sampun Bu Guru, kula sampun nedha sekul pecel wau enjang." Sikap sopan Bima gawe pelanggan seneng.',
+              'Saben dina Minggu esuk, Bima sregep ngrewangi ibune nata dagangan krupuk urang, bandeng asap, lan petis khas Kabupaten Sidoarjo ing Pasar Porong. Sanajan isih kelas enem SD, Bima wis ngerti pentinge sinau wirausaha kanthi jujur, ramah, lan njaga karesikan barang dagangan.',
+              'Kira-kira jam pitu esuk, Bu Guru tindak blanja menyang pasar lan mampir ing warunge ibune Bima. Bima langsung ngadeg kanthi trapsila lan nyapa nganggo basa Krama Alus sing bener: "Sugeng enjang Bu Guru, mangga pinarak rumiyin."',
+              'Nalika Bu Guru takon apa Bima wis sarapan sadurunge ngrewangi wong tuwa, Bima mangsuli sopan nganggo tembung Krama kanggo awake dhewe (ora nganggo dhahar): "Sampun Bu Guru, kula sampun nedha sekul pecel wau enjang, dene ibu nembe siram ing griya."',
+              'Sikap Bima sing trampil ngerti unggah-ungguh basa gawe Bu Guru lan para pelanggan seneng banget. Saka kedadean kuwi, kanca-kancane ing kelas sinau yen wirausaha sukses ora mung butuh modhal dhuwit, nanging uga tata krama lan sopan santun marang wong liya.',
             ],
             sumber: 'Teks bacaan SIBER berkonteks Pasar Porong, Sidoarjo.',
           },
@@ -231,8 +233,10 @@ export const MAPEL_BAHASA_JAWA: MapelData = {
           teksBacaan: {
             judul: 'Lomba Bedhekan Cangkriman lan Parikan Kelas VI',
             isi: [
-              'Nalika istirahat pelajaran Bahasa Jawa, kelompok Sari lan Danu adu cepet mbatang cangkriman. Danu macakake cangkriman pepindhan: "Sega sakepel dirubung tinggi, apa batangane?" Sari langsung njawab bener: "Salak!"',
-              'Sabanjure giliran Sari ngucapake parikan rong gatra: "Tuku kupang ing Kutha Sidoarjo, sregep sinau ben uripe mulya." Kabeh siswa keplok amarga parikan kasebut cocog karo semangat belajar.',
+              'Nalika jam istirahat pelajaran Bahasa Jawa rampung, kelompok Sari lan Danu nganakake lomba cilik adu cepet mbatang cangkriman ing kelas VI. Pak Guru njlentrehake yen cangkriman minangka unen-unen warisan budaya Jawa kang nglatih ketajaman pikir lan kreativitas bocah.',
+              'Giliran kapisan, Danu macakake cangkriman pepindhan sing wis kondhang: "Sega sakepel dirubung tinggi, apa batangane?" Tanpa mangu-mangu Sari langsung njawab bener: "Buah salak!" amarga daging salak putih kaya sega sakepel lan kulite sisik coklat kaya kewan tinggi.',
+              'Banjur Danu nambahi cangkriman wancahan (cekakan) "Burnas kopen" sing tegese bubur panas kokopen, lan cangkriman blenderan "Wong dodol tempe ditaleni". Sabanjure giliran Sari ngucapake parikan rong gatra: "Tuku kupang ing Kutha Sidoarjo, sregep sinau ben uripe mulya."',
+              'Kabeh siswa keplok rame amarga parikan kasebut selaras guru lagune lan ngemot pitutur becik. Pak Guru banjur ngelingake supaya siswa uga nyinau paribasan kaya "Jer basuki mawa beya" lan saloka kaya "Kebo nusu gudel" kang kerep metu ing ujian akhir.',
             ],
             sumber: 'Teks bacaan SIBER berbasis latihan Tantri Basa Kelas VI.',
           },
@@ -413,8 +417,10 @@ export const MAPEL_BAHASA_JAWA: MapelData = {
           teksBacaan: {
             judul: 'Maca Geguritan lan Tembang Macapat Pangkur ing Pendopo',
             isi: [
-              'Sore iku siswa kelas VI sinau sastra Jawa bebarengan. Pak Budi menehi tuladha tembang Macapat Pangkur kang nduweni 7 gatra saben pada (bait), dene guru wilangan lan guru lagu gatra pisan yaiku 8a ("Mingkar-mingkuring angkara").',
-              'Sawise nembangake Macapat kang kaiket paugeran, Ranti tampil maca geguritan modern kanthi wicara cetha lan wirasa trenyuh, banjur nyritakake teladan jujur Prabu Yudhistira ing crita wayang Pandawa.',
+              'Sore iku siswa kelas VI melu sanggar sinau sastra Jawa bebarengan ing pendopo sekolah. Pak Budi menehi tuladha tembang Macapat Pangkur kang nduweni paugeran ketat: saben sapada dumadi saka 7 gatra, lan gatra kapisan duwe guru wilangan 8 sarta guru lagu a ("Mingkar-mingkuring angkara").',
+              'Sawise nembangake Macapat kang kaiket guru gatra, guru wilangan, lan guru lagu, Ranti tampil ing ngarep maca geguritan modern kanthi irah-irahan "Bumiku Sidoarjo". Dheweke nerapake patang unsur maca geguritan: wicara kang cetha, wirama kang pas, wirasa trenyuh lan semangat, sarta wiraga kang luwes.',
+              'Supaya kanca-kancane gampang mangerteni tegese tembung entar ing geguritan mau, kelompok Ranti banjur nggancarake (ngowahi) bait geguritan kasebut dadi rong paragraf crita prosa biasa nganggo basa Jawa kang runtut lan gampang diwaca.',
+              'Ing sesi pungkasan, Pak Budi nyritakake kisah wayang Pandawa Lima lan Punakawan (Semar, Gareng, Petruk, Bagong). Siswa diajak nuladha watak jujur Prabu Yudhistira lan ketulusan Semar minangka pamomong kang tansah ngutamakake budi pekerti luhur.',
             ],
             sumber: 'Teks bacaan SIBER berbasis Tantri Basa Kelas VI.',
           },
@@ -598,8 +604,10 @@ export const MAPEL_BAHASA_JAWA: MapelData = {
           teksBacaan: {
             judul: 'Sesorah Perpisahan Kelas VI lan Papan Aksara Jawa',
             isi: [
-              'Ing acara perpisahan SD, Dimas makili kanca-kancane maju sesorah. Wiwitan dheweke ngucapake salam pambuka lan puji syukur (purwaka basa), banjur ngaturake panuwun marang guru (surasa basa), lan dipungkasi nyuwun pangapura (wasana basa).',
-              'Nalika mulih ngliwati gapura sekolah ing Sidoarjo, Dimas uga maca tulisan aksara Jawa "Pasar Porong" sing nggunakake sandhangan layar (-r) ing tembung pasar lan sandhangan cecak (-ng) ing tembung Porong.',
+              'Ing acara perpisahan SD kelas VI, Dimas dipercaya makili kanca-kancane maju sesorah (pidhato Bahasa Jawa) ing sangarepe kepala sekolah, Bapak/Ibu Guru, lan wali murid. Sadurunge munggah panggung, dheweke wis gladhen maca naskah nganggo unggah-ungguh basa Krama Alus kang runtut.',
+              'Wiwitan dheweke ngucapake salam pambuka lan atur pakurmatan sarta puji syukur marang Gusti Allah (purwaka basa). Sabanjure ing perangan surasa basa (isi), Dimas ngaturake panuwun gedhe awit bimbingan guru suwene enem taun lan nyuwun donga pangestu kanggo nerusake sekolah ing SMP.',
+              'Sesorah kasebut dipungkasi kanthi dudutan cekak lan nyuwun pangapura menawa ana tumindak utawa tembung kang kurang mranani ing penggalih (wasana basa) sadurunge salam panutup. Kabeh tamu keplok amarga swarane Dimas cetha lan tumata.',
+              'Nalika mulih ngliwati gapura sekolah ing Sidoarjo, Dimas uga mandheg sedhela maca papan tulisan aksara Jawa "Pasar Porong" kang migunakake 20 aksara nglegena, sandhangan taling tarung (o), sandhangan layar (-r) ing tembung pasar, lan sandhangan cecak (-ng) ing tembung Porong.',
             ],
             sumber: 'Teks bacaan SIBER berbasis konteks sekolah Sidoarjo.',
           },

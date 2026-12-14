@@ -74,8 +74,10 @@ export const MAPEL_BTQ: MapelData = {
           teksBacaan: {
             judul: 'Latihan Imla Surah Al-‘Alaq di TPQ Porong',
             isi: [
-              'Usai salat Asar berjemaah, siswa kelas VI berlatih imla (dikte Arab) menulis kata "رَسُوْلٌ" dan "مَدْرَسَةٌ" di buku bergaris. Ustaz Hasan mengingatkan agar tulisan selalu dimulai dari sisi kanan ke kiri.',
-              'Ketika memeriksa hasil kerja Rendi, terlihat huruf ر pada "رَسُوْلٌ" serta huruf د dan ر pada "مَدْرَسَةٌ" diputus rapi dari huruf sesudahnya, sementara huruf م menyambung ke د lalu س menyambung ke ة dengan letak titik dan harakat lengkap.',
+              'Usai salat Asar berjemaah di mushala TPQ dekat sekolah, siswa kelas VI di Porong berlatih imla atau dikte Arab menggunakan buku tulis bergaris. Pada pertemuan hari itu, Ustaz Hasan mendiktekan beberapa kosakata penting Al-Qur’an, termasuk kata "رَسُوْلٌ" dan "مَدْرَسَةٌ", serta mengingatkan agar penulisan huruf Arab selalu dimulai dari sisi kanan ke kiri.',
+              'Sebelum murid-murid mulai menulis, Ustaz Hasan menuliskan kembali rumus pengingat enam huruf pemutus sambungan ke kiri di papan tulis: Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), dan Wawu (و). Keenam huruf itu boleh menerima sambungan dari huruf sebelah kanannya, tetapi selalu terputus dari huruf yang berada di sebelah kirinya.',
+              'Ketika memeriksa hasil kerja Rendi dengan teliti, terlihat huruf ر dan و pada kata "رَسُوْلٌ" serta huruf د dan ر pada kata "مَدْرَسَةٌ" sudah diputus rapi dari huruf sesudahnya. Sementara itu, huruf م menyambung mulus ke د, dan huruf س menyambung ke ta’ marbuthah (ة) di ujung kata memakai kaidah Khat Naskhi yang duduk rapi di atas garis buku.',
+              'Ustaz Hasan memuji Rendi karena ia menuliskan badan seluruh kata dari kanan ke kiri lebih dahulu baru membubuhkan titik huruf dan tanda harakat fathah, kasrah, dhammah, serta tanwin di tahap akhir. Cara tertib inilah yang membuat tulisan ayat Al-Qur’an menjadi bersih, indah, dan terhindar dari kesalahan baca.',
             ],
             sumber: 'Teks bacaan SIBER berbasis pembelajaran BTQ TPQ/SD.',
           },
@@ -245,8 +247,10 @@ export const MAPEL_BTQ: MapelData = {
           teksBacaan: {
             judul: 'Tadarus Tartil Juz Amma Bersama Ustadzah',
             isi: [
-              'Pada sesi setoran BTQ hari Rabu, Alya membaca Surah Al-Fatihah di hadapan Ustadzah. Saat sampai pada kata "وَلَا الضَّالِّينَ", Ustadzah mengingatkan agar mad sebelum tasydid dibaca panjang penuh 6 harakat (Mad Lazim Mutsaqqal Kilmi).',
-              'Setelah itu Alya melanjutkan Surah Al-Muthaffifin ayat 14 dan berhenti sejenak dua ketukan tanpa menarik napas pada lafal "كَلَّا بَلْ ۜ رَانَ" sesuai hukum bacaan Gharib Saktah.',
+              'Pada sesi setoran hafalan dan tadarus BTQ hari Rabu pagi, Alya mendapat giliran membaca Surah Al-Fatihah dan ayat pilihan Juz Amma secara tartil di hadapan Ustadzah. Ia memulai dengan ta’awudz dan basmalah yang tenang serta menjaga panjang pendek bacaan Mad Thabi’i tepat dua harakat.',
+              'Ketika sampai pada penutup Surah Al-Fatihah di lafal "وَلَا الضَّالِّينَ", Ustadzah memberi isyarat jari agar Alya tidak tergesa-gesa berpindah huruf. Huruf mad alif yang bertemu huruf lam bertasydid dalam satu kata itu mengandung hukum Mad Lazim Mutsaqqal Kilmi sehingga wajib dibaca panjang penuh 6 harakat sebelum menekan bunyi tasydid.',
+              'Setelah menyelesaikan Al-Fatihah dan beberapa ayat pendek bertanda Mad ‘Aridh Lissukun serta Mad Iwadh, Alya melanjutkan latihan pada bacaan khusus Gharib di Surah Al-Muthaffifin ayat 14. Tepat pada lafal "كَلَّا بَلْ ۜ رَانَ" yang memiliki tanda huruf sin kecil di atasnya, Alya berhenti sejenak sekitar dua ketukan tanpa mengambil napas baru sesuai kaidah bacaan Saktah.',
+              'Di akhir bimbingan, Ustadzah juga berpesan agar siswa mengenali tanda waqaf lazim (م) dan mengingat keunikan bacaan Imalah yang hanya muncul satu kali dalam riwayat Hafs pada kata "مَجْر۪هَا" di Surah Hud ayat 41, sehingga kemurnian bacaan Al-Qur’an selalu terjaga saat tadarus di rumah maupun masjid.',
             ],
             sumber: 'Teks bacaan SIBER berbasis talaqqi BTQ SD/MI.',
           },

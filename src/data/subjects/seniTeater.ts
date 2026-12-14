@@ -72,8 +72,10 @@ export const MAPEL_SENI_TEATER: MapelData = {
           teksBacaan: {
             judul: 'Latihan Naskah Bawang Putih dan Bawang Merah',
             isi: [
-              'Dalam latihan drama kelas VI, Dina mendapat peran sebagai Bawang Putih yang sabar dan suka menolong, sedangkan Rina menjadi Bawang Merah yang pemarah sebagai pemicu konflik cerita. Pak Adi berperan sebagai Tetua Desa yang bijak menengahi perselisihan mereka.',
-              'Pelatih mengingatkan agar seluruh pemain berlatih senam artikulasi A-I-U-E-O dan menjaga posisi blocking supaya wajah tetap menghadap penonton saat berdialog.',
+              'Ruang serbaguna sekolah siang itu dipenuhi semangat siswa kelas VI yang sedang menjalani latihan membaca naskah drama cerita rakyat Nusantara berjudul "Bawang Putih dan Bawang Merah". Pada pembagian watak tokoh, Dina dipercaya memerankan Bawang Putih sebagai tokoh protagonis yang berhati sabar, jujur, dan ringan tangan menolong sesama sepanjang alur cerita.',
+              'Sementara itu, Rina bertugas menghidupkan peran Bawang Merah sebagai tokoh antagonis yang pemarah dan egois guna memunculkan konflik dramatis yang memikat penonton. Untuk menjaga keseimbangan konflik, Pak Adi selaku pembina teater turut mencontohkan peran Tetua Desa sebagai tokoh tritagonis yang arif menengahi pertikaian dan memberi nasihat kebajikan.',
+              'Sebelum memasuki latihan dialog penuh, pelatih teater memandu seluruh pemeran melakukan senam olah tubuh dan olah vokal agar suara mereka lantang menjangkau seluruh aula tanpa terdengar seperti berteriak kasar. Para pemain berlatih mengucapkan huruf vokal A-I-U-E-O dengan mulut terbuka jelas serta mengatur jeda dan mimik wajah saat senang, terkejut, maupun cemas.',
+              'Pada sesi akhir latihan, pelatih menata posisi blocking di panggung dengan mengingatkan aturan penting agar pemain tidak berdiri membelakangi penonton atau saling menutupi rekan yang sedang berdialog. Seluruh anak pun menyadari bahwa keberhasilan lakon bergantung pada kerja sama olah tubuh, olah vokal, dan olah rasa yang kompak.',
             ],
             sumber: 'Teks bacaan SIBER berbasis latihan drama kelas VI.',
           },
@@ -244,8 +246,10 @@ export const MAPEL_SENI_TEATER: MapelData = {
           teksBacaan: {
             judul: 'Saat Properti Pohon Kardus Terjatuh di Panggung',
             isi: [
-              'Di tengah pementasan drama Timun Mas, angin kipas aula membuat properti pohon kardus di sudut panggung terjatuh. Alih-alih panik diam, pemeran Raksasa langsung berucap spontan: "Wah, hembusan badai hutan semakin kencang!", sambil membangunkan kembali pohon kardus itu.',
-              'Di sisi panggung, sutradara mengacungkan jempol karena aksi improvisasi tersebut berhasil menyelamatkan alur cerita tanpa merusak ketegangan adegan.',
+              'Tirai panggung aula sekolah dibuka perlahan mengawali pementasan drama cerita rakyat Timun Mas karya kelompok kelas VI. Sebelumnya tim produksi teater telah membagi tugas secara terstruktur: ada sutradara yang mengarahkan penafsiran naskah, para aktor yang menghafal dialog wawancang beserta petunjuk lakuan kramagung, serta tim tata artistik yang menyulap kardus bekas menjadi latar pepohonan hutan yang indah.',
+              'Ketika adegan kejar-kejaran di tengah hutan sedang mencapai puncak ketegangan, hembusan angin kencang dari kipas pendingin aula tiba-tiba membuat salah satu properti pohon kardus di sudut kanan panggung terjatuh. Suasana penonton sempat terhenyak khawatir pementasan akan terhenti karena gangguan tak terduga tersebut.',
+              'Alih-alih panik terdiam atau memarahi kru di balik layar, siswa pemeran Raksasa langsung bereaksi cerdas memanfaatkan teknik improvisasi spontan yang sesuai dengan watak tokohnya. Sambil membangunkan kembali pohon kardus itu dengan gerak dramatis, ia berucap lantang: "Wah, bahkan angin badai hutan ini pun tunduk oleh derap langkahku!"',
+              'Di sisi panggung, sutradara langsung mengacungkan kedua ibu jarinya sementara penata suara segera memutar efek suara gemuruh angin agar suasana adegan makin menyatu. Pertunjukan pun mengalir lancar hingga epilog penutup, membuktikan bahwa latihan improvisasi serta kekompakan aktor dan kru di balik panggung merupakan kunci sukses seni teater.',
             ],
             sumber: 'Teks bacaan SIBER berbasis pementasan teater sekolah.',
           },

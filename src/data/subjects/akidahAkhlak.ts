@@ -73,8 +73,10 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
           teksBacaan: {
             judul: 'Zikir Tahlil Bersama dan Penguatan Tauhid di Porong',
             isi: [
-              'Usai salat Duha berjemaah di madrasah, siswa kelas VI melafalkan zikir kalimat Tahlil "Laa ilaaha illallah" dengan khusyuk. Ustaz Fuad menjelaskan bahwa kalimat Tahlil menanamkan ketenangan hati dan membersihkan akidah dari perbuatan syirik.',
-              'Beliau juga mengajarkan makna Asmaul Husna Al-Wahid, Al-Ahad, dan Ash-Shamad. Siswa diajak untuk selalu bergantung dan memohon kemudahan belajar hanya kepada Allah Swt., bukan mengandalkan jimat atau ramalan yang menyesatkan.',
+              'Seusai menunaikan salat Duha berjemaah di musala madrasah, seluruh siswa kelas VI duduk rapi melafalkan zikir kalimat thayyibah Tahlil "Laa ilaaha illallah" dengan suara tenang dan khusyuk. Ustaz Fuad selaku pembimbing menjelaskan bahwa kalimat Tahlil tersebut merupakan seutama-utama zikir yang memurnikan keyakinan tauhid serta menanamkan kedamaian di dalam hati.',
+              'Dalam pembinaan pagi itu, Ustaz Fuad juga mengupas tiga Asmaul Husna yang menegaskan keesaan Allah Swt., yakni Al-Wahid (Maha Esa tanpa tandingan dalam keteraturan ciptaan-Nya), Al-Ahad (Maha Tunggal secara mutlak sebagaimana tertera dalam Surah Al-Ikhlas ayat 1), dan Ash-Shamad (Maha Dibutuhkan tempat seluruh makhluk bergantung pada ayat kedua surah yang sama).',
+              'Siswa kelas VI diajak menyadari bahwa keimanan kepada tiga Asmaul Husna tersebut bukan sekadar hafalan lisan, melainkan pelindung diri dari perbuatan syirik. Menjelang ujian akhir, pelajar beriman harus bersandar hanya kepada Allah Ash-Shamad melalui doa tulus dan belajar tekun, bukan mempercayai benda jimat, ramalan nasib, atau kekuatan gaib selain Allah.',
+              'Lebih jauh lagi, meneladani Al-Wahid memupuk semangat persatuan antarteman di madrasah tanpa membeda-bedakan latar belakang keluarga, sedangkan meneladani Ash-Shamad mendorong setiap siswa ringan tangan membantu teman yang mengalami kesulitan. Dengan tauhid yang lurus, pelajar tumbuh menjadi pribadi jujur, berani dalam kebenaran, dan dapat diandalkan sesama.',
             ],
             sumber: 'Teks bacaan Akidah Akhlak MI Kelas VI tentang tauhid dan zikir.',
           },
@@ -236,8 +238,10 @@ export const MAPEL_AKIDAH_AKHLAK: MapelData = {
           teksBacaan: {
             judul: 'Teladan Menyayangi Makhluk Hidup & Meredam Amarah',
             isi: [
-              'Suatu siang sepulang madrasah di Porong, Farhan mendapati seekor anak kucing terjebak di selokan kering dekat pagar halaman. Tanpa ragu, Farhan mengambil kardus bekas, mengangkat kucing itu perlahan, lalu memberinya air minum dan sedikit ikan sisa makan siang di piring kecil.',
-              'Tidak lama kemudian, adiknya tidak sengaja menyenggol tumpukan buku tugas Farhan hingga basah terkena air minum. Farhan sempat merasa kesal, namun ia segera teringat nasihat gurunya: ia membaca ta’awudz, duduk sejenak, menarik napas, lalu menasihati adiknya dengan lembut agar berhati-hati.',
+              'Suatu siang sepulang dari madrasah di Kecamatan Porong, Farhan mendapati seekor anak kucing kecil mengeong lemah karena terjebak di selokan kering dekat pagar halaman rumah. Tanpa ragu, Farhan segera mengambil kardus bekas, mengangkat anak kucing tersebut perlahan agar tidak terkejut, lalu memberinya air minum bersih serta sedikit ikan sisa makan siang di piring kecil.',
+              'Tindakan penuh kasih sayang itu mengingatkan Farhan pada pelajaran Akidah Akhlak tentang rahmatan lil ‘alamin terhadap hewan dan tumbuhan. Seorang muslim dilarang menyiksa hewan atau menelantarkan hewan peliharaan hingga kelaparan, dan juga wajib merawat tanaman agar subur tanpa mematahkan ranting secara sia-sia.',
+              'Tidak lama setelah itu, adik Farhan berlari riang di ruang tengah dan tidak sengaja menyenggol gelas air hingga membasahi tumpukan buku tugas milik Farhan di meja. Sempat muncul rasa kesal yang memicu sifat pemarah (ghadhab), namun Farhan langsung teringat tuntunan hadis Nabi tentang pengendalian emosi bahwa orang yang kuat bukanlah yang menang bergulat, melainkan yang sanggup menahan amarahnya.',
+              'Dengan segera Farhan membaca kalimat ta’awudz, menurunkan posisi tubuhnya dengan duduk tenang di kursi, menarik napas dalam, dan menasihati adiknya dengan lembut agar lebih berhati-hati saat bermain di dekat meja belajar. Sikap sabar dan adil tanpa sifat pemarah, perilaku fasik, ataupun pilih kasih itulah yang membuat suasana rumah kembali rukun dan damai.',
             ],
             sumber: 'Adaptasi Materi Akidah Akhlak MI Kelas VI Kemenag',
           },

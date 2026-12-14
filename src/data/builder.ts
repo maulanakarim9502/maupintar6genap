@@ -21,6 +21,7 @@ export interface HandcraftedPG {
   salah: [string, string, string];
   pembahasan: string;
   level: DifficultyLevel;
+  hots?: boolean;
   indikator?: string;
 }
 
@@ -74,6 +75,7 @@ export interface SubBabSeed {
 }
 
 const KEYS: ChoiceKey[] = ['A', 'B', 'C', 'D'];
+const TOTAL_PG = 25;
 
 function hashString(str: string): number {
   let h = 2166136261;
@@ -106,7 +108,12 @@ function cleanText(s: string): string {
   return s.replace(/\s+/g, ' ').trim();
 }
 
-function uniqueDistractors(correct: string, pool: string[], fallbacks: string[], rand: () => number): [string, string, string] {
+function uniqueDistractors(
+  correct: string,
+  pool: string[],
+  fallbacks: string[],
+  rand: () => number
+): [string, string, string] {
   const normCorrect = cleanText(correct).toLowerCase();
   const seen = new Set<string>([normCorrect]);
   const picked: string[] = [];
@@ -132,55 +139,179 @@ function uniqueDistractors(correct: string, pool: string[], fallbacks: string[],
   return [picked[0], picked[1], picked[2]];
 }
 
+function extractFactSentence(paragraphs: string[]): string | null {
+  // Prefer paragraph 2 or 3 (index 1+) for factual reading detail
+  const candidates = paragraphs.length > 1 ? paragraphs.slice(1) : paragraphs;
+  for (const para of candidates) {
+    const sentences = para
+      .split(/(?<=[.!?])\s+/)
+      .map((s) => cleanText(s))
+      .filter((s) => s.length >= 35 && s.length <= 185);
+    if (sentences.length > 0) {
+      return sentences[0];
+    }
+  }
+  const first = cleanText(candidates[0] || paragraphs[0] || '');
+  if (!first) return null;
+  return first.length > 180 ? first.slice(0, 177).trim() + '...' : first;
+}
+
 export function buildSubBab(seed: SubBabSeed): SubBabData {
-  const rand = seededRand(hashString(seed.id + '_v1'));
-  const rawPG: HandcraftedPG[] = [...seed.pilganKhusus];
+  const seedHash = hashString(seed.id + '_v2_25hots');
+  const rand = seededRand(seedHash);
+
+  const readingTitle = seed.teksBacaan?.judul || seed.artikel?.judul;
+  const readingParagraphs = seed.teksBacaan?.isi?.length
+    ? seed.teksBacaan.isi
+    : seed.artikel?.isi || [];
+
+  // Upgrade any handcrafted stimulus referencing teksBacaan to use the FULL multi-paragraph passage
+  const rawPG: HandcraftedPG[] = seed.pilganKhusus.map((q) => {
+    const updated = { ...q, hots: q.hots ?? q.level === 'sulit' };
+    if (
+      updated.stimulus?.jenis === 'teks' &&
+      readingParagraphs.length >= 3 &&
+      seed.teksBacaan?.judul &&
+      (updated.stimulus.judul === seed.teksBacaan.judul ||
+        updated.stimulus.judul?.toLowerCase().includes(seed.teksBacaan.judul.toLowerCase().slice(0, 14)))
+    ) {
+      updated.stimulus = {
+        ...updated.stimulus,
+        judul: seed.teksBacaan.judul,
+        paragraf: readingParagraphs,
+      };
+    }
+    return updated;
+  });
+
   const usedStems = new Set(rawPG.map((q) => cleanText(q.soal).toLowerCase()));
 
   const pushUnique = (q: HandcraftedPG) => {
-    if (rawPG.length >= 20) return;
+    if (rawPG.length >= TOTAL_PG) return;
     const key = cleanText(q.soal).toLowerCase();
     if (usedStems.has(key)) return;
     usedStems.add(key);
-    rawPG.push(q);
+    rawPG.push({ ...q, hots: q.hots ?? q.level === 'sulit' });
   };
 
+  const isEnglish = seed.mapelId === 'bing';
   const kosArtiPool = seed.kosakata.map((k) => k.arti);
   const hafIsiPool = seed.hafalkan.map((h) => h.isi);
   const hafJudulPool = seed.hafalkan.map((h) => h.judul);
-  const hasTeksStimulus = rawPG.some((q) => q.stimulus?.jenis === 'teks');
-  const hasTabelStimulus = rawPG.some((q) => q.stimulus?.jenis === 'tabel');
+  const hafFullPool = seed.hafalkan.map((h) => `${h.judul}: ${h.isi}`);
   const hasGambarStimulus = rawPG.some((q) => q.stimulus?.jenis === 'gambar');
 
-  // 1. Stimulus Teks Bacaan / Artikel (literasi membaca)
-  const readingTitle = seed.teksBacaan?.judul || seed.artikel?.judul;
-  const readingParagraphs =
-    seed.teksBacaan?.isi?.slice(0, 3) || seed.artikel?.isi?.slice(0, 3);
-  if (!hasTeksStimulus && readingTitle && readingParagraphs && readingParagraphs.length > 0) {
+  // 1. Stimulus Teks Bacaan Panjang (target minimal 3 soal berbasis bacaan panjang: gagasan pokok, fakta detail, HOTS simpulan & aplikasi)
+  if (readingTitle && readingParagraphs.length > 0) {
+    const fullReadingStimulus: SoalStimulus = {
+      jenis: 'teks',
+      judul: readingTitle,
+      paragraf: readingParagraphs,
+    };
+
+    const existingTeksCount = rawPG.filter((q) => q.stimulus?.jenis === 'teks').length;
     const intiBacaan =
       seed.artikel?.pesanInti || seed.pengertian.penekanan || seed.rangkuman[0];
+
+    if (existingTeksCount === 0) {
+      pushUnique({
+        soal: `Bacalah teks bacaan panjang "${readingTitle}" di atas dengan saksama! Gagasan utama yang paling tepat merangkum keseluruhan isi bacaan tersebut adalah ....`,
+        stimulus: fullReadingStimulus,
+        benar: intiBacaan,
+        salah: uniqueDistractors(
+          intiBacaan,
+          [...kosArtiPool],
+          [
+            `Siswa tidak perlu memahami isi bacaan ${seed.subBabJudul} dalam kehidupan sehari-hari.`,
+            `Bacaan tersebut hanya membahas jadwal olahraga tanpa kaitan dengan materi kelas 6.`,
+            `Semua konsep pada bacaan hanya berlaku di luar negeri dan tidak relevan di Sidoarjo.`,
+          ],
+          rand
+        ),
+        pembahasan: `Berdasarkan bacaan panjang "${readingTitle}", gagasan utamanya adalah: ${intiBacaan}`,
+        level: 'sedang',
+        indikator: `Menemukan gagasan utama dari bacaan panjang ${seed.subBabJudul}`,
+      });
+    }
+
+    // Soal Bacaan Panjang #2: Detail informasi tersurat dari paragraf lanjutan
+    const detailFact = extractFactSentence(readingParagraphs);
+    if (detailFact) {
+      const enFalsePool = [
+        `None of the students or teachers in "${readingTitle}" made any effort to learn or prepare well.`,
+        `The passage states that Grade 6 students completely rejected school activities and community rules.`,
+        `According to the text, everyone forgot all plans and refused to communicate with family or friends.`,
+      ];
+      const idFalsePool = [
+        `Semua tokoh pada bacaan "${readingTitle}" menolak bekerja sama dan mengabaikan materi ${seed.subBabJudul}.`,
+        `Isi bacaan menegaskan bahwa kegiatan pada "${readingTitle}" dilarang dilakukan oleh siswa kelas VI di Sidoarjo.`,
+        `Dalam bacaan tersebut dinyatakan bahwa konsep ${seed.pengertian.istilahUtama} tidak memiliki manfaat apa pun.`,
+      ];
+      pushUnique({
+        soal: `[Bacaan Panjang] Perhatikan kembali isi bacaan "${readingTitle}" di atas! Informasi tersurat yang BENAR dan sesuai dengan fakta dalam bacaan tersebut adalah ....`,
+        stimulus: fullReadingStimulus,
+        benar: detailFact,
+        salah: uniqueDistractors(
+          detailFact,
+          [],
+          isEnglish ? enFalsePool : idFalsePool,
+          rand
+        ),
+        pembahasan: `Pernyataan "${detailFact}" tertulis langsung dalam paragraf bacaan panjang "${readingTitle}".`,
+        level: 'sedang',
+        indikator: `Mengidentifikasi fakta tersurat pada bacaan panjang ${seed.subBabJudul}`,
+      });
+    }
+
+    // Soal Bacaan Panjang #3 (HOTS): Analisis simpulan / penalaran berbasis bacaan
+    const hotsConclusion =
+      cleanText(seed.rangkuman[0] || '') !== cleanText(intiBacaan)
+        ? seed.rangkuman[0]
+        : seed.pengertian.penekanan;
     pushUnique({
-      soal: `Perhatikan teks bacaan di atas! Gagasan utama yang paling sesuai dengan isi bacaan "${readingTitle}" adalah ....`,
-      stimulus: {
-        jenis: 'teks',
-        judul: readingTitle,
-        paragraf: readingParagraphs,
-      },
-      benar: intiBacaan,
+      soal: `[HOTS · Bacaan Panjang] Cermati keseluruhan bacaan "${readingTitle}" di atas dan hubungkan dengan konsep "${seed.pengertian.istilahUtama}"! Kesimpulan analitis yang paling logis dan tepat adalah ....`,
+      stimulus: fullReadingStimulus,
+      benar: hotsConclusion,
       salah: uniqueDistractors(
-        intiBacaan,
+        hotsConclusion,
         [...kosArtiPool],
         [
-          `Siswa tidak perlu memahami isi bacaan ${seed.subBabJudul} untuk kehidupan sehari-hari.`,
-          `Bacaan tersebut hanya membahas peraturan lalu lintas tanpa kaitan dengan materi kelas 6.`,
-          `Semua konsep pada bacaan ini hanya berlaku di luar negeri dan tidak relevan di Sidoarjo.`,
+          `Penerapan ${seed.pengertian.istilahUtama} cukup dihafalkan sesaat sebelum ulangan tanpa dipahami maknanya.`,
+          `Kegiatan pada bacaan "${readingTitle}" membuktikan aturan dan ilmu pengetahuan tidak berpengaruh pada hasil belajar.`,
+          `Kesimpulan bacaan tersebut adalah siswa sebaiknya menunda tugas dan bekerja tanpa perencanaan.`,
         ],
         rand
       ),
-      pembahasan: `Berdasarkan bacaan "${readingTitle}", gagasan utamanya adalah: ${intiBacaan}`,
-      level: 'sedang',
-      indikator: `Menemukan gagasan utama dari teks bacaan ${seed.subBabJudul}`,
+      pembahasan: `Analisis menyeluruh terhadap bacaan "${readingTitle}" mengarah pada kesimpulan: ${hotsConclusion}`,
+      level: 'sulit',
+      hots: true,
+      indikator: `Menganalisis dan menyimpulkan isi bacaan panjang (HOTS)`,
     });
+
+    // Soal Bacaan Panjang #4 (HOTS): Penerapan tindak lanjut berdasarkan bacaan
+    const c0 = seed.contoh[0];
+    if (c0) {
+      const appAnswer = `${c0.judul}: ${c0.uraian}`;
+      pushUnique({
+        soal: `[HOTS · Bacaan Panjang] Berdasarkan pesan dan situasi dalam bacaan "${readingTitle}", tindakan nyata terbaik yang dapat diterapkan siswa di lingkungan ${c0.konteks} adalah ....`,
+        stimulus: fullReadingStimulus,
+        benar: appAnswer,
+        salah: uniqueDistractors(
+          appAnswer,
+          [],
+          [
+            `Mengabaikan aturan yang telah disepakati bersama dan bertindak sesuka hati di ${c0.konteks}.`,
+            `Menunggu orang lain menyelesaikan semua masalah tanpa ikut berkontribusi.`,
+            `Menganggap isi bacaan "${readingTitle}" tidak berhubungan dengan kegiatan di ${c0.konteks}.`,
+          ],
+          rand
+        ),
+        pembahasan: `Penerapan yang paling sesuai dengan isi bacaan "${readingTitle}" di lingkungan ${c0.konteks} adalah ${appAnswer}`,
+        level: 'sulit',
+        hots: true,
+        indikator: `Menerapkan nilai dan konsep dari bacaan panjang ke situasi nyata (HOTS)`,
+      });
+    }
   }
 
   // 2. Stimulus Gambar / Diagram (literasi visual)
@@ -216,16 +347,18 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     });
   }
 
-  // 3. Stimulus Tabel (2-3 soal analisis data berstimulus tabel utuh)
+  // 3. Stimulus Tabel (lookup + HOTS analisis perbandingan tabel)
   if (seed.tabel.baris.length >= 2 && seed.tabel.kolom.length >= 2) {
-    const maxTableQ = hasTabelStimulus ? 2 : 3;
     const tableStimulus: SoalStimulus = {
       jenis: 'tabel',
       judul: seed.tabel.judul,
       kolom: seed.tabel.kolom,
       baris: seed.tabel.baris,
     };
-    for (let i = 0; i < Math.min(maxTableQ, seed.tabel.baris.length) && rawPG.length < 20; i++) {
+
+    const existingTableQ = rawPG.filter((q) => q.stimulus?.jenis === 'tabel').length;
+    const lookupLimit = existingTableQ > 0 ? 1 : 2;
+    for (let i = 0; i < Math.min(lookupLimit, seed.tabel.baris.length) && rawPG.length < TOTAL_PG; i++) {
       const row = seed.tabel.baris[i];
       const col0 = seed.tabel.kolom[0];
       const col1 = seed.tabel.kolom[1];
@@ -245,13 +378,104 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
           rand
         ),
         pembahasan: `Sesuai tabel "${seed.tabel.judul}", data "${row[0]}" berpasangan dengan "${row[1]}".`,
-        level: i >= 1 ? 'sulit' : 'sedang',
-        indikator: `Membaca dan menganalisis tabel ${seed.tabel.judul}`,
+        level: i >= 1 ? 'sedang' : 'mudah',
+        indikator: `Membaca dan mengidentifikasi isi tabel ${seed.tabel.judul}`,
       });
     }
+
+    // Tambah 1 soal HOTS analisis tabel (memadukan beberapa kolom / membandingkan baris)
+    const rowHots = seed.tabel.baris[Math.min(seed.tabel.baris.length - 1, 2)];
+    const col0 = seed.tabel.kolom[0];
+    const col1 = seed.tabel.kolom[1];
+    const col2 = seed.tabel.kolom[2];
+    const hotsTableAnswer = col2
+      ? `${rowHots[0]} — ${rowHots[1]} — ${rowHots[2]}`
+      : `${rowHots[0]} selalu berpasangan dengan ${rowHots[1]}`;
+    const wrongTableCombos = seed.tabel.baris
+      .filter((r) => r !== rowHots)
+      .map((r, idx) => {
+        const swap = seed.tabel.baris[(idx + 1) % seed.tabel.baris.length];
+        return col2 ? `${r[0]} — ${swap[1]} — ${r[2]}` : `${r[0]} selalu berpasangan dengan ${swap[1]}`;
+      });
+    pushUnique({
+      soal: `[HOTS · Analisis Tabel] Cermati seluruh informasi pada tabel "${seed.tabel.judul}" di atas! Padanan informasi ${col2 ? `${col0}, ${col1}, dan ${col2}` : `${col0} dan ${col1}`} yang PALING TEPAT dan konsisten adalah ....`,
+      stimulus: tableStimulus,
+      benar: hotsTableAnswer,
+      salah: uniqueDistractors(
+        hotsTableAnswer,
+        wrongTableCombos,
+        [
+          `${seed.tabel.baris[0][0]} — tidak memiliki hubungan dengan materi kelas 6`,
+          `${seed.tabel.baris[1][0]} — bertentangan dengan ${seed.tabel.baris[0][1]}`,
+          'Semua data pada tabel bersifat acak dan tidak perlu diperhatikan',
+        ],
+        rand
+      ),
+      pembahasan: `Analisis baris pada tabel "${seed.tabel.judul}" menunjukkan padanan tepat adalah "${hotsTableAnswer}".`,
+      level: 'sulit',
+      hots: true,
+      indikator: `Menganalisis dan memadukan data antar-kolom pada tabel (HOTS)`,
+    });
   }
 
-  // 4. Pengertian inti (gaya langsung to the point)
+  // 4. HOTS Eksplisit (diprioritaskan agar setiap sub-bab selalu memiliki minimal 5-6 soal HOTS)
+  if (rawPG.length < TOTAL_PG && seed.persiapanSMP) {
+    pushUnique({
+      soal: `[HOTS] Mengapa penguasaan materi "${seed.subBabJudul}" (${seed.pengertian.istilahUtama}) penting sebagai bekal siswa kelas 6 menuju SMP/MTs maupun kehidupan nyata?`,
+      benar: seed.persiapanSMP,
+      salah: uniqueDistractors(
+        seed.persiapanSMP,
+        [],
+        [
+          `Karena materi ${seed.subBabJudul} hanya perlu diingat selama satu hari ujian saja lalu dilupakan.`,
+          `Agar siswa tidak perlu lagi belajar materi lanjutan saat duduk di bangku SMP/MTs.`,
+          `Sebab aturan di sekolah menengah melarang penggunaan konsep ${seed.pengertian.istilahUtama}.`,
+        ],
+        rand
+      ),
+      pembahasan: `Keterkaitan jangka panjang materi ini: ${seed.persiapanSMP}`,
+      level: 'sulit',
+      hots: true,
+      indikator: `Mengevaluasi manfaat jangka panjang materi menuju jenjang berikutnya (HOTS)`,
+    });
+  }
+
+  if (rawPG.length < TOTAL_PG && hafFullPool.length >= 3) {
+    const wrongStatement = `${seed.pengertian.istilahUtama} tidak memiliki aturan, konsep dasar, maupun manfaat sama sekali bagi siswa SD/MI.`;
+    pushUnique({
+      soal: `[HOTS] Perhatikan pernyataan-pernyataan tentang "${seed.subBabJudul}" berikut! Semua pernyataan di bawah ini BENAR sesuai kotak Hafalkan, KECUALI ....`,
+      benar: wrongStatement,
+      salah: [hafFullPool[0], hafFullPool[1], hafFullPool[2]],
+      pembahasan: `Tiga pernyataan lainnya adalah poin hafalan yang benar, sedangkan pernyataan "${wrongStatement}" jelas keliru.`,
+      level: 'sulit',
+      hots: true,
+      indikator: `Menganalisis kebenaran dan menemukan pernyataan yang keliru (HOTS)`,
+    });
+  }
+
+  if (rawPG.length < TOTAL_PG && seed.tahukahKamu) {
+    const factHighlight = seed.rangkuman[seed.rangkuman.length - 1] || seed.pengertian.penekanan;
+    pushUnique({
+      soal: `[HOTS] Perhatikan fakta pengayaan berikut: "${seed.tahukahKamu}". Prinsip belajar pada materi "${seed.subBabJudul}" yang paling selaras dengan fakta tersebut adalah ....`,
+      benar: factHighlight,
+      salah: uniqueDistractors(
+        factHighlight,
+        [],
+        [
+          `Fakta ilmiah tidak perlu dipelajari siswa SD karena hanya membingungkan.`,
+          `Konsep ${seed.pengertian.istilahUtama} bertentangan dengan fakta pengayaan di atas.`,
+          `Siswa sebaiknya menghafal tanpa mencari hubungan dengan fenomena sekitar.`,
+        ],
+        rand
+      ),
+      pembahasan: `Fakta pengayaan tersebut memperkuat prinsip utama: ${factHighlight}`,
+      level: 'sulit',
+      hots: true,
+      indikator: `Menghubungkan fakta pengayaan dengan konsep inti materi (HOTS)`,
+    });
+  }
+
+  // 5. Pengertian inti
   pushUnique({
     soal: `Dalam materi "${seed.subBabJudul}", yang dimaksud dengan ${seed.pengertian.istilahUtama} adalah ....`,
     benar: seed.pengertian.definisi,
@@ -270,8 +494,8 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     indikator: seed.atp[0] || `Menjelaskan pengertian ${seed.pengertian.istilahUtama}`,
   });
 
-  // 5. Kosakata penting
-  for (let i = 0; i < seed.kosakata.length && rawPG.length < 20; i++) {
+  // 6. Kosakata penting
+  for (let i = 0; i < seed.kosakata.length && rawPG.length < TOTAL_PG; i++) {
     const k = seed.kosakata[i];
     const otherArti = seed.kosakata.filter((_, idx) => idx !== i).map((x) => x.arti);
     pushUnique({
@@ -293,8 +517,8 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     });
   }
 
-  // 6. Kotak Hafalkan
-  for (let i = 0; i < seed.hafalkan.length && rawPG.length < 20; i++) {
+  // 7. Kotak Hafalkan
+  for (let i = 0; i < seed.hafalkan.length && rawPG.length < TOTAL_PG; i++) {
     const h = seed.hafalkan[i];
     const otherJudul = seed.hafalkan.filter((_, idx) => idx !== i).map((x) => x.judul);
     pushUnique({
@@ -316,8 +540,8 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     });
   }
 
-  // 7. Penerapan / Contoh Nyata
-  for (let i = 0; i < seed.contoh.length && rawPG.length < 20; i++) {
+  // 8. Penerapan / Contoh Nyata
+  for (let i = 0; i < seed.contoh.length && rawPG.length < TOTAL_PG; i++) {
     const c = seed.contoh[i];
     const otherContoh = seed.contoh.filter((_, idx) => idx !== i).map((x) => x.judul);
     pushUnique({
@@ -339,12 +563,12 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
     });
   }
 
-  // 8. Penalaran Istilah dalam Kalimat & Rangkuman bila belum 20
-  for (let i = 0; i < seed.kosakata.length && rawPG.length < 20; i++) {
+  // 9. Penalaran Istilah dalam Kalimat (HOTS) & Kesimpulan Rangkuman hingga tepat 25 soal
+  for (let i = 0; i < seed.kosakata.length && rawPG.length < TOTAL_PG; i++) {
     const k = seed.kosakata[i];
     const otherTerms = seed.kosakata.filter((_, idx) => idx !== i).map((x) => x.istilah);
     pushUnique({
-      soal: `Cermati kalimat: "${k.contohKalimat}". Kata kunci yang memiliki arti "${k.arti}" adalah ....`,
+      soal: `[HOTS] Cermati kalimat berikut: "${k.contohKalimat}". Istilah kunci yang maknanya paling tepat menggambarkan "${k.arti}" adalah ....`,
       benar: k.istilah,
       salah: uniqueDistractors(
         k.istilah,
@@ -352,16 +576,17 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
         ['Anekdot', 'Kronologi', 'Konveksi'],
         rand
       ),
-      pembahasan: `Kata kunci yang berarti "${k.arti}" adalah "${k.istilah}".`,
+      pembahasan: `Dalam konteks kalimat tersebut, kata kunci yang berarti "${k.arti}" adalah "${k.istilah}".`,
       level: 'sulit',
-      indikator: `Menerapkan istilah kunci dalam konteks kalimat`,
+      hots: true,
+      indikator: `Menerapkan dan menalar istilah kunci dalam konteks kalimat (HOTS)`,
     });
   }
 
-  for (let i = 0; i < seed.rangkuman.length && rawPG.length < 20; i++) {
+  for (let i = 0; i < seed.rangkuman.length && rawPG.length < TOTAL_PG; i++) {
     const r = seed.rangkuman[i];
     pushUnique({
-      soal: `Kesimpulan yang benar mengenai "${seed.subBabJudul}" berdasarkan materi yang dipelajari adalah ....`,
+      soal: `[HOTS] Evaluasi kesimpulan manakah yang paling tepat mengenai "${seed.subBabJudul}" berdasarkan keseluruhan materi?`,
       benar: r,
       salah: uniqueDistractors(
         r,
@@ -378,24 +603,48 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
         ],
         rand
       ),
-      pembahasan: `Kesimpulan yang tepat sesuai rangkuman adalah: ${r}`,
+      pembahasan: `Kesimpulan yang paling tepat sesuai rangkuman adalah: ${r}`,
       level: 'sulit',
-      indikator: `Menyimpulkan isi pokok ${seed.subBabJudul}`,
+      hots: true,
+      indikator: `Menyimpulkan dan mengevaluasi isi pokok ${seed.subBabJudul} (HOTS)`,
     });
   }
 
-  // Balance target answer keys strictly: 5 A, 5 B, 5 C, 5 D (shuffled deterministically)
-  const targetKeys: ChoiceKey[] = shuffleWithRand(
-    [
-      'A', 'A', 'A', 'A', 'A',
-      'B', 'B', 'B', 'B', 'B',
-      'C', 'C', 'C', 'C', 'C',
-      'D', 'D', 'D', 'D', 'D',
-    ],
-    rand
-  );
+  // Safety extra slot from Hafalkan isi -> judul (if any sub-bab still < 25)
+  for (let i = 0; i < seed.hafalkan.length && rawPG.length < TOTAL_PG; i++) {
+    const h = seed.hafalkan[i];
+    const otherIsi = seed.hafalkan.filter((_, idx) => idx !== i).map((x) => x.isi);
+    pushUnique({
+      soal: `Dalam poin hafalan "${h.judul}" pada bab ${seed.subBabJudul}, penjelasan inti yang harus diingat siswa adalah ....`,
+      benar: h.isi,
+      salah: uniqueDistractors(
+        h.isi,
+        [...otherIsi, ...kosArtiPool],
+        [
+          'Tidak ada aturan khusus yang harus diperhatikan siswa pada bagian ini.',
+          'Materi ini tidak diujikan dan tidak perlu dipahami lebih lanjut.',
+          'Hanya berlaku apabila kondisi cuaca sedang hujan lebat.',
+        ],
+        rand
+      ),
+      pembahasan: `Poin hafalan "${h.judul}" menegaskan bahwa ${h.isi}`,
+      level: 'sedang',
+      indikator: `Menjelaskan kembali isi poin hafalan ${h.judul}`,
+    });
+  }
 
-  const pilgan: SoalPG[] = rawPG.slice(0, 20).map((q, idx) => {
+  // Balance target answer keys evenly for 25 questions: 6, 6, 6, 7 (rotating extra slot deterministically)
+  const extraKey = KEYS[seedHash % 4];
+  const baseKeyPool: ChoiceKey[] = [
+    'A', 'A', 'A', 'A', 'A', 'A',
+    'B', 'B', 'B', 'B', 'B', 'B',
+    'C', 'C', 'C', 'C', 'C', 'C',
+    'D', 'D', 'D', 'D', 'D', 'D',
+    extraKey,
+  ];
+  const targetKeys: ChoiceKey[] = shuffleWithRand(baseKeyPool, rand);
+
+  const pilgan: SoalPG[] = rawPG.slice(0, TOTAL_PG).map((q, idx) => {
     const kunci = targetKeys[idx];
     const wrongKeys = KEYS.filter((k) => k !== kunci);
     const shuffledWrong = shuffleWithRand([...q.salah], rand);
@@ -414,6 +663,7 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
       kunci,
       pembahasan: cleanText(q.pembahasan),
       level: q.level,
+      hots: q.hots ?? q.level === 'sulit',
     };
   });
 
@@ -421,7 +671,6 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
   const scorePattern = [10, 10, 10, 10, 10, 10, 10, 10, 10, 10];
   const uraianList: HandcraftedUraian[] = [];
 
-  // Default core "Tuliskan kembali" questions anchored on Pengertian, Contoh, Hafalkan
   const defaultUraian: HandcraftedUraian[] = [
     {
       soal: `Tuliskan kembali pengertian "${seed.pengertian.istilahUtama}" dengan bahasamu sendiri sesuai materi yang telah kamu hafalkan!`,
@@ -498,7 +747,6 @@ export function buildSubBab(seed: SubBabSeed): SubBabData {
   ];
 
   if (seed.uraianKhusus && seed.uraianKhusus.length > 0) {
-    // Keep at least 6 tulisKembali from default/khusus, then append custom
     const custom = seed.uraianKhusus.slice(0, 10);
     for (const c of custom) uraianList.push(c);
     for (const d of defaultUraian) {

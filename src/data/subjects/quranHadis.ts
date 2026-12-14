@@ -73,8 +73,10 @@ export const MAPEL_QURAN_HADIS: MapelData = {
           teksBacaan: {
             judul: 'Tadabbur Surah Ad-Dhuha dan Al-Insyirah di Madrasah Porong',
             isi: [
-              'Menjelang ujian akhir semester, siswa kelas VI Madrasah Ibtidaiyah di Porong mengikuti bimbingan tilawah dan tadabbur Al-Qur’an bersama Ustaz Wildan. Mereka mengulang hafalan Surah Ad-Dhuha dan Surah Al-Insyirah dengan memperhatikan hukum mad dan tanda waqaf.',
-              'Ustaz Wildan menjelaskan bahwa Surah Al-Insyirah memberikan ketenangan batin: sesulit apa pun belajar, Allah menjanjikan kemudahan setelah kesungguhan ikhtiar. Sementara Surah Ad-Dhuha mengingatkan para siswa agar selalu bersyukur dan menyantuni anak yatim di sekitar lingkungan tempat tinggal mereka.',
+              'Menjelang ujian akhir semester genap, siswa kelas VI sebuah Madrasah Ibtidaiyah di Porong mengikuti bimbingan tilawah dan tadabbur Al-Qur’an di serambi masjid bersama Ustaz Wildan. Satu per satu mereka melancarkan hafalan Surah Ad-Dhuha yang berjumlah 11 ayat dan Surah Al-Insyirah sebanyak 8 ayat sambil memerhatikan ketepatan tajwid pada setiap penggalan ayat.',
+              'Ustaz Wildan membimbing siswa mengenali berbagai tanda waqaf dalam mushaf standar Indonesia, seperti waqaf lazim bertanda huruf mim kecil (م) yang mewajibkan pembaca berhenti, waqaf al-waqfu aula (قلى) yang lebih utama berhenti, dan al-washlu aula (صلى) yang lebih utama menyambung bacaan. Mereka juga melatih panjang bacaan empat hingga lima harakat pada pertemuan huruf mad dan hamzah dalam satu kata (Mad Wajib Muttashil) maupun kata terpisah (Mad Jaiz Munfashil).',
+              'Setelah praktik membaca tartil, Ustaz Wildan mengajak seluruh siswa merenungkan makna mendalam Surah Al-Insyirah ayat kelima dan keenam tentang janji Allah Swt. bahwa bersama kesulitan selalu hadir kemudahan ganda. Beliau menjelaskan bahwa pesan tersebut menumbuhkan ketenangan batin serta optimisme tinggi bagi pelajar kelas VI saat mempelajari soal-soal ujian yang menantang.',
+              'Pembinaan ditutup dengan mengulang pesan moral penutup Surah Ad-Dhuha ayat 9 hingga 11. Para siswa diingatkan untuk tidak pernah bersikap kasar atau sewenang-wenang terhadap anak yatim, tidak membentak orang yang meminta pertolongan, serta selalu bersyukur atas nikmat ilmu dan iman dengan menyebarkan kebaikan kepada tetangga sekitar.',
             ],
             sumber: 'Teks bacaan materi Al-Qur’an Hadis MI Kelas VI berkonteks madrasah di Sidoarjo.',
           },
@@ -247,8 +249,10 @@ export const MAPEL_QURAN_HADIS: MapelData = {
           teksBacaan: {
             judul: 'Gerakan Infaq Jum’at dan Doa Bakti di Porong',
             isi: [
-              'Setiap hari Jumat pagi, pengurus OSIS Madrasah Ibtidaiyah di Kecamatan Porong mengedarkan kotak amal "Jum’at Berkah" ke seluruh ruang kelas. Uang infaq yang terkumpul dibelikan Al-Qur’an dan buku tajwid untuk musala desa terdekat.',
-              'Guru Hadis memuji keteladanan para siswa karena mereka telah mempraktikkan dua amalan mulia sekaligus: membiasakan tangan di atas (al-yadul ‘ulya) dan menanam sedekah jariyah yang pahalanya tidak terputus.',
+              'Setiap hari Jumat pagi setelah salat Duha bersama, pengurus kesiswaan Madrasah Ibtidaiyah di Kecamatan Porong mengedarkan kotak amal bertuliskan "Jum’at Berkah" ke seluruh ruang kelas I hingga kelas VI. Dengan penuh keikhlasan, para siswa menyisihkan sebagian uang saku mereka untuk membantu pengadaan mushaf Al-Qur’an dan buku Iqra-tajwid bagi musala desa terdekat.',
+              'Guru Hadis melihat keteladanan siswa tersebut sebagai cerminan nyata pengamalan hadis riwayat Imam Bukhari dan Muslim dari Abdullah bin Umar tentang keutamaan memberi: "Al-yadul ‘ulya khairun minal yadis sufla". Melalui gerakan ini, anak-anak madrasah dilatih memiliki jiwa mandiri yang bercita-cita menjadi tangan di atas (pemberi pertolongan) daripada tangan di bawah yang suka meminta-minta.',
+              'Selain membiasakan sedekah harta, kelas VI juga menghidupkan hadis amal jariyah riwayat Imam Muslim dari Abu Hurairah r.a. Hadis tersebut menerangkan bahwa apabila manusia meninggal dunia, terputuslah seluruh amalnya kecuali tiga perkara yang terus mengalirkan pahala: sedekah jariyah, ilmu yang bermanfaat, dan anak saleh yang mendoakan kedua orang tuanya.',
+              'Karena itu, guru mengajak para siswa menggabungkan ketiganya dalam keseharian pelajar: mushaf yang diwakafkan menjadi sedekah jariyah, membantu teman memahami bacaan Al-Qur’an bernilai ilmu bermanfaat, dan mendoakan ayah serta ibu seusai salat merupakan bakti anak saleh. Investasi kebaikan sejak kelas VI ini akan membawa keberkahan panjang hingga masa depan.',
             ],
             sumber: 'Teks bacaan materi Hadis MI Kelas VI berkonteks pembiasaan amal sosial di Sidoarjo.',
           },

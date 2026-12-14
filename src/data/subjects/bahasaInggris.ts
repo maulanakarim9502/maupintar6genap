@@ -70,8 +70,10 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           teksBacaan: {
             judul: "Raka's Plan for Next Sunday",
             isi: [
-              'Next Sunday morning, Raka will wake up early at 5 a.m. He will pack his jacket, hat, and camera because his family will visit Mount Bromo in East Java.',
-              'Raka will not bring his heavy schoolbooks, but he will write a short diary about the sunrise and share it in his English class on Monday.',
+              'Next Sunday morning, Raka will wake up early at 5 a.m. in his house in Porong. Before leaving, he will pack a thick jacket, a warm hat, and a small camera into his backpack because his family will visit Mount Bromo in East Java for a weekend trip.',
+              'During the journey, Raka will sit near the window and observe the green hills along the road. His father will drive carefully, and his mother will bring warm milkfish snacks and bottles of water so everyone stays energetic throughout the trip.',
+              'At the viewpoint, Raka will not bring his heavy schoolbooks, and he will not play mobile games either. Instead, he will watch the golden sunrise above the sea of sand and listen to the local guide explain the beauty of East Java nature.',
+              'Before returning home in the afternoon, Raka will write a short diary about the sunrise and the fresh mountain air. On Monday morning, he will share his story happily in his English class using Simple Future Tense sentences.',
             ],
             sumber: 'Original Grade 6 English reading passage.',
           },
@@ -224,8 +226,10 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           teksBacaan: {
             judul: 'Going to Malang by Train from Porong Station',
             isi: [
-              'During the school holiday next month, Aisyah and her parents will go to Malang. They will travel by train from Porong Station in the morning.',
-              'At the amusement park in Batu, Aisyah will take many photos and buy fresh apple chips as souvenirs for her classmates in Sidoarjo.',
+              'During the school holiday next month, Aisyah and her parents will go to Malang for a joyful two-day trip. They will travel by train from Porong Station at seven o’clock in the morning so they can enjoy the rice fields and mountain views along the way.',
+              'Before departing, Aisyah asks her mother several holiday questions to prepare her checklist: "Where will we stay?", "When will we arrive in Malang?", and "How will we travel around the city?" Her father smiles and answers that they will take a city bus after arriving at Malang Station.',
+              'At the amusement park in Batu, Aisyah will take many photos with her cousins and watch an exciting science show. Unlike her short daily walk to school on foot, she will walk around the wide park with comfortable sports shoes.',
+              'On the second afternoon before boarding the return train to Sidoarjo, Aisyah will visit an orchard market and buy fresh apple chips as souvenirs for her classmates in Porong.',
             ],
             sumber: 'Original Grade 6 English passage with Sidoarjo context.',
           },
@@ -374,7 +378,10 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           teksBacaan: {
             judul: 'Ready for SMP Negeri Porong',
             isi: [
-              'Next July, Bayu will graduate from elementary school. He will study at a junior high school in Porong. He will wear a white and blue uniform. At his new school, Bayu will meet many new friends, study harder, and join the basketball club every Saturday.',
+              'Next July, Bayu will graduate from his elementary school after completing his final grade-six examinations. He feels both excited and proud because he will move up to a new stage of education and study at a junior high school in Porong, Sidoarjo.',
+              'In the first week of July, Bayu will wear a neat white and blue uniform instead of the red and white elementary school uniform. His parents will buy him a bigger backpack, new notebooks, and geometry tools to support more subjects in seventh grade.',
+              'At his new school, Bayu will meet many new friends from different elementary schools around Sidoarjo. He knows the lessons will be more challenging, so he will study harder every evening, listen attentively to his teachers, and manage his homework schedule well.',
+              'Besides academic classes, Bayu will also join the basketball club every Saturday morning and participate in Pramuka activities. He hopes his junior high school years will bring wonderful memories and great achievements.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal Porong, Sidoarjo.',
           },
@@ -505,8 +512,10 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           teksBacaan: {
             judul: 'Reading Passage: Future Dreams in Class VI',
             isi: [
-              'Today the teacher asks sixth-grade students in Porong about their future jobs. Made says, "I want to be a pilot because I love seeing airplanes at Juanda Airport in Sidoarjo." Cici smiles and says she wants to be a doctor so she can examine and help sick people at a hospital.',
-              'Meanwhile, Budi wants to be an engineer who builds strong bridges and clean solar schools. All students learn to respect every useful profession and study hard to achieve their dreams.',
+              'Today the English teacher asks sixth-grade students in Porong to talk about their future jobs and workplaces. Every student stands up cheerfully to share what they want to be using correct sentences with "want to be" and "wants to be".',
+              'Made raises his hand first and says, "I want to be a pilot because I love seeing airplanes take off at Juanda International Airport in Sidoarjo." His classmate Cici smiles and says she wants to be a doctor so she can examine patients and help sick people get healthy at a hospital.',
+              'Meanwhile, Budi wants to be an engineer who designs strong bridges and builds clean solar-powered schools for villages. The teacher reminds the class to use the article "an" before vowel sounds like "an engineer" or "an astronaut", and "a" before consonant sounds like "a pilot" or "a chef".',
+              'At the end of the lesson, all students realize that teachers, doctors, pilots, farmers, chefs, and engineers are all important for society. They learn to respect every useful profession and promise to study hard to achieve their dreams.',
             ],
             sumber: 'Original Grade 6 English reading passage (Juanda Sidoarjo context).',
           },
@@ -669,7 +678,10 @@ export const MAPEL_BAHASA_INGGRIS: MapelData = {
           teksBacaan: {
             judul: 'Nadia\'s Dream',
             isi: [
-              'Hello, my name is Nadia. I am a sixth-grade student in Porong, Sidoarjo. I love science and nature. When I grow up, I want to be a scientist because I want to protect our environment and rivers. To reach my dream, I will study hard, read many books, and pray every day.',
+              'Hello, my name is Nadia. I am a sixth-grade student at an elementary school in Porong, Sidoarjo. Since fourth grade, I have loved reading science encyclopedias and exploring the green nature around our town.',
+              'When I grow up, I want to be a scientist because I want to protect our environment and keep our rivers clean. Living near the Porong River and coastal ponds inspires me to learn how clean water helps fish, farmers, and families live healthily.',
+              'I know that becoming a reliable scientist is not easy, so I have made clear plans starting today. To reach my dream, I will study hard in science and math classes, read many books in the school library, and practice writing simple experiment reports neatly.',
+              'Every night before sleeping, I also pray and ask my parents for their blessing. I hope my dream will come true so one day I can contribute something meaningful for Sidoarjo and Indonesia.',
             ],
             sumber: 'Teks ilustrasi orisinal berkonteks lokal Sidoarjo/Porong.',
           },

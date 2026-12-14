@@ -72,8 +72,10 @@ export const MAPEL_SENI_TARI: MapelData = {
           teksBacaan: {
             judul: 'Latihan Formasi Tari Kelompok Kelas VI',
             isi: [
-              'Enam penari kelas VI sedang berlatih untuk acara perpisahan sekolah. Pada hitungan pembuka 1 sampai 8, mereka berdiri sejajar menghadap depan membentuk pola horizontal agar terlihat kompak.',
-              'Memasuki bagian tengah iringan gamelan, tiga penari melangkah maju menyilang sehingga panggung membentuk pola diagonal. Menjelang akhir lagu, semua penari bergeser membentuk lingkaran penuh yang akrab dan harmonis.',
+              'Enam penari kelas VI giat berlatih koreografi kelompok di pendopo sekolah untuk mempersiapkan penampilan acara pelepasan siswa akhir tahun. Pelatih tari mengingatkan sejak awal bahwa keindahan sebuah tarian bertumpu pada tiga unsur utama yang menyatu, yaitu keterampilan gerak tubuh (wiraga), ketepatan terhadap ketukan musik pengiring (wirama), serta penghayatan mimik ekspresi wajah (wirasa).',
+              'Pada hitungan pembuka satu sampai delapan, keenam penari melangkah rapi berdiri sejajar menghadap ke arah depan penonton membentuk pola lantai horizontal. Susunan garis lurus mendatar tersebut dipilih untuk menampilkan kesan kekompakan, kebersamaan, dan kesiapan tim sebelum musik memasuki bagian utama.',
+              'Ketika iringan kendang dan gamelan masuk ke tempo yang lebih cepat, tiga penari bergerak maju menyilang dari sudut kiri belakang menuju kanan depan panggung membentuk pola garis diagonal yang dinamis. Pada bagian ini, mereka turut memadukan variasi level gerak—ada penari yang berdiri tegak pada level tinggi sementara dua penari di depannya merendah pada posisi mendak atau duduk bersimpuh.',
+              'Menjelang bagian penutup lagu daerah tersebut, seluruh penari bergeser halus mengikuti garis lengkung membentuk lingkaran penuh di tengah panggung. Perpindahan pola lantai yang terencana dari garis lurus ke lengkung lingkaran membuat pementasan tari kelompok tampak hidup, akrab, seimbang, dan memukau mata penonton.',
             ],
             sumber: 'Teks bacaan SIBER berbasis praktik seni tari sekolah.',
           },
@@ -242,8 +244,10 @@ export const MAPEL_SENI_TARI: MapelData = {
           teksBacaan: {
             judul: 'Gemerincing Gongseng di Panggung Tari Remo',
             isi: [
-              'Ketika musik jula-juli mulai ditabuh, penari Tari Remo masuk dengan langkah tegap dan ikat kepala merah menyala. Setiap kali kaki kanannya menghentak lantai, gelang lonceng gongseng berbunyi nyaring berpadu dengan kibasan sampur selendang merah.',
-              'Kelompok tari kelas VI mengamati bagaimana penari Remo menjaga keseimbangan level sedang (mendak) serta ekspresi wirasa yang gagah berani sebagai wujud penghormatan tradisi Jawa Timur.',
+              'Ketika tabuhan musik gamelan dan kidungan jula-juli khas Jawa Timur mulai bergema di gedung pertunjukan, seorang penari Tari Remo melangkah masuk ke tengah panggung dengan langkah tegap penuh wibawa. Mengenakan busana adat lengkap beserta ikat kepala atau udeng berwarna merah menyala, sosok penari tersebut langsung menarik perhatian para siswa kelas VI yang menonton bersama guru seni budaya.',
+              'Ciri paling memikat dari Tari Remo terlihat setiap kali kaki kanan penari melakukan gerakan hentakan mantap (gedrug) ke lantai panggung. Seketika itu juga, gelang berisi lonceng-lonceng kecil bernama gongseng yang terpasang di pergelangan kakinya berbunyi gemerincing nyaring, berpadu serasi dengan kibasan properti selendang merah atau sampur di pinggang dan bahunya.',
+              'Guru pembimbing mengajak siswa mengamati bagaimana penari mempertahankan posisi tubuh seimbang pada level sedang (mendak) sambil mengolah tatapan mata serta ekspresi wirasa yang gagah berani. Mereka juga mempelajari bahwa tata rias panggung yang tegas dan properti tari bukan sekadar hiasan, melainkan unsur pendukung utama yang memperjelas karakter kepahlawanan Jawa Timur.',
+              'Terinspirasi oleh keindahan Tari Remo dan Tari Banjar Kemuning dari pesisir Sidoarjo, kelompok kelas VI pun terdorong merancang tari kreasi daerah mereka sendiri. Mereka mulai menyusun ide dari tahap eksplorasi gerak lingkungan sekitar, mengembangkannya melalui improvisasi, mengevaluasi rangkaian gerak terbaik, hingga menyusun komposisi utuh beserta iringan musik eksternal.',
             ],
             sumber: 'Teks bacaan SIBER berbasis seni tradisi Jawa Timur.',
           },

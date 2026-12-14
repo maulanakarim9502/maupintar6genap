@@ -100,7 +100,7 @@ export function StimulusBox({ stimulus, mode = 'screen' }: Props) {
   // Screen mode (active exam & review)
   if (stimulus.jenis === 'teks' && stimulus.paragraf?.length) {
     return (
-      <div className="mb-4 border-2 border-stone-300 dark:border-slate-700 bg-amber-50/70 dark:bg-slate-800/70 p-3.5 sm:p-4 space-y-1.5 text-sm text-stone-800 dark:text-slate-100">
+      <div className="mb-4 border-2 border-stone-300 dark:border-slate-700 bg-amber-50/70 dark:bg-slate-800/70 p-3.5 sm:p-4 space-y-1.5 text-sm text-stone-800 dark:text-slate-100 max-h-72 overflow-y-auto pr-2">
         {stimulus.judul && (
           <p className="text-xs font-bold uppercase tracking-wide text-amber-900 dark:text-amber-300">
             Bacaan: {stimulus.judul}

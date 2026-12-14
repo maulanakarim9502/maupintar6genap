@@ -65,8 +65,10 @@ export const MAPEL_PA_HINDU: MapelData = {
           teksBacaan: {
             judul: 'Pagi yang Harmonis di Keluarga Putu: Puja, Bakti, dan Taman',
             isi: [
-              'Setiap pagi sebelum berangkat ke sekolah di Sidoarjo, Putu melaksanakan Puja Tri Sandhya dengan khusyuk bersama orang tuanya (Parahyangan). Setelah itu, ia berpamitan mencium tangan ayah-ibunya (Pitra Yajna) lalu berangkat ke sekolah tepat waktu.',
-              'Di sekolah, Putu belajar tekun mendengarkan penjelasan Bapak dan Ibu Guru (Rsi Yajna), bekerja sama rukun dengan teman lintas agama saat piket kelas (Pawongan), serta menyiram tanaman taman kelas sebelum bel berbunyi (Palemahan).',
+              'Setiap pagi sebelum berangkat ke sekolah di Sidoarjo, Putu melaksanakan Puja Tri Sandhya dengan khusyuk bersama orang tuanya di rumah sebagai wujud bakti kepada Ida Sang Hyang Widhi Wasa (Parahyangan). Doa pagi itu membuatnya merasa tenang dan siap menjalani kegiatan belajar.',
+              'Setelah berdoa, ia berpamitan sambil mencium tangan ayah dan ibunya (Pitra Yajna) lalu berangkat ke sekolah tepat waktu. Putu terbiasa menyiapkan buku pelajarannya sejak malam hari agar tidak tergesa-gesa di pagi hari.',
+              'Di sekolah, Putu belajar dengan tekun dan mendengarkan penjelasan Bapak serta Ibu Guru dengan penuh hormat (Rsi Yajna). Ketika berdiskusi maupun piket kelas, ia selalu bekerja sama secara rukun dengan teman-temannya yang lintas agama tanpa membeda-bedakan latar belakang (Pawongan).',
+              'Tidak hanya itu, Putu dan regu piketnya juga rutin menyiram tanaman di taman kelas sebelum bel berbunyi agar halaman sekolah tetap asri dan sejuk (Palemahan). Kebiasaan harmonis ini mencerminkan keseimbangan ajaran Tri Hita Karana dalam kehidupan sehari-hari.',
             ],
             sumber: 'Adaptasi Materi PA Hindu Kelas VI Kemendikbudristek',
           },
@@ -227,8 +229,10 @@ export const MAPEL_PA_HINDU: MapelData = {
           teksBacaan: {
             judul: 'Wisata Edukasi Candi Pari di Kecamatan Porong, Sidoarjo',
             isi: [
-              'Sabtu pagi, rombongan kelas VI mengunjungi Candi Pari yang berdiri kokoh di Desa Candipari, Kecamatan Porong, Kabupaten Sidoarjo. Pemandu cagar budaya menjelaskan bahwa candi berbahan bata merah ini dibangun pada masa Kerajaan Majapahit abad ke-14 pada era Raja Hayam Wuruk.',
-              'Selain melihat keindahan bangunan bata kuno yang terawat bersih, siswa belajar bahwa pada era Majapahit pula pujangga Mpu Tantular menuliskan semboyan pemersatu "Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa" dalam kitab Kakawin Sutasoma.',
+              'Sabtu pagi yang cerah, rombongan siswa kelas VI mengunjungi Candi Pari yang berdiri kokoh di Desa Candipari, Kecamatan Porong, Kabupaten Sidoarjo. Pemandu cagar budaya menjelaskan bahwa candi berbahan bata merah ini dibangun pada masa Kerajaan Majapahit abad ke-14 pada era Raja Hayam Wuruk.',
+              'Para siswa mengamati susunan bata merah tanpa semen yang tampak rapi serta relief hiasan yang masih terjaga dengan baik. Mereka mencatat informasi penting tentang fungsi candi dan sejarah kehidupan masyarakat Jawa Timur pada masa lampau dengan penuh antusias.',
+              'Selama kunjungan, seluruh peserta dilarang memanjat struktur bata kuno maupun membuang sampah sembarangan di area halaman candi. Sikap menjaga kebersihan situs bersejarah tersebut merupakan bentuk penghormatan terhadap warisan leluhur bangsa.',
+              'Selain melihat keindahan bangunan bata kuno yang terawat bersih, siswa belajar bahwa pada era Majapahit pula pujangga Mpu Tantular menuliskan semboyan pemersatu "Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa" dalam kitab Kakawin Sutasoma. Pesan toleransi itu tetap relevan menjaga persatuan Indonesia hingga kini.',
             ],
             sumber: 'Adaptasi Materi PA Hindu Kelas VI & Sejarah Lokal Sidoarjo',
           },

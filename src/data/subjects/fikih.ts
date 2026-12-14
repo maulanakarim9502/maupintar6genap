@@ -73,8 +73,10 @@ export const MAPEL_FIKIH: MapelData = {
           teksBacaan: {
             judul: 'Memilih Jajanan Halal dan Thayyib di Pasar Porong',
             isi: [
-              'Saat jam pulang madrasah, Hasan dan Farhan mampir ke sentra kuliner dekat Pasar Porong untuk membeli camilan. Mereka memilih stan olahan kerupuk ikan dan bandeng presto yang memasang sertifikat Halal resmi dari Kemenag.',
-              'Farhan juga memeriksa tanggal kedaluwarsa dan kemasan makanan agar tidak rusak atau berjamur. Hasan mengingat pesan guru Fikih bahwa seorang muslim wajib memastikan apa yang masuk ke dalam tubuhnya berstatus halalan thayyiban: halal zatnya, diperoleh dengan uang jujur, dan menyehatkan tubuh.',
+              'Saat jam pulang madrasah tiba, Hasan dan Farhan mampir sebentar ke sentra kuliner tradisional dekat Pasar Porong untuk membeli oleh-oleh bagi keluarga di rumah. Mereka memilih stan olahan kerupuk ikan dan bandeng presto khas Sidoarjo yang sudah memasang sertifikat Halal resmi dari Kementerian Agama dan BPJPH.',
+              'Sebelum membayar, Farhan selalu memeriksa tanggal kedaluwarsa, komposisi bahan, dan kondisi kemasan makanan agar tidak rusak, bocor, atau berjamur. Ia teringat penjelasan pelajaran Fikih bahwa ikan merupakan salah satu bangkai yang dikecualikan hukumnya dalam hadis Nabi bersama belalang, sehingga tetap halal dimakan walaupun sudah mati tanpa disembelih.',
+              'Hasan pun menambahkan bahwa seorang muslim wajib memastikan makanan yang masuk ke dalam tubuhnya berstatus halalan thayyiban sebagaimana perintah Surah Al-Baqarah ayat 168. Makanan tidak cukup hanya halal zatnya (bukan haram lidzatihi seperti daging babi, darah cair, atau khamar), tetapi juga harus thayyib—bersih, higienis, dan bergizi bagi tubuh.',
+              'Selain itu, cara memperoleh makanan tersebut wajib berasal dari harta jujur dan bukan hasil mencuri atau menipu agar tidak berubah menjadi haram lighairihi. Dengan menjaga diri dari makanan haram, tubuh menjadi sehat bersemangat belajar serta doa-doa yang dipanjatkan lebih mudah dikabulkan oleh Allah Swt.',
             ],
             sumber: 'Teks bacaan Fikih MI Kelas VI berkonteks pasar tradisional Sidoarjo.',
           },
@@ -245,8 +247,10 @@ export const MAPEL_FIKIH: MapelData = {
           teksBacaan: {
             judul: 'Etika Muamalah Jujur di Koperasi Madrasah Porong',
             isi: [
-              'Di koperasi madrasah, siswa kelas VI mempraktikkan rukun jual beli saat membeli buku tulis dan pensil. Ada akad ijab kabul yang jelas dan penjual menerangkan jika ada barang yang memiliki sedikit cacat produksi.',
-              'Pada saat yang sama, seorang siswa menemukan sebuah tempat pensil tertinggal di atas meja koperasi. Alih-alih membawanya pulang, ia segera menyerahkan barang temuan (luqathah) tersebut kepada pengurus koperasi untuk diumumkan kepada pemiliknya.',
+              'Setiap jam istirahat, koperasi madrasah di Porong selalu ramai oleh siswa kelas VI yang bertugas piket bergiliran melayani teman-temannya membeli buku tulis, pensil, dan perlengkapan sekolah. Di tempat itu mereka mempraktikkan langsung rukun jual beli yang sah: ada penjual dan pembeli yang berakal, barang halal yang jelas keadaannya, uang pembayaran resmi, serta akad ijab kabul yang penuh kerelaan.',
+              'Pengurus koperasi selalu jujur menerangkan mutu barang dagangannya dan memperbolehkan pembeli memanfaatkan hak khiyar apabila di rumah ditemukan cacat tersembunyi pada alat tulis yang baru dibeli. Ketika seorang teman lupa membawa penggaris, mereka membiasakan etika ‘ariyah dengan meminta izin secara santun dan merawat penggaris pinjaman itu sebelum dikembalikan.',
+              'Suatu siang saat merapikan meja koperasi setelah bel masuk berbunyi, seorang siswa kelas VI bernama Zainal menemukan sebuah tempat pensil bermerek tertinggal di pojok kursi pembeli. Alih-alih membawanya pulang atau memakainya diam-diam tanpa izin seperti perbuatan ghashab yang dilarang agama, ia segera mengamankannya.',
+              'Zainal menyerahkan barang temuan atau luqathah tersebut kepada pengurus piket koperasi dan guru piket madrasah agar segera diumumkan melalui pengeras suara setelah salat Zuhur. Tidak lama berselang, pemilik tempat pensil datang mengambilnya dengan wajah lega, membuktikan bahwa kejujuran muamalah menciptakan madrasah yang amanah dan saling percaya.',
             ],
             sumber: 'Teks bacaan Fikih Muamalah MI Kelas VI tentang jual beli dan luqathah.',
           },

@@ -146,7 +146,7 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
             [
               { id: 'paket-hafalan', label: 'Paket Belajar Hafalan (Materi + Uraian)', icon: BookOpen },
               { id: 'materi', label: 'Materi Lengkap', icon: FileText },
-              { id: 'pilgan', label: 'Soal Pilihan Ganda (20)', icon: FileText },
+              { id: 'pilgan', label: 'Soal Pilihan Ganda (25)', icon: FileText },
               { id: 'uraian', label: 'Soal Uraian (10)', icon: FileText },
               { id: 'laporan-ujian', label: `Laporan Ujian (${reports.length})`, icon: FileText },
             ] as const
@@ -598,7 +598,7 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                 {/* SOAL PILIHAN GANDA SECTION */}
                 {kind === 'pilgan' && (
                   <div>
-                    <h2>SOAL PILIHAN GANDA — {sub.subBabJudul} (20 Soal)</h2>
+                    <h2>SOAL PILIHAN GANDA — {sub.subBabJudul} ({sub.pilgan.length} Soal)</h2>
                     <p style={{ fontSize: '10pt', fontStyle: 'italic' }}>
                       Petunjuk: Berilah tanda silang (X) pada huruf A, B, C, atau D untuk jawaban yang paling benar!
                     </p>
@@ -607,7 +607,11 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                         <div key={q.id} className="print-keep" style={{ marginBottom: '7pt' }}>
                           {q.stimulus && <StimulusBox stimulus={q.stimulus} mode="print" />}
                           <p style={{ marginBottom: '2pt' }}>
-                            <strong>{qi + 1}.</strong> {q.soal}
+                            <strong>{qi + 1}.</strong>{' '}
+                            {(q.hots || q.level === 'sulit') && (
+                              <span style={{ fontWeight: 'bold', fontSize: '9pt' }}>[HOTS] </span>
+                            )}
+                            {q.soal}
                           </p>
                           <div style={{ paddingLeft: '14pt', fontSize: '10.5pt' }}>
                             <div>A. {q.pilihan.A}</div>

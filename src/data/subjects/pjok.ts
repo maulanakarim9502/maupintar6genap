@@ -69,8 +69,10 @@ export const MAPEL_PJOK: MapelData = {
           teksBacaan: {
             judul: 'Latihan Pemanasan & Guling Depan Aman di Matras',
             isi: [
-              'Sebelum pelajaran senam lantai di halaman sekolah, Pak Guru membimbing siswa kelas VI melakukan peregangan leher, bahu, dan pergelangan tangan selama 8 menit. Dua matras biru empuk digelar berjajar di tempat yang rata dan bebas benda keras.',
-              'Saat melakukan guling depan, setiap siswa diingatkan menempelkan dagu ke dada agar tengkuk—bukan ubun-ubun kepala—yang menyentuh matras terlebih dahulu. Setelah melompat ringan, kedua lutut ditekuk (mengeper) supaya mendarat aman tanpa cedera.',
+              'Sebelum pelajaran senam lantai di halaman sekolah dimulai, Pak Guru membimbing seluruh siswa kelas VI melakukan peregangan leher, bahu, pinggang, dan pergelangan tangan secara bergantian selama 8 menit. Dua buah matras biru yang tebal dan empuk digelar berjajar rapi di permukaan lapangan yang datar serta dipastikan bebas dari batu atau benda keras.',
+              'Pak Guru mencontohkan rangkaian gerak dominan senam mulai dari bertumpu dengan kedua telapak tangan selebar bahu, lalu menekuk dagu hingga menempel ke dada. Beliau menegaskan bahwa saat melakukan guling depan (forward roll), bagian tubuh yang pertama menyentuh matras setelah telapak tangan adalah tengkuk atau punggung atas—bukan ubun-ubun kepala—agar tulang leher aman dan badan berguling bulat seperti bola.',
+              'Selain guling depan, siswa juga berlatih gerak keseimbangan statis seperti sikap pesawat terbang berdiri satu kaki dan sikap lilin dengan menopang pinggang menggunakan kedua tangan. Setiap gerakan dilakukan bergiliran di bawah pengawasan guru agar tidak ada siswa yang berdesakan atau saling mendahului di atas matras.',
+              'Di bagian penutup latihan, siswa melakukan variasi tolakan ringan dan berlatih teknik mendarat yang aman. Saat kedua kaki menyentuh matras bersamaan, kedua lutut wajib ditekuk ringan atau mengeper untuk meredam gaya hentakan pada persendian lutut serta punggung sehingga tidak mengalami cedera.',
             ],
             sumber: 'Teks bacaan orisinal aktivitas senam lantai SD.',
           },
@@ -216,8 +218,10 @@ export const MAPEL_PJOK: MapelData = {
           teksBacaan: {
             judul: 'Senam Jumat Pagi di Lapangan Porong',
             isi: [
-              'Setiap Jumat pagi pukul 07.00, halaman SD di Porong ramai oleh alunan musik senam kebugaran. Petugas senam dari kelas VI memandu hitungan 1 sampai 8 sambil memadukan langkah biasa, langkah rapat, dan ayunan lengan secara luwes dan terus mengalir (kontinuitas).',
-              'Setelah gerakan inti bersemangat selama 15 menit, guru mengajak siswa menarik napas dalam dan meregangkan kaki pada sesi pendinginan agar denyut jantung kembali tenang sebelum masuk kelas.',
+              'Setiap Jumat pagi pukul 07.00, halaman sebuah sekolah dasar di Porong selalu semarak oleh alunan musik senam kebugaran jasmani. Sebelum memasuki gerakan inti yang cepat, seluruh siswa melakukan tahap pemanasan selama delapan menit agar suhu otot naik secara bertahap dan persendian tidak kaku atau mudah terkilir.',
+              'Memasuki bagian inti senam, regu pemandu dari kelas VI berdiri di panggung depan memberi aba-aba hitungan satu sampai delapan dengan suara lantang. Para siswa memadukan gerakan langkah biasa (looppas), langkah rapat (bijtrekpas), dan langkah samping bersama variasi ayunan satu maupun dua lengan mengikuti irama lagu.',
+              'Guru PJOK terus mengingatkan tiga unsur penting dalam senam irama: ketepatan irama sesuai ketukan musik, keluwesan gerak tubuh yang tidak kaku, serta kontinuitas gerakan yang mengalir berkesinambungan dari satu pola ke pola berikutnya. Seluruh barisan bergerak kompak sehingga lapangan tampak serempak dan bersemangat.',
+              'Setelah gerakan inti berlangsung selama lima belas menit penuh, guru mengajak seluruh siswa melakukan sesi pendinginan dengan memperlambat ayunan tangan, meregangkan otot betis, dan menarik napas dalam secara teratur. Pendinginan bertahap tersebut penting untuk menurunkan denyut jantung secara aman serta mencegah kram otot sebelum masuk kembali ke ruang kelas.',
             ],
             sumber: 'Teks bacaan orisinal aktivitas gerak berirama.',
           },
@@ -371,8 +375,10 @@ export const MAPEL_PJOK: MapelData = {
           teksBacaan: {
             judul: 'Latihan Meluncur di Kolam Dangkal GOR Sidoarjo',
             isi: [
-              'Sebelum masuk ke kolam renang umum di kawasan GOR Sidoarjo, para siswa kelas VI berganti pakaian renang khusus, melakukan pemanasan agar tidak kram otot, dan membilas badan di pancuran.',
-              'Di kolam dangkal setinggi dada, siswa berlatih posisi streamline dengan papan pelampung. Guru berpesan keras agar tidak berlarian di tepi kolam yang basah dan tidak mendorong teman ke air.',
+              'Sebelum masuk ke kolam renang umum di kawasan GOR Sidoarjo, para siswa kelas VI berganti mengenakan pakaian renang yang pas dan ringan agar gerakan tubuh di dalam air tidak terbebani kain berat. Guru PJOK memimpin pemanasan ringan di tepi kolam guna mencegah risiko kram otot mendadak saat terkena air dingin, kemudian meminta setiap siswa membilas badan di pancuran terlebih dahulu.',
+              'Aturan keselamatan di kolam renang dijelaskan dengan sangat tegas sebelum sesi air dimulai. Siswa dilarang keras berlarian di pinggir kolam yang basah dan licin, tidak boleh bercanda saling mendorong teman ke dalam air, serta wajib berlatih di kolam dangkal setinggi dada di bawah pengawasan penuh guru dan penjaga kolam.',
+              'Di dalam kolam dangkal, siswa berlatih teknik awal renang gaya dada atau yang populer disebut gaya katak. Dimulai dengan menolakkan satu kaki ke dinding kolam untuk meluncur dalam posisi tubuh telungkup mendatar sejajar permukaan air (streamline) agar hambatan air sekecil mungkin, lalu kedua kaki menendang-mendorong secara simetris menyerupai kaki katak.',
+              'Untuk mencegah tersedak saat mengambil napas, guru melatih koordinasi lengan dan pernapasan secara bertahap dengan bantuan papan pelampung. Ketika kedua lengan membuka menarik air ke samping dan kepala naik sedikit ke permukaan, siswa menghirup udara melalui mulut, lalu mengembuskannya perlahan di dalam air saat wajah kembali menunduk lurus ke depan.',
             ],
             sumber: 'Teks bacaan orisinal keselamatan kolam renang Sidoarjo.',
           },
@@ -527,8 +533,10 @@ export const MAPEL_PJOK: MapelData = {
           teksBacaan: {
             judul: 'Catatan Denyut Nadi Siswa Kelas VI',
             isi: [
-              'Pada tes kebugaran jasmani di sekolah, Farhan mengukur denyut nadinya sebelum dan sesudah lari santai selama 5 menit. Saat duduk istirahat, denyut nadinya selama 15 detik berjumlah 18 kali (atau 72 kali/menit).',
-              'Setelah selesai lari, jantung memompa darah lebih cepat untuk mengantar oksigen ke otot, sehingga denyut nadinya naik menjadi 30 kali dalam 15 detik (120 kali/menit).',
+              'Pada praktik uji kebugaran jasmani di lapangan sekolah, Farhan dan teman-temannya belajar cara memantau kerja jantung sebelum dan sesudah berolahraga. Guru membagikan lembar pengamatan serta mencontohkan teknik meraba denyut nadi pada pergelangan tangan bagian dalam menggunakan ujung jari telunjuk dan jari tengah—tidak memakai ibu jari karena ibu jari memiliki denyutan pembuluh darah sendiri.',
+              'Saat duduk beristirahat dengan tenang sebelum berlatih, Farhan menghitung denyutan nadinya selama 15 detik menggunakan stopwatch guru dan memperoleh angka 18 kali. Angka itu kemudian dikalikan 4 sehingga diketahui denyut nadi istirahatnya adalah 72 kali per menit, yang masih berada dalam rentang sehat anak usia sekolah.',
+              'Setelah itu, kelas VI melakukan rangkaian latihan pos kebugaran: jogging ringan 5 menit untuk melatih daya tahan jantung dan paru-paru, push-up untuk kekuatan otot lengan, sit-up untuk otot perut, lari bolak-balik (shuttle run) guna melatih kelincahan, serta duduk mencium lutut untuk melatih kelenturan.',
+              'Begitu rangkaian latihan berakhir, Farhan langsung memeriksa kembali denyut nadinya dan mendapatkan 30 kali denyutan dalam 15 detik atau 120 kali per menit. Peningkatan denyut nadi tersebut wajar terjadi karena jantung memompa darah lebih cepat untuk mengantarkan oksigen ke seluruh otot yang sedang bekerja keras.',
             ],
             sumber: 'Teks praktikum kebugaran jasmani orisinal.',
           },
@@ -685,8 +693,10 @@ export const MAPEL_PJOK: MapelData = {
           teksBacaan: {
             judul: 'Penyuluhan Sekolah Sehat Bebas Asap Rokok & NAPZA',
             isi: [
-              'Tim Puskesmas Porong berkunjung ke SD memberikan penyuluhan tentang bahaya rokok dan NAPZA bagi pelajar. Petugas menjelaskan bahwa nikotin dalam rokok membuat pemakainya ketagihan (adiktif), sedangkan tar merusak paru-paru dan berbahaya juga bagi perokok pasif di sekitarnya.',
-              'Siswa diajarkan bersikap asertif—berani menolak dengan tegas bila ditawari jajanan mencurigakan atau rokok oleh siapa pun—serta rajin menjaga kebersihan diri dengan mandi 2 kali sehari dan memakai pakaian dalam berbahan katun.',
+              'Pagi itu tim tenaga kesehatan dari Puskesmas Porong berkunjung ke aula sekolah untuk memberikan penyuluhan mengenai bahaya rokok, minuman keras, dan penyalahgunaan NAPZA (Narkotika, Psikotropika, dan Zat Adiktif lainnya). Petugas menjelaskan dengan bahasa sederhana bahwa rokok mengandung nikotin yang menyebabkan kecanduan (adiktif), tar yang merusak jaringan paru-paru, serta karbon monoksida yang menghambat aliran oksigen.',
+              'Siswa juga diingatkan bahwa bukan hanya perokok aktif yang dirugikan, melainkan perokok pasif—orang di sekitarnya yang tidak ikut merokok tetapi menghirup asapnya—juga menanggung risiko penyakit pernapasan serius. Sementara penyalahgunaan narkoba merusak sel saraf otak, menurunkan daya ingat belajar, menghancurkan masa depan, serta berhadapan dengan sanksi hukum negara.',
+              'Untuk membentengi diri sejak usia sekolah dasar, para pelajar kelas VI dilatih bersikap asertif, yaitu keberanian menolak dengan sopan namun tegas apabila ditawari rokok atau jajanan tidak tersegel mencurigakan dari orang tak dikenal di luar pagar sekolah. Jika menghadapi ajakan buruk, mereka diajarkan segera menjauh dan melapor kepada guru atau orang tua.',
+              'Selain menjauhi zat berbahaya, petugas Puskesmas turut mengajak siswa menjaga kebersihan diri dan organ reproduksi menjelang masa pubertas. Caranya adalah rajin mandi dua kali sehari, membasuh dari depan ke belakang dengan air bersih mengalir setelah dari toilet, mengeringkannya dengan handuk pribadi, serta memakai pakaian dalam berbahan katun yang menyerap keringat dan diganti minimal dua kali sehari.',
             ],
             sumber: 'Teks penyuluhan kesehatan orisinal konteks Puskesmas Porong.',
           },

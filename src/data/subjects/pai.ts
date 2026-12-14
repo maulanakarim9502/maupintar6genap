@@ -77,8 +77,10 @@ export const MAPEL_PAI: MapelData = {
           teksBacaan: {
             judul: 'Tadarus Tartil Surah Al-A’la Menjelang Ujian di Porong',
             isi: [
-              'Setiap pagi sebelum bel masuk berbunyi, siswa kelas VI di sebuah SD di Kecamatan Porong berkumpul di musala sekolah untuk bertadarus Juz Amma. Hari itu, mereka membaca Surah Al-A’la secara bergantian di bawah bimbingan Pak Guru.',
-              'Pak Guru mengingatkan agar lafal "sabbihisma rabbikal-a’la" dibaca tartil dengan panjang mad yang tepat dan pantulan huruf qalqalah yang jelas. Beliau juga berpesan bahwa orang yang beruntung bukan hanya yang mendapat nilai tinggi, melainkan mereka yang membersihkan hati dari sifat sombong, rajin berzikir, dan menjaga salat lima waktu.',
+              'Setiap pagi sebelum bel pelajaran berbunyi, siswa kelas VI di sebuah SD di Kecamatan Porong rutin berkumpul di musala sekolah untuk bertadarus Juz Amma. Hari itu giliran mereka mengulang bacaan Surah Al-A’la—surah ke-87 yang terdiri atas 19 ayat golongan Makkiyah—secara bergantian di bawah bimbingan langsung Pak Guru PAI.',
+              'Pak Guru mengingatkan agar lafal pembuka "sabbihisma rabbikal-a’la" dan ayat-ayat berikutnya dibaca tartil tidak terburu-buru. Siswa dilatih menyempurnakan bacaan panjang mad thabi’i dua harakat, membedakan alif lam qamariyah dan syamsiyah, serta memantulkan lima huruf qalqalah (ba, jim, dal, tha, qaf) saat berharakat sukun secara jelas.',
+              'Setelah tadarus selesai, Pak Guru mengupas pesan pokok Surah Al-A’la yang menjelaskan kekuasaan Allah Swt. dalam menciptakan alam, menyempurnakan kadar makhluk-Nya, dan menumbuhkan rerumputan hijau lalu mengeringkannya. Pemahaman ini menumbuhkan rasa syukur siswa setiap melihat sawah hijau dan langit pagi di sekitar Sidoarjo.',
+              'Di akhir pembinaan, beliau berpesan bahwa orang yang beruntung sejati bukan hanya yang meraih nilai ujian tinggi, melainkan mereka yang menyucikan hati dari sifat sombong, rajin mengingat Allah melalui zikir, dan menjaga salat lima waktu. Kehidupan akhirat jauh lebih baik serta kekal daripada kesenangan dunia, sebagaimana diingatkan pula dalam suhuf Nabi Ibrahim a.s. dan Nabi Musa a.s.',
             ],
             sumber: 'Teks bacaan materi PAI Kelas VI berbasis kegiatan sekolah di Sidoarjo.',
           },
@@ -307,8 +309,10 @@ export const MAPEL_PAI: MapelData = {
           teksBacaan: {
             judul: 'Ikhtiar dan Tawakal di Tambak Pesisir Porong',
             isi: [
-              'Fahmi menemani ayahnya memeriksa tambak bandeng di pesisir Porong setelah hujan lebat mengguyur Sidoarjo. Saluran air sempat tersumbat lumpur sehingga ayah Fahmi segera membersihkan pintu air agar ikan bandeng tidak kekurangan oksigen.',
-              'Setelah semua pintu air bersih dan benih ikan diberi pakan, ayah Fahmi mengajak Fahmi berdoa bersama di saung tambak. Ayah menjelaskan bahwa membersihkan tambak adalah ikhtiar manusia, sedangkan hasil panen adalah takdir muallaq yang diputuskan oleh Allah Swt. Sikap seorang mukmin adalah berusaha sekuat tenaga, lalu berserah diri dengan tawakal.',
+              'Sabtu pagi yang cerah, Fahmi menemani ayahnya memeriksa tambak bandeng milik keluarga di kawasan pesisir Porong setelah hujan lebat mengguyur Kabupaten Sidoarjo semalaman. Ketika tiba di pematang, tampak saluran air masuk tersumbat ranting dan lumpur halus sehingga sirkulasi air tambak melambat.',
+              'Tanpa menunda waktu, ayah Fahmi segera turun membersihkan pintu air dan mengangkat sampah ranting sementara Fahmi membantu menyiapkan pakan ikan yang cukup. Ayah menjelaskan bahwa menjaga mutu air dan merawat benih ikan dengan sungguh-sungguh merupakan bentuk ikhtiar yang wajib dilakukan oleh seorang muslim sebelum mengharapkan hasil.',
+              'Setelah seluruh pekerjaan di pematang rampung dan kincir air berputar lancar kembali, ayah mengajak Fahmi duduk di saung tambak sambil memanjatkan doa kepada Allah Swt. Beliau menerangkan perbedaan antara takdir mubram—ketetapan mutlak Allah sejak zaman azali seperti ajal, hari kiamat, dan orang tua kandung yang tidak bisa diubah—dengan takdir muallaq seperti hasil panen, kesehatan, serta kepandaian belajar yang berkaitan erat dengan usaha dan doa manusia.',
+              'Melalui pengalaman di tambak tersebut, Fahmi makin mantap memahami rukun iman keenam yaitu beriman kepada qada dan qadar. Ia bertekad mengamalkan rumus sikap seorang mukmin dalam menghadapi ujian sekolah nanti: belajar giat sebagai ikhtiar, berdoa memohon kemudahan, lalu bertawakal dengan hati tenang dan tidak sombong saat memperoleh prestasi.',
             ],
             sumber: 'Teks bacaan materi PAI Kelas VI berkonteks lokal Sidoarjo.',
           },
@@ -513,8 +517,10 @@ export const MAPEL_PAI: MapelData = {
           teksBacaan: {
             judul: 'Aksi Bersih Sungai Porong dan Penghijauan Sekolah',
             isi: [
-              'Memasuki musim penghujan, siswa kelas VI bersama guru PAI mengadakan aksi peduli lingkungan di sekitar sekolah dekat tanggul Sungai Porong. Mereka menanam bibit pohon peneduh dan memasang tempat sampah terpilah.',
-              'Guru PAI menjelaskan bahwa menjaga kebersihan dan kelestarian alam merupakan wujud pelaksanaan tugas manusia sebagai khalifah di bumi. Membuang sampah sembarangan dan boros air wudu termasuk perbuatan merusak (fasad) dan berlebih-lebihan (israf) yang dilarang keras dalam Islam.',
+              'Menjelang datangnya musim penghujan, siswa kelas VI bersama guru PAI mengadakan kegiatan bakti peduli lingkungan di sekitar halaman sekolah dan jalur hijau dekat tanggul Sungai Porong. Dengan membawa sekop kecil dan sarung tangan, para siswa menanam bibit pohon peneduh sekaligus memasang tempat sampah terpilah untuk memisahkan sisa daun organik dari plastik anorganik.',
+              'Di sela kegiatan, guru PAI mengajak siswa mengamati keseimbangan antara komponen biotik (makhluk hidup seperti pohon, burung, dan ikan di sungai) serta komponen abiotik (air jernih, tanah subur, udara bersih, dan sinar matahari). Beliau menjelaskan bahwa merawat keserasian alam merupakan bagian nyata pelaksanaan amanah mulia manusia sebagai khalifah di muka bumi.',
+              'Guru juga mengingatkan ayat Al-Qur’an Surah Ar-Rum ayat 41 yang menegaskan bahwa kerusakan di daratan dan lautan sering muncul akibat perbuatan tangan manusia sendiri. Membuang bungkus makanan sembarangan ke selokan atau Sungai Porong, menebang pohon secara liar, serta menghambur-hamburkan air keran ketika berwudu termasuk perbuatan merusak (fasad) dan boros (israf) yang dilarang keras dalam Islam.',
+              'Sebagai tindak lanjut di sekolah, kelas VI sepakat menerapkan prinsip 3R (Reduce, Reuse, Recycle) dengan membiasakan diri membawa botol minum sendiri atau tumbler setiap hari. Selain memperindah taman sekolah, menanam dan merawat pohon hingga buah maupun teduhnya bermanfaat bagi manusia dan hewan kelak tercatat sebagai pahala sedekah jariyah.',
             ],
             sumber: 'Teks bacaan materi PAI Kelas VI berkonteks lokal Sungai Porong.',
           },
@@ -711,8 +717,10 @@ export const MAPEL_PAI: MapelData = {
           teksBacaan: {
             judul: 'Semangat Menjalankan Puasa Sunah di Hari Senin',
             isi: [
-              'Setiap Senin pagi, suasana kelas VI terasa berbeda karena banyak siswa yang menjalankan ibadah puasa sunah Senin. Walaupun berpuasa, mereka tetap bersemangat mengikuti pelajaran dan tidak bermalas-malasan.',
-              'Saat jam istirahat, siswa yang tidak berpuasa tetap menghormati teman-temannya yang berpuasa dengan tidak makan di depan mereka. Guru menjelaskan bahwa puasa sunah melatih kejujuran, menyehatkan pencernaan, dan melatih empati kepada kaum dhuafa.',
+              'Setiap Senin pagi setelah melangkah masuk gerbang madrasah, suasana kelas VI terasa penuh ketenangan karena banyak siswa yang sedang membiasakan diri menjalankan ibadah puasa sunah Senin. Meskipun menahan lapar dan dahaga sejak terbit fajar Subuh hingga terbenam matahari Magrib nanti, mereka tetap bersemangat mengikuti pelajaran, aktif berdiskusi, dan menjaga tugas piket kelas.',
+              'Saat bel istirahat pertama berbunyi, siswa yang tidak berpuasa menunjukkan akhlak toleransi yang indah dengan tidak makan atau minum di hadapan teman-temannya yang berpuasa. Sementara para siswa yang berpuasa mengisi waktu istirahat dengan membaca buku di perpustakaan serta menjaga lisan agar tidak berkata kasar maupun terpancing amarah.',
+              'Dalam pelajaran PAI siang harinya, guru menerangkan ketentuan puasa sunah termasuk rukun puasa berupa niat dan menahan diri dari hal-hal yang membatalkan puasa. Beliau turut memperkenalkan ragam puasa sunah utama sepanjang tahun seperti Puasa Syawal enam hari setelah Idulfitri, Puasa Arafah pada 9 Zulhijah, Puasa Asyura pada 10 Muharam, Puasa Ayyamul Bidh, serta Puasa Nabi Daud, sekaligus lima hari yang diharamkan berpuasa yaitu 1 Syawal, 10 Zulhijah, dan tiga Hari Tasyrik.',
+              'Guru PAI memuji pembiasaan baik kelas VI karena puasa sunah melatih kejujuran batin meskipun sedang sendirian, menyehatkan organ pencernaan, dan menumbuhkan empati nyata terhadap saudara-saudara dhuafa yang sering kekurangan makanan. Dengan hati yang bersih dan disiplin pengendalian diri, ibadah sunah menjadi latihan karakter mulia sebelum memasuki jenjang remaja.',
             ],
             sumber: 'Teks bacaan materi PAI Kelas VI tentang pembiasaan ibadah sunah.',
           },
@@ -906,8 +914,10 @@ export const MAPEL_PAI: MapelData = {
           teksBacaan: {
             judul: 'Kisah Wakaf Sumur Raumah dan Mushaf Al-Qur’an',
             isi: [
-              'Di perpustakaan sekolah, siswa menyimak kisah Khalifah Utsman bin Affan r.a. yang membeli Sumur Raumah dari seorang pedagang Yahudi di Madinah seharga ribuan dirham lalu mewakafkannya secara cuma-cuma untuk seluruh warga.',
-              'Selain kedermawanannya, Khalifah Utsman dikenang abadi karena jasanya menyatukan bacaan umat Islam melalui penulisan Mushaf Utsmani. Sementara Khalifah Ali bin Abi Thalib r.a. melengkapinya dengan memerintahkan penyusunan kaidah ilmu Nahwu agar generasi setelahnya mudah memahami Al-Qur’an.',
+              'Pada jam literasi di perpustakaan sekolah, siswa kelas VI menyimak kisah keteladanan dua pemimpin besar dari Khulafaur Rasyidin yaitu Khalifah ke-3 Utsman bin Affan r.a. dan Khalifah ke-4 Ali bin Abi Thalib r.a. Mereka membaca bagaimana ketika penduduk Madinah mengalami kekeringan hebat, Utsman bin Affan membeli Sumur Raumah dari seorang pemilik sumber air di Madinah seharga ribuan dirham lalu mewakafkannya secara gratis bagi seluruh warga.',
+              'Selain kedermawanannya yang luar biasa, Utsman bin Affan yang bergelar Dzunnurain (Pemilik Dua Cahaya) dikenang abadi karena jasanya menyatukan serta menyeragamkan bacaan Al-Qur’an umat Islam di berbagai negeri. Beliau membentuk panitia penulisan salinan resmi yang kemudian dikenal sebagai Mushaf Utsmani, di samping memperluas Masjid Nabawi dan membangun armada angkatan laut pertama.',
+              'Estafet kepemimpinan kemudian dilanjutkan oleh Khalifah Ali bin Abi Thalib r.a., sepupu sekaligus menantu Rasulullah saw. yang memeluk Islam sejak usia anak-anak. Pemimpin cerdas bergelar Babul ‘Ilmi ini membenahi pengelolaan keuangan negara Baitul Mal, menegakkan keadilan dengan hidup sederhana, dan menugaskan Abul Aswad ad-Du’ali menyusun kaidah ilmu Nahwu agar umat dari luar Jazirah Arab mudah membaca Al-Qur’an tanpa salah harakat.',
+              'Setelah membaca kedua kisah sejarah tersebut, para siswa berdiskusi bagaimana meneladani sifat luhur kedua khalifah dalam kehidupan pelajar masa kini. Mereka menyadari bahwa harta dapat menjadi berkah bila disedekahkan seperti wakaf Utsman, dan kecerdasan ilmu seperti teladan Ali harus dibagikan untuk menjaga kebenaran dan kemajuan masyarakat.',
             ],
             sumber: 'Teks bacaan materi PAI Kelas VI tentang Khulafaur Rasyidin.',
           },

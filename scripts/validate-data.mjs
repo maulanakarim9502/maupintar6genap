@@ -31,8 +31,8 @@ for (const m of ALL_MAPEL) {
       mSub++;
       const scope = `${m.singkatan} B${b.babNo}S${s.subBabNo} (${s.id})`;
 
-      if (s.pilgan.length !== 20) {
-        fail(scope, `Jumlah PG = ${s.pilgan.length} (harus 20)`);
+      if (s.pilgan.length !== 25) {
+        fail(scope, `Jumlah PG = ${s.pilgan.length} (harus 25)`);
         mOk = false;
       }
       mPG += s.pilgan.length;
@@ -79,9 +79,21 @@ for (const m of ALL_MAPEL) {
         }
       }
 
+      const teksStimCount = s.pilgan.filter((q) => q.stimulus?.jenis === 'teks').length;
+      if (teksStimCount < 2) {
+        fail(scope, `Soal PG berbasis bacaan hanya ${teksStimCount} (minimal 2)`);
+        mOk = false;
+      }
+
+      const hotsCount = s.pilgan.filter((q) => q.hots || q.level === 'sulit').length;
+      if (hotsCount < 5) {
+        fail(scope, `Soal HOTS hanya ${hotsCount} (minimal 5)`);
+        mOk = false;
+      }
+
       for (const k of ['A', 'B', 'C', 'D']) {
-        if (dist[k] < 3 || dist[k] > 7) {
-          fail(scope, `Sebaran kunci ${k}=${dist[k]} di luar rentang 3..7`);
+        if (dist[k] < 5 || dist[k] > 8) {
+          fail(scope, `Sebaran kunci ${k}=${dist[k]} di luar rentang 5..8`);
           mOk = false;
         }
       }
@@ -134,6 +146,16 @@ for (const m of ALL_MAPEL) {
         fail(scope, 'Minimal 1 metadata gambar belum ada');
         mOk = false;
       }
+      if (!s.teksBacaan?.isi?.length || s.teksBacaan.isi.length < 3) {
+        fail(scope, `Teks bacaan panjang kurang dari 3 paragraf (${s.teksBacaan?.isi?.length ?? 0})`);
+        mOk = false;
+      } else {
+        const wordCount = s.teksBacaan.isi.join(' ').trim().split(/\s+/).length;
+        if (wordCount < 110) {
+          fail(scope, `Teks bacaan terlalu singkat (${wordCount} kata, minimal 110 kata)`);
+          mOk = false;
+        }
+      }
 
       const raw = JSON.stringify(s).toLowerCase();
       for (const word of FORBIDDEN) {
@@ -151,7 +173,7 @@ for (const m of ALL_MAPEL) {
 }
 
 console.log('---|---|---|---|---|---|---|---|---');
-console.log(`TOTAL | ${totBab} | ${totSub} | ${totPG} | ${totUr} | 100/sub | >=6/sub | 5/5/5/5 | ${errorCount === 0 ? 'LULUS 100%' : `${errorCount} GALAT`}`);
+console.log(`TOTAL | ${totBab} | ${totSub} | ${totPG} | ${totUr} | 100/sub | >=6/sub | 6/6/6/7 | ${errorCount === 0 ? 'LULUS 100%' : `${errorCount} GALAT`}`);
 
 if (errorCount > 0) {
   process.exit(1);

@@ -244,7 +244,7 @@ export function ChapterView({
             }`}
           >
             <ShieldAlert className="w-4 h-4" />
-            Ujian PG Aman (20)
+            Ujian PG Aman (25)
           </button>
 
           <button

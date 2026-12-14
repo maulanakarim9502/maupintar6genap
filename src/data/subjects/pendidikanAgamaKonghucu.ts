@@ -65,8 +65,10 @@ export const MAPEL_PA_KONGHUCU: MapelData = {
           teksBacaan: {
             judul: 'Amanah Buku Kelas dan Bakti Budi di Rumah',
             isi: [
-              'Sepulang sekolah, Budi langsung merapikan sepatu, menyapa ayah-ibu dengan sopan, lalu membantu mengelap meja makan sebelum beristirahat (Xiao). Ia tahu berbakti kepada orang tua adalah pangkal dari segala kebajikan.',
-              'Keesokan harinya di sekolah, guru menitipkan amplop surat edaran lomba antar-SD kepada Budi untuk diserahkan kepada wali kelas lain, serta mengingatkan siswa mengerjakan latihan tanpa menyontek. Budi menjaga amanah tersebut dengan jujur (Xin) dan menjauhi perbuatan tercela karena tahu rasa malu (Chi).',
+              'Sepulang sekolah, Budi selalu membiasakan diri merapikan sepatu di rak depan, menyapa ayah dan ibu dengan sopan, lalu membantu mengelap meja makan sebelum beristirahat (Xiao). Ia tahu bahwa berbakti kepada orang tua merupakan pangkal dari segala kebajikan dalam kehidupan.',
+              'Tidak hanya di rumah, sikap terpuji itu juga ia tunjukkan saat bergaul di lingkungan sekolah. Keesokan harinya, wali kelas menitipkan amplop surat edaran lomba antar-SD kepada Budi untuk diserahkan langsung kepada wali kelas lain.',
+              'Budi segera mengantarkan surat tersebut dalam keadaan tersegel rapi tanpa membuka ataupun menunda-nunda tugasnya. Saat mengerjakan latihan soal di kelas, guru juga mengingatkan seluruh siswa agar bekerja secara mandiri tanpa menyontek pekerjaan teman.',
+              'Budi menjaga amanah tersebut dengan jujur dan penuh tanggung jawab (Xin), serta menjauhi perbuatan tercela karena memiliki rasa malu apabila berbuat salah (Chi). Sikapnya membuat guru dan teman-teman semakin menaruh kepercayaan kepadanya.',
             ],
             sumber: 'Adaptasi Materi PA Konghucu Kelas VI Kemendikbudristek',
           },
@@ -225,8 +227,10 @@ export const MAPEL_PA_KONGHUCU: MapelData = {
           teksBacaan: {
             judul: 'Tradisi Malam Kekeluargaan Imlek dan Bakti Qingming',
             isi: [
-              'Menjelang Tahun Baru Imlek (tanggal 1 bulan 1 penanggalan Yinli), keluarga besar Lina berkumpul makan malam bersama dengan penuh syukur kepada Tian serta saling memaafkan untuk menyongsong tahun yang lebih baik. Lima belas hari kemudian pada bulan purnama pertama diperingati Cap Go Meh.',
-              'Memasuki awal bulan April, keluarga kembali menunjukkan bakti dalam peringatan Qingming (Cengbeng): berziarah membersihkan makam kakek-nenek dan mendoakan leluhur sebagai pengingat agar tidak melupakan jasa orang tua dan pendahulu.',
+              'Menjelang Tahun Baru Imlek yang jatuh pada tanggal 1 bulan 1 penanggalan Yinli, keluarga besar Lina berkumpul untuk makan malam bersama di rumah kakek. Suasana terasa hangat karena setiap anggota keluarga saling menyapa dengan ramah dan menjaga kerukunan.',
+              'Pada malam kekeluargaan itu, mereka memanjatkan rasa syukur kepada Tian serta saling memaafkan segala kekhilafan demi menyongsong tahun baru yang lebih baik. Lima belas hari kemudian, tepat pada malam bulan purnama pertama, dirayakan Cap Go Meh sebagai penutup rangkaian perayaan Imlek.',
+              'Selain tradisi awal tahun tersebut, keluarga Lina juga selalu menantikan datangnya bulan keempat Masehi. Memasuki awal bulan April, seluruh anggota keluarga kembali berkumpul untuk menunjukkan bakti dalam peringatan Qingming atau Cengbeng.',
+              'Dalam tradisi Qingming tersebut, mereka berziarah membersihkan makam kakek-nenek dan mendoakan leluhur dengan khidmat. Kegiatan itu menjadi pengingat penting bagi generasi muda agar senantiasa menghormati serta tidak melupakan jasa orang tua dan para pendahulu.',
             ],
             sumber: 'Adaptasi Materi PA Konghucu Kelas VI Kemendikbudristek',
           },

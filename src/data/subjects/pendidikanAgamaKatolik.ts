@@ -65,8 +65,10 @@ export const MAPEL_PA_KATOLIK: MapelData = {
           teksBacaan: {
             judul: 'Tabungan APP Clara untuk Banjir di Sekitar Sungai Porong',
             isi: [
-              'Selama masa Prapaskah, Clara menyisihkan sebagian uang jajannya ke dalam kotak Aksi Puasa Pembangunan (APP). Awalnya ia ingin membeli pensil warna baru, namun ia memilih memakai pensil warna lamanya yang masih bagus.',
-              'Ketika beberapa desa di sekitar wilayah hilir mengalami genangan banjir, dana APP tersebut bersama sumbangan siswa lain disalurkan berupa buku tulis, perlengkapan sekolah, dan makanan sehat tanpa membeda-bedakan penerima.',
+              'Selama masa Prapaskah, Clara menyisihkan sebagian uang jajannya setiap hari ke dalam kotak Aksi Puasa Pembangunan (APP). Awalnya ia ingin membeli pensil warna baru yang lebih lengkap, namun ia memilih memakai pensil warna lamanya yang sebenarnya masih sangat bagus.',
+              'Keputusan sederhana itu ia ambil setelah mendengarkan ajakan guru agama tentang makna berpuasa dan berpantang yang sejati. Bagi Clara, berpantang bukan hanya menahan keinginan pribadi, melainkan belajar peduli pada kebutuhan saudara-saudari yang sedang kesusahan.',
+              'Setiap pekan, kotak APP dari seluruh siswa kelas VI dikumpulkan secara tertib di ruang kelas untuk dihitung bersama wali kelas. Tidak ada yang merasa terpaksa karena setiap anak menyisihkan uang sesuai kemampuan dan kerelaan hatinya masing-masing.',
+              'Ketika beberapa desa di sekitar wilayah hilir Sungai Porong mengalami genangan banjir, dana APP tersebut bersama sumbangan siswa lain disalurkan berupa buku tulis, perlengkapan sekolah, dan makanan sehat tanpa membeda-bedakan penerima. Semua warga yang terdampak menerima bantuan dengan penuh sukacita.',
             ],
             sumber: 'Adaptasi Materi PA Katolik Kelas VI Kemendikbudristek',
           },
@@ -225,8 +227,10 @@ export const MAPEL_PA_KATOLIK: MapelData = {
           teksBacaan: {
             judul: 'Talenta Melukis Yosef untuk Merawat Rumah Kita Bersama',
             isi: [
-              'Yosef sangat gemar menggambar sejak kelas 3, tetapi ia sempat malu menunjukkan karyanya. Saat sekolah mengadakan pekan lingkungan hidup, guru mengajak Yosef menggambar poster tentang cara memilah sampah organik dan botol plastik.',
-              'Poster buatan Yosef dipasang di koridor sekolah dan membuat teman-temannya semakin tertib membuang sampah pada tempatnya. Yosef sadar bahwa bakat bukanlah untuk disembunyikan, melainkan dipakai demi kebaikan bersama dan kelestarian alam.',
+              'Yosef sangat gemar menggambar sejak duduk di bangku kelas 3, tetapi ia sempat merasa malu menunjukkan karyanya kepada orang lain. Ia sering menyimpan sketsa-sketsanya di dalam buku catatan karena takut gambarnya dianggap kurang rapi.',
+              'Saat sekolah mengadakan pekan lingkungan hidup, guru mengajak Yosef menggambar poster tentang cara memilah sampah organik dan botol plastik. Mulanya Yosef ragu, namun dukungan guru dan sahabatnya membuatnya berani mencoba.',
+              'Ia meluangkan waktu sepulang sekolah untuk menyusun komposisi warna yang cerah serta pesan singkat yang mudah dibaca oleh adik-adik kelas. Gambar tempat sampah hijau dan kuning buatannya tampak hidup dan menarik perhatian siapa saja yang lewat.',
+              'Poster buatan Yosef dipasang di koridor sekolah dan membuat teman-temannya semakin tertib membuang sampah pada tempatnya. Yosef pun sadar bahwa bakat bukanlah untuk disembunyikan, melainkan dipakai demi kebaikan bersama dan kelestarian alam sebagai rumah kita bersama.',
             ],
             sumber: 'Adaptasi Materi PA Katolik Kelas VI Kemendikbudristek',
           },

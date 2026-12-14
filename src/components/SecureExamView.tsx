@@ -235,7 +235,7 @@ export function SecureExamView({
 
       const result: AIProctorAnalysis = await requestAIProctorAnalysis({
         answeredCount,
-        totalQuestions: stateSnapshot.questionOrder.length || 20,
+        totalQuestions: stateSnapshot.questionOrder.length || 25,
         elapsedSec,
         avgSecPerQuestion: avgSec,
         fastAnswersUnder3Sec: stateSnapshot.suspiciousFastCount,
@@ -779,7 +779,7 @@ export function SecureExamView({
   if (loadingQuestions) {
     return (
       <div className="panel-block bg-white dark:bg-slate-900 p-8 text-center">
-        <p className="font-pixel text-sm">Memuat 20 soal ujian aman...</p>
+        <p className="font-pixel text-sm">Memuat 25 soal ujian aman (termasuk HOTS &amp; bacaan)...</p>
       </div>
     );
   }
@@ -904,7 +904,7 @@ export function SecureExamView({
 
         {/* Pembahasan (only shown AFTER submission!) */}
         <div className="panel-block bg-white dark:bg-slate-900 p-6 space-y-4">
-          <h3 className="font-pixel text-base">Pembahasan 20 Soal Pilihan Ganda</h3>
+          <h3 className="font-pixel text-base">Pembahasan {gradeResult.totalQuestions} Soal Pilihan Ganda</h3>
           <div className="divide-y divide-stone-200 dark:divide-slate-800">
             {gradeResult.details.map((d, idx) => (
               <div key={d.id} className="py-4 space-y-2">
@@ -917,7 +917,13 @@ export function SecureExamView({
                   <div className="min-w-0 flex-1">
                     <StimulusBox stimulus={d.stimulus} mode="screen" />
                     <p className="text-sm font-bold">
-                      {idx + 1}. {d.soal}
+                      {idx + 1}.{' '}
+                      {d.hots && (
+                        <span className="inline-block mr-1.5 px-1.5 py-0.5 text-[10px] font-bold bg-purple-700 text-white align-middle">
+                          HOTS
+                        </span>
+                      )}
+                      {d.soal}
                     </p>
                     <p className="text-xs text-stone-600 dark:text-slate-400 mt-1">
                       Jawabanmu:{' '}
@@ -987,7 +993,7 @@ export function SecureExamView({
         </div>
 
         <p className="text-sm text-stone-600 dark:text-slate-300 mb-5">
-          {subBab.mapelNama} · Bab {subBab.babNo} · 20 Soal Pilihan Ganda · Durasi{' '}
+          {subBab.mapelNama} · Bab {subBab.babNo} · {questions.length || 25} Soal Pilihan Ganda (HOTS &amp; Bacaan) · Durasi{' '}
           {settings.examDurationMinutes} menit · Batas kunci otomatis:{' '}
           <strong>{settings.maxViolationsBeforeLock} pelanggaran</strong>
         </p>
@@ -1172,9 +1178,16 @@ export function SecureExamView({
                   <span className="font-pixel text-stone-900 dark:text-white">
                     Soal {exam.currentIndex + 1} / {exam.questionOrder.length}
                   </span>
-                  <span>
-                    Tingkat: <strong className="capitalize">{currentQ.level}</strong>
-                    {exam.reshuffleCount > 0 && ` · Diacak #${exam.reshuffleCount}`}
+                  <span className="flex items-center gap-2 flex-wrap justify-end">
+                    {(currentQ.hots || currentQ.level === 'sulit') && (
+                      <span className="px-1.5 py-0.5 bg-purple-700 text-white text-[10px] font-bold">
+                        HOTS
+                      </span>
+                    )}
+                    <span>
+                      Tingkat: <strong className="capitalize">{currentQ.level}</strong>
+                      {exam.reshuffleCount > 0 && ` · Diacak #${exam.reshuffleCount}`}
+                    </span>
                   </span>
                 </div>
 
@@ -1254,7 +1267,7 @@ export function SecureExamView({
           <aside className="panel-block bg-white dark:bg-slate-900 p-4 h-fit space-y-4">
             <div className="flex items-center justify-between text-xs font-bold">
               <span>Nomor Soal</span>
-              <span className="font-mono-num">{answeredCount}/20</span>
+              <span className="font-mono-num">{answeredCount}/{exam.questionOrder.length}</span>
             </div>
             <div className="grid grid-cols-5 gap-1.5">
               {exam.questionOrder.map((qId, idx) => {

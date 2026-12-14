@@ -73,8 +73,10 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           teksBacaan: {
             judul: 'Aksi Kecil dari Tepi Sungai Porong',
             isi: [
-              'Nadia, siswi kelas 6 SD di Kecamatan Porong, Sidoarjo, prihatin melihat banyak botol plastik bekas minuman di selokan dekat sekolahnya. Bersama lima temannya, ia memulai gerakan "Satu Anak Satu Tumbler" pada awal semester genap, terinspirasi oleh aksi Melati dan Isabel Wijsen.',
-              'Setiap Jumat pagi, mereka menyampaikan pidato singkat selama tiga menit saat apel sekolah. Dalam dua bulan, sampah botol plastik di sekolah berkurang hampir separuhnya. Kepala sekolah memuji keberanian Nadia karena tindakan kecil yang konsisten dapat mengubah lingkungan menjadi lebih bersih.',
+              'Nadia, siswi kelas 6 SD di Kecamatan Porong, Sidoarjo, merasa prihatin ketika berjalan pulang sekolah dan melihat banyak botol plastik bekas minuman menyumbat selokan dekat sekolahnya. Pengalaman itu mengingatkannya pada teks biografi kakak-beradik Melati dan Isabel Wijsen di buku Bahasa Indonesia yang berani memulai gerakan Bye Bye Plastic Bags sejak masih berusia sekolah.',
+              'Bersama lima sahabat sekelasnya, Nadia merancang gerakan "Satu Anak Satu Tumbler" pada awal semester genap. Mereka juga menuliskan catatan kegiatan mingguannya di blog kelas disertai foto saluran air sekolah dan kutipan kata mutiara tentang menjaga bumi demi masa depan anak bangsa.',
+              'Setiap Jumat pagi saat apel sekolah, Nadia bergantian menyampaikan pidato persuasif singkat selama tiga menit. Naskahnya disusun lengkap mulai salam pembuka, pendahuluan berupa sapaan hormat kepada kepala sekolah dan guru, isi pidato dengan kalimat ajakan yang efektif tanpa kata bertele-tele, hingga penutup berupa simpulan dan permohonan maaf yang santun.',
+              'Kerja keras dan konsistensi mereka membuahkan hasil nyata: dalam dua bulan, timbunan sampah botol plastik di tempat sampah sekolah berkurang hampir separuhnya. Kepala sekolah memuji keteladanan Nadia karena kepedulian kecil yang dilakukan bersama mampu membawa perubahan besar bagi lingkungan.',
             ],
             sumber: 'Teks ilustrasi orisinal berkonteks lokal Sidoarjo/Porong.',
           },
@@ -246,8 +248,10 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           teksBacaan: {
             judul: 'Brosur Wisata Edukasi & Kuitansi Kelas VI Porong',
             isi: [
-              'Menjelang perpisahan, panitia siswa kelas VI di Porong membandingkan dua brosur wisata edukasi. Paket A menawarkan kunjungan ke Candi Pari Porong dan Museum Mpu Tantular Sidoarjo seharga Rp75.000,00 per siswa sudah termasuk makan siang. Paket B menawarkan ke luar kota seharga Rp250.000,00 tanpa makan siang.',
-              'Berdasarkan musyawarah dan skala prioritas agar semua teman dapat ikut, kelas memilih Paket A. Setelah melunasi pembayaran tiket rombongan sebesar Rp2.250.000,00 untuk 30 siswa, bendahara meminta kuitansi resmi bermeterai yang ditandatangani petugas pengelola wisata.',
+              'Menjelang perpisahan kelas VI, panitia siswa di Porong menggelar musyawarah untuk membandingkan dua brosur wisata edukasi yang dibagikan wali kelas. Brosur Paket A menawarkan kunjungan belajar ke Candi Pari Porong dan Museum Mpu Tantular di Buduran, Sidoarjo seharga Rp75.000,00 per siswa sudah termasuk makan siang serta pemandu sejarah.',
+              'Sementara itu, brosur Paket B menawarkan perjalanan ke taman hiburan di luar kota seharga Rp250.000,00 tanpa makan siang dan belum termasuk biaya masuk beberapa wahana tambahan. Dalam diskusi, panitia mengingat pelajaran tentang menyusun skala prioritas agar anggaran kelas mendahulukan kebutuhan pokok dan tidak membebani orang tua siswa.',
+              'Berdasarkan musyawarah mufakat agar seluruh 30 siswa dapat ikut merasakan kebersamaan, kelas sepakat memilih Paket A. Mereka pun membiasakan diri menuliskan rencana karangan fiksi bertema liburan—lengkap dengan tokoh, latar, alur, dan amanat—sekaligus menyiapkan buku catatan laporan pengamatan nonfiksi.',
+              'Setelah melunasi pembayaran tiket rombongan sebesar Rp2.250.000,00 untuk 30 siswa di loket pengelola, bendahara kelas memeriksa kuitansi resmi bermeterai yang ditandatangani petugas penerima uang. Angka Rp2.250.000,00 tertulis sesuai EYD V tanpa titik dan spasi setelah Rp, lengkap dengan tulisan huruf terbilang yang jelas.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal Porong & Sidoarjo.',
           },
@@ -428,8 +432,10 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           teksBacaan: {
             judul: 'Puisi "Senja di Kali Porong" dan Mitos Kesehatan',
             isi: [
-              'Mentari jingga turun perlahan (a) / Menyapa perahu di tepian kali (b) / Riak air membawa kenangan (a) / Tentang usaha keras tiada henti (b). Bait puisi tersebut menggunakan rima silang a-b-a-b dan diksi yang indah untuk menggambarkan ketekunan belajar.',
-              'Sementara itu, di mading sekolah kelas VI memuat kolom cek fakta: banyak siswa mengira membaca sambil tidur di tempat redup menyembuhkan mata lelah. Faktanya, dokter mata menjelaskan kebiasaan itu justru membuat otot mata cepat tegang dan lelah.',
+              'Pagi itu pelajaran Bahasa Indonesia kelas VI di Porong diawali kegiatan mengapresiasi puisi bertema alam sekitar dan empati. Di papan tulis, guru menuliskan sebait puisi berjudul "Senja di Kali Porong": Mentari jingga turun perlahan (a) / Menyapa perahu di tepian kali (b) / Riak air membawa kenangan (a) / Tentang usaha keras tiada henti (b).',
+              'Para siswa mengamati bahwa bait puisi tersebut menggunakan rima silang berpola a-b-a-b serta pilihan kata atau diksi yang indah untuk melukiskan ketekunan warga pesisir bekerja hingga petang. Selain puisi, siswa juga dilatih membuat resensi buku cerita pilihan dengan menuliskan identitas buku, ringkasan isi, serta kelebihan dan kekurangannya secara objektif.',
+              'Di sudut kelas, tim majalah dinding (mading) memasang kolom khusus "Cek Fakta vs Mitos Kesehatan". Banyak siswa sempat percaya pada anggapan turun-temurun bahwa membaca buku sambil tiduran di tempat redup dapat menyembuhkan mata lelah atau minum air es langsung menyebabkan penyakit flu.',
+              'Melalui wawancara singkat dengan petugas UKS dan bacaan resmi kesehatan, tim mading meluruskan mitos tersebut dengan fakta ilmiah: flu disebabkan infeksi virus dan bukan suhu dingin air, sedangkan membaca sambil tiduran justru membuat otot mata cepat tegang dan memperparah kelelahan mata.',
             ],
             sumber: 'Puisi & teks literasi orisinal berkonteks lokal Porong.',
           },
@@ -583,8 +589,10 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           teksBacaan: {
             judul: 'Semangat Bima di SDN Porong',
             isi: [
-              'Meskipun kedua orang tuanya harus banting tulang berjualan kue di Pasar Porong sejak subuh, Bima selalu datang ke sekolah tepat waktu. Ia anak yang rendah hati dan ringan tangan membantu teman yang kesulitan pelajaran Matematika.',
-              'Bima rajin mengulang catatan di rumah agar kelak dapat masuk SMP negeri impiannya. Baginya, usaha keras hari ini ibarat peribahasa berakit-rakit ke hulu, berenang-renang ke tepian.',
+              'Meskipun kedua orang tuanya harus banting tulang berjualan kue basah tradisional di Pasar Porong sejak waktu subuh, Bima selalu datang ke sekolah dasar tempatnya belajar tepat waktu. Sebelum berangkat ke sekolah, ia masih menyempatkan diri membantu ibunya menata keranjang kue dengan penuh tanggung jawab.',
+              'Di lingkungan sekolah, teman-teman sangat menyukai Bima karena ia merupakan anak yang rendah hati dan ringan tangan membantu siapa saja yang kesulitan memahami soal Matematika. Walaupun sering meraih peringkat tinggi, ia tidak pernah menjadi besar kepala atau mengejek temannya yang nilainya belum tuntas.',
+              'Setiap sore selesai membantu di rumah, Bima rajin mengulang catatan pelajaran agar kelak dapat diterima di SMP negeri impiannya. Kalimat itu menjadi pengingat baginya tentang kalimat majemuk bertingkat hubungan tujuan, sekaligus pembiasaan membaca buku perpustakaan untuk memperkaya peribahasa Nusantara.',
+              'Ketika ditanya rahasia ketekunannya oleh wali kelas, Bima tersenyum sambil mengutip peribahasa favoritnya: berakit-rakit ke hulu, berenang-renang ke tepian; bersakit-sakit dahulu, bersenang-senang kemudian—karena kerja keras masa sekolah dasar akan membuahkan hasil manis di masa depan.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal Pasar Porong.',
           },
@@ -744,8 +752,10 @@ export const MAPEL_BAHASA_INDONESIA: MapelData = {
           teksBacaan: {
             judul: 'Saring Sebelum Berbagi di Grup Kelas',
             isi: [
-              'Suatu siang beredar pesan berantai di grup percakapan siswa yang menyebut besok sekolah diliburkan mendadak tanpa surat resmi kepala sekolah. Beberapa siswa hampir percaya dan langsung meneruskannya ke grup lain.',
-              'Namun Tari mengecek pengumuman resmi sekolah terlebih dahulu sebelum menyebarkannya. Ternyata kabar itu hoaks! Melalui esai singkatnya di majalah dinding, Tari berargumen bahwa setiap pelajar wajib memeriksa kebenaran berita (literasi digital) agar tidak ikut menyebar kepanikan.',
+              'Suatu siang ketika jam istirahat baru usai, beredar pesan berantai di grup percakapan siswa yang menyebut bahwa keesokan hari sekolah diliburkan mendadak tanpa disertai surat resmi dari kepala sekolah. Pesan tersebut ditulis dengan huruf kapital penuh dan meminta penerima segera menyebarkannya ke sepuluh grup lain.',
+              'Beberapa siswa yang panik hampir percaya dan nyaris meneruskan kabar itu ke grup orang tua murid. Namun Tari mengingatkan teman-temannya untuk menahan diri, menjaga data pribadi agar tidak mengeklik tautan asing di dalam pesan, serta mengecek papan pengumuman resmi sekolah sebelum mengambil keputusan.',
+              'Benar saja, setelah dicek langsung ke wali kelas dan tata usaha, kabar libur mendadak itu dipastikan hoaks alias berita bohong. Pengalaman nyata di kelas itu kemudian diangkat Tari menjadi topik esai argumentasi untuk tugas akhir Bahasa Indonesia Bab 8.',
+              'Dalam esainya, Tari menyusun paragraf tesis, alasan logis beserta bukti kejadian, penegasan ulang, serta mencantumkan sumber rujukan buku literasi digital memakai urutan daftar pustaka Na-Ta-Ju-Ko-Pen. Ia mengajak seluruh pelajar menerapkan prinsip "saring sebelum sharing" agar tidak ikut menyebar hoaks maupun melakukan plagiarisme.',
             ],
             sumber: 'Teks bacaan orisinal tentang keamanan digital dan verifikasi hoaks.',
           },

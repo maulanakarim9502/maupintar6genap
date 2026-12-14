@@ -97,6 +97,7 @@ export function toPublicPG(subBab: SubBabData): SoalPGPublic[] {
     stimulus: q.stimulus,
     pilihan: q.pilihan,
     level: q.level,
+    hots: q.hots,
   }));
 }
 

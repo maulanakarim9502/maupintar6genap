@@ -65,8 +65,10 @@ export const MAPEL_SKI: MapelData = {
           teksBacaan: {
             judul: 'Jejak Dakwah Santun dari Gresik Menuju Ampeldenta Surabaya',
             isi: [
-              'Pada awal abad ke-15, Maulana Malik Ibrahim berdakwah di Desa Leran dan Sembalo, Gresik. Beliau tidak memaksa penduduk memeluk Islam, melainkan membuka warung kebutuhan pokok dengan harga terjangkau, mengobati orang sakit dengan obat herbal, dan membantu pengairan sawah sehingga warga tertarik belajar budi pekerti Islam.',
-              'Perjuangan itu dilanjutkan Sunan Ampel di Surabaya melalui Pesantren Ampeldenta dengan filosofi Moh Limo—menjauhi main (judi), ngombe (mabuk), maling (mencuri), madat (candu), dan madon (asusila)—lalu diteruskan muridnya Sunan Giri di Gresik lewat pesantren serta permainan anak.',
+              'Pada awal abad ke-15 Masehi, Maulana Malik Ibrahim atau yang dikenal sebagai Sunan Gresik memulai dakwah Islam secara damai di Desa Leran dan Sembalo, Gresik, Jawa Timur. Beliau tidak pernah memaksa penduduk setempat memeluk Islam, melainkan berbaur dengan sikap ramah lewat perdagangan jujur dengan harga kebutuhan pokok yang terjangkau.',
+              'Selain membuka warung kebutuhan warga, Maulana Malik Ibrahim juga mengobati penduduk yang sakit menggunakan ramuan herbal secara cuma-cuma dan membantu mengatur sistem pengairan sawah agar panen petani meningkat. Pendekatan dakwah bil hal yang menyentuh kesejahteraan rakyat inilah yang membuat banyak warga tertarik mempelajari budi pekerti Islam.',
+              'Tongkat estafet perjuangan kemudian dilanjutkan oleh Sunan Ampel (Raden Rahmat) di kawasan Ampeldenta, Kota Surabaya, melalui pendirian pesantren besar sebagai pusat kaderisasi dai Nusantara. Kepada para santri dan masyarakat luas, Sunan Ampel menanamkan falsafah moral Moh Limo—yaitu menjauhi main (judi), ngombe (mabuk), maling (mencuri), madat (candu), dan madon (asusila).',
+              'Murid utama Sunan Ampel, Raden Paku atau Sunan Giri, selanjutnya membangun Pesantren Giri Kedaton di Gresik yang pengaruh keilmuannya menyebar sampai ke Lombok, Makassar, dan Maluku. Beliau memadukan pendidikan tauhid dengan lagu serta permainan dolanan anak seperti Jamuran dan Cublak-Cublak Suweng agar ajaran kebaikan dicintai anak-anak dengan hati gembira.',
             ],
             sumber: 'Adaptasi Buku SKI MI Kelas VI Kemenag RI',
           },
@@ -229,8 +231,10 @@ export const MAPEL_SKI: MapelData = {
           teksBacaan: {
             judul: 'Catur Piwulang Sunan Drajat dan Toleransi Menara Kudus',
             isi: [
-              'Di pesisir Lamongan, Raden Qasim atau Sunan Drajat terkenal sangat peduli kepada kaum dhuafa melalui ajaran Catur Piwulang: berilah tongkat kepada yang buta, pangan kepada yang lapar, sandang kepada yang membutuhkan, dan payung kepada yang kehujanan.',
-              'Sementara di Kudus, Ja’far Shadiq (Sunan Kudus) membangun Menara Kudus yang memadukan arsitektur Jawa-Hindu dengan masjid, serta mengimbau umat Islam tidak menyembelih sapi demi menghormati perasaan umat Hindu setempat dan menggantinya dengan kerbau.',
+              'Di pesisir Lamongan Jawa Timur, Raden Qasim atau Sunan Drajat dikenal luas sebagai wali yang sangat peduli terhadap nasib fakir miskin, anak yatim, dan kaum dhuafa. Kepedulian sosial tersebut dirangkum dalam ajaran mulia Catur Piwulang: berilah tongkat kepada yang buta, pangan kepada yang lapar, sandang kepada yang membutuhkan, serta payung kepada yang kehujanan.',
+              'Sementara itu, putra Sunan Ampel lainnya yaitu Sunan Bonang berdakwah di Tuban menggunakan akulturasi kesenian gamelan bonang dan karya sastra Suluk Wijil yang menggetarkan hati. Di Demak dan Jawa Tengah, Sunan Kalijaga menyempurnakan pertunjukan wayang kulit agar kisah pewayangan memuat pesan moral Islam tanpa meninggalkan tradisi Jawa yang dicintai warga.',
+              'Teladan luar biasa tentang kerukunan antarumat beragama ditunjukkan oleh Ja’far Shadiq atau Sunan Kudus di Jawa Tengah. Beliau membangun Masjid Menara Kudus yang memadukan arsitektur batu bata Jawa-Hindu dengan bangunan masjid, serta mengimbau umat Islam agar tidak menyembelih sapi saat Idul Adha demi menghormati keyakinan umat Hindu dan menggantinya dengan kerbau.',
+              'Di lereng pegunungan Jawa Tengah, Sunan Muria memilih mendampingi para petani, pedagang kecil, dan nelayan sambil mencipta tembang Sinom dan Kinanti yang bersahaja. Sedangkan di Jawa Barat, Sunan Gunung Jati (Syarif Hidayatullah) berperan sebagai ulama sekaligus pemimpin adil Kesultanan Cirebon dan Banten yang memajukan pembangunan infrastruktur rakyat.',
             ],
             sumber: 'Adaptasi Buku SKI MI Kelas VI Kemenag RI',
           },

@@ -89,6 +89,7 @@ export interface SoalPG {
   kunci: ChoiceKey;
   pembahasan: string;
   level: DifficultyLevel;
+  hots?: boolean;
 }
 
 export interface SoalPGPublic {
@@ -98,6 +99,7 @@ export interface SoalPGPublic {
   stimulus?: SoalStimulus;
   pilihan: Record<ChoiceKey, string>;
   level: DifficultyLevel;
+  hots?: boolean;
 }
 
 export interface SoalUraian {

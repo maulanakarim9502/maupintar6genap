@@ -73,8 +73,10 @@ export const MAPEL_INFORMATIKA: MapelData = {
           teksBacaan: {
             judul: 'Simulasi Palang Pintu Kereta Api Porong di Scratch',
             isi: [
-              'Kelompok koding kelas VI di Porong merancang simulasi palang pintu kereta api otomatis memakai Scratch. Pertama, mereka melakukan dekomposisi membagi proyek menjadi desain rel, sensor kereta, sirine, dan animasi palang.',
-              'Pada bagian logika, mereka memasang blok If-Else: jika sensor mendeteksi kereta mendekat, bunyikan sirine berulang (Loop) dan turunkan palang; jika rel kosong, biarkan palang tetap terbuka. Ketika awalnya palang malah naik saat kereta lewat, mereka segera melakukan debugging memperbaiki arah sudut putar.',
+              'Kelompok koding kelas VI di sebuah sekolah dasar di Kecamatan Porong bekerja sama merancang proyek simulasi palang pintu kereta api otomatis menggunakan aplikasi pemrograman blok visual Scratch. Pertama-tama, mereka menerapkan pilar dekomposisi dengan memecah tugas proyek besar tersebut menjadi empat bagian kerja yang terukur: menggambar latar rel perlintasan, memasang sensor jarak kereta, merekam bunyi sirine peringatan, dan mengatur animasi naik-turun palang pintu.',
+              'Setelah seluruh bagian siap, tim mulai menyusun logika program memakai blok percabangan If-Else dan blok perulangan (Loop). Apabila sensor mendeteksi kereta api sedang mendekat, program menjalankan perintah berulang untuk membunyikan sirine peringatan sekaligus menurunkan palang pintu secara perlahan; sebaliknya jika jalur rel terpantau kosong, kondisi Else membiarkan palang tetap terbuka bagi pengendara.',
+              'Saat uji coba pertama dijalankan, sempat muncul bug kecil karena palang pintu justru bergerak naik menghadap ke langit ketika sensor berbunyi. Melalui proses debugging yang sabar, mereka menelusuri susunan balok kode dan menyadari angka derajat putaran sudut seharusnya bernilai negatif agar palang turun menutup jalan.',
+              'Akhirnya simulasi berhasil berjalan mulus di depan kelas dan memukau teman-teman sekelasnya. Proyek sederhana ini membuktikan bahwa pengenalan pola, abstraksi informasi penting, dan urutan algoritma yang runtut mampu memecahkan persoalan keselamatan sehari-hari secara kreatif.',
             ],
             sumber: 'Teks bacaan SIBER berbasis pembelajaran KKA Fase C.',
           },
@@ -243,8 +245,10 @@ export const MAPEL_INFORMATIKA: MapelData = {
           teksBacaan: {
             judul: 'Pesan Hadiah Mencurigakan di Ponsel Raka',
             isi: [
-              'Sore hari ponsel Raka menerima pesan dari nomor asing berisi tautan klaim paket internet gratis 50 GB dengan syarat mengisi nomor HP, tanggal lahir, serta kode OTP yang masuk lewat SMS.',
-              'Teringat pelajaran literasi digital di sekolah, Raka langsung mengenali ciri penipuan phishing. Ia tidak mengklik tautan itu, tidak pernah membagikan kode OTP kepada siapa pun, dan segera menunjukkannya kepada ayah.',
+              'Suatu sore sepulang bimbingan belajar, ponsel Raka menerima pesan singkat dari nomor tidak dikenal yang mengatasnamakan penyedia layanan seluler resmi. Pesan tersebut memuat tautan mencurigakan dengan janji klaim paket internet gratis sebesar 50 GB bagi pelajar, asalkan penerima segera mengisi nomor ponsel, tanggal lahir, alamat rumah, serta kode OTP yang masuk melalui SMS.',
+              'Untungnya, Raka langsung teringat materi literasi keamanan digital yang baru saja dipelajari di kelas VI. Ia mengenali ciri khas penipuan phishing dari desakan hadiah mendadak dan permintaan data pribadi sensitif, sehingga ia tidak mengeklik tautan asing itu dan menjaga kerahasiaan kode OTP dari siapa pun.',
+              'Raka segera menunjukkan layar pesan tersebut kepada ayahnya untuk diblokir serta memperbarui kata sandi akun belajarnya memakai kombinasi huruf kapital, huruf kecil, angka, dan simbol yang kuat. Langkah bijak ini penting agar jejak digital dan akun pribadinya tidak disalahgunakan oleh pelaku kejahatan siber.',
+              'Keesokan harinya, Raka menceritakan pengalamannya di kelas sambil mengingatkan teman-teman agar selalu menyaring informasi sebelum mengeklik tautan atau membagikan kabar di grup percakapan. Kesadaran menjaga privasi dan bersikap kritis menjadi perisai utama pelajar saat beraktivitas maupun belajar dengan bantuan AI secara jujur.',
             ],
             sumber: 'Teks bacaan SIBER literasi keamanan digital pelajar.',
           },

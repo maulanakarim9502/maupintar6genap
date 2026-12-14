@@ -66,8 +66,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Mengamati Tiga Prinsip Keseimbangan di Candi Pari dan Taman Sekolah',
             isi: [
-              'Saat menggambar tampak depan Candi Pari di Porong, guru meminta siswa membuat garis bantu tipis tepat di tengah kertas. Sisi kiri dan kanan bangunan bata merah tersebut dibuat sama besar seperti bercermin menggunakan keseimbangan simetris.',
-              'Di kertas lain, kelompok Rani menggambar satu pohon rindang besar di sisi kiri yang diimbangi rumah kecil dan burung terbang di sisi kanan (keseimbangan asimetris), lalu menghias tepinya dengan bunga matahari mekar melingkar dari titik tengah (keseimbangan radial).',
+              'Saat mendapat tugas menggambar arsitektur tampak depan Candi Pari di Kecamatan Porong, guru seni rupa meminta seluruh siswa membuat garis bantu sumbu simetri tipis tepat di tengah kertas gambar terlebih dahulu. Garis khayal tersebut menolong pelajar memastikan bagian sisi kiri dan sisi kanan bangunan bata merah peninggalan abad ke-14 tersebut tersusun sama besar seperti bercermin memakai prinsip keseimbangan simetris.',
+              'Dengan menerapkan komposisi simetris yang seimbang, hasil sketsa tampak depan Candi Pari terlihat rapi, tenang, formal, dan kokoh seperti bangunan aslinya. Siswa memahami bahwa apabila semua objek berat menumpuk di satu sisi saja tanpa penyeimbang, karya gambar terasa miring dan kurang nyaman dipandang.',
+              'Di kertas gambar berikutnya bertema pemandangan taman sekolah, kelompok Rani mencoba tantangan komposisi yang lebih dinamis menggunakan keseimbangan asimetris. Mereka menggambar satu pohon mangga besar yang rindang di sisi kiri bidang gambar, lalu mengimbanginya dengan gambar rumah gazebo kecil, gumpalan awan, dan tiga ekor burung terbang di sisi kanan sehingga bobot visual kiri-kanan tetap terasa serasi.',
+              'Sebagai sentuhan akhir untuk menghias bingkai sudut gambar, Rani menambahkan kelopak bunga matahari mekar melingkar teratur dari satu titik pusat di tengah. Susunan garis dan bentuk yang memancar merata dari titik pusat tersebut dikenal sebagai keseimbangan radial—melengkapi tiga jenis prinsip keseimbangan utama dalam berkarya seni rupa dua dimensi.',
             ],
             sumber: 'Teks bacaan SIBER berbasis konteks Candi Pari Porong.',
           },
@@ -194,8 +196,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Sketsa Pohon Mangga dan Tanaman Pot dengan Teknik Pensil',
             isi: [
-              'Pagi itu pelajaran Seni Rupa diadakan di halaman sekolah. Pak Guru mencontohkan cara membidik tinggi tanaman lidah mertua terhadap tinggi potnya memakai ujung pensil yang diluruskan dengan satu mata tertutup.',
-              'Siswa menggambar batang utama paling kokoh di bagian pangkal, bercabang lebih ramping ke atas, dan menambahkan arsiran gelap-terang di sisi yang membelakangi matahari agar proporsi tumbuhan terlihat wajar dan hidup.',
+              'Pagi yang cerah itu pelajaran Seni Rupa dilaksanakan langsung di taman halaman sekolah agar siswa kelas VI dapat mengamati bentuk flora secara nyata. Sebelum mulai menggores pensil di buku gambar, Pak Guru mencontohkan teknik membidik proporsi dengan cara meluruskan lengan sambil memegang batang pensil dan menutup satu mata untuk mengukur perbandingan tinggi tanaman lidah mertua terhadap tinggi potnya.',
+              'Melalui teknik sederhana tersebut, para siswa menemukan bahwa tinggi keseluruhan daun ternyata sekitar dua kali tinggi pot wadahnya. Mereka lalu menandai batas ukuran atas dan bawah di kertas dengan sketsa tipis agar ukuran bunga atau daun tidak digambar terlalu raksasa hingga mengalahkan ukuran pot penopangnya.',
+              'Ketika menggambar pohon mangga besar di sudut halaman, siswa juga memperhatikan kaidah proporsi alami antarbagian tumbuhan. Batang utama di bagian pangkal digambar paling besar dan kokoh, bercabang lebih ramping ke bagian tengah, lalu berujung pada ranting halus serta tajuk daun dan buah yang ukurannya wajar seimbang.',
+              'Setelah proporsi sketsa terbentuk tepat, Pak Guru membimbing kelas menambahkan goresan arsiran gelap-terang di sisi bawah daun dan sisi batang yang membelakangi arah cahaya matahari. Sentuhan arsiran tersebut membuat sketsa tumbuhan tampak bervolume nyata seperti tiga dimensi sekaligus siap dilanjutkan pada tahap pewarnaan.',
             ],
             sumber: 'Teks bacaan praktik Seni Rupa Kelas VI.',
           },
@@ -314,8 +318,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Berkunjung ke Kampung Batik Jetis Sidoarjo',
             isi: [
-              'Sore itu siswa kelas VI belajar langsung di Kampung Batik Jetis, Sidoarjo. Mereka mengamati perajin memanaskan malam di wajan kecil lalu menorehkan motif udang, bandeng, beras utah, dan kembang tebu menggunakan canting di atas kain mori.',
-              'Perajin menjelaskan bahwa udang dan bandeng termasuk ragam hias fauna, kembang tebu dan beras utah termasuk flora, sedangkan bingkai segitiga berulang di tepi kain disebut motif geometris tumpal.',
+              'Sore yang teduh itu, siswa kelas VI melakukan kunjungan belajar budaya langsung ke sentra bersejarah Kampung Batik Jetis di pusat Kota Sidoarjo. Begitu memasuki gang sentra batik, mereka disambut hangat oleh para pengrajin yang sedang memanaskan lilin malam di atas wajan kecil sembari menorehkan corak tradisional dengan cekatan di atas bentangan kain mori putih.',
+              'Dengan penuh rasa ingin tahu, para siswa mengamati bagaimana pengrajin memegang canting untuk menggambar motif khas kebanggaan Sidoarjo seperti ikan bandeng, udang tambak, beras utah (beras tumpah), serta kembang tebu. Pemandu menjelaskan bahwa inspirasi ragam hias daerah sering lahir dari kekayaan alam sekitar dan mata pencaharian penduduk setempat sebagai daerah pesisir dan agraris.',
+              'Pemandu lalu mengajak siswa mengelompokkan corak yang tampak pada kain Batik Jetis ke dalam jenis ragam hias Nusantara. Motif udang dan bandeng termasuk ragam hias fauna, motif kembang tebu dan beras utah tergolong ragam hias flora, sedangkan bingkai deretan segitiga berulang di bagian tepi kain merupakan ragam hias geometris bermotif tumpal.',
+              'Selain corak tersebut, siswa pun dikenalkan dengan motif figuratif berbentuk manusia pada ukiran adat Nusantara seperti ukiran Asmat. Kunjungan ditutup dengan pesan agar pelajar bangga mengenakan batik daerah, terutama saat memperingati Hari Batik Nasional setiap tanggal 2 Oktober sejak pengakuan UNESCO tahun 2009.',
             ],
             sumber: 'Teks bacaan SIBER berbasis sentra budaya Sidoarjo.',
           },
@@ -499,8 +505,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Merancang Pembatas Buku Motif Udang dan Teratai',
             isi: [
-              'Untuk memperingati pameran kelas, siswa kelas VI di Sidoarjo membuat pembatas buku bermotif kreasi daerah. Mereka menggambar garis bantu berpetak tipis dahulu supaya jarak pengulangan motif seragam dan rapi.',
-              'Bentuk ikan bandeng dan udang distilisasi dengan garis lengkung halus tanpa menghilangkan bentuk khasnya, lalu disusun pola selang-seling A–B–A–B bersama motif daun teratai dan isen-isen titik cecek yang diberi warna kontras.',
+              'Untuk menyambut pekan pameran kreativitas siswa kelas VI di Sidoarjo, seluruh peserta didik merancang karya pembatas buku dari karton tebal dengan motif kreasi ragam hias daerah. Pada langkah pertama, mereka membuat garis bantu berpetak (grid) tipis menggunakan pensil dan penggaris agar ukuran serta jarak antar-pengulangan motif seragam dan rapi.',
+              'Sebagai objek utama motif baru, siswa memadukan gambar ikan bandeng dan udang tambak khas daerah dengan teknik stilisasi, yaitu menggayakan bentuk hewan asli memakai garis lengkung yang anggun tanpa menghilangkan ciri khas bentuknya. Di antara lengkungan tersebut ditambahkan motif daun teratai sehingga menyatukan unsur fauna dan flora dalam satu karya harmonis.',
+              'Berikutnya siswa menyusun tata letak motif di dalam kotak grid menggunakan pola selang-seling A–B–A–B secara bergantian antara udang dan teratai, sambil menghias sudut bidangnya memakai pola tumpal geometris. Agar motif tidak tampak kosong, mereka mengisi bagian dalam tubuh motif dengan isen-isen titik cecek dan arsir garis halus.',
+              'Tahap terakhir atau finishing dilakukan dengan menebalkan garis tepi gambar memakai spidol hitam lalu memberi pewarnaan kontras—memadukan warna kuning cerah dan oranye hangat di atas latar belakang biru tua. Hasil pembatas buku kreasi siswa tampak menonjol, hidup, serta siap dipamerkan di papan karya kelas.',
             ],
             sumber: 'Teks bacaan SIBER kreasi ragam hias Sidoarjo.',
           },
@@ -628,8 +636,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Bengkel Upcycle Botol Bekas dan Perca Tanggulangin',
             isi: [
-              'Pada akhir semester genap, kelas VI mengumpulkan botol air mineral bekas, kardus pasta gigi, dan sisa potongan kain perca dari penjahit sekitar Porong–Tanggulangin. Semua botol dicuci bersih dan dijemur hingga kering sebelum dipotong.',
-              'Dengan pendampingan guru saat memakai lem panas, botol-botol itu di-upcycle menjadi pot tanaman gantung ceria, sementara perca kain dijadikan dompet koin kriya terapan yang rapi melalui tahap finishing.',
+              'Menjelang akhir semester genap, siswa kelas VI mengubah ruang kelas menjadi bengkel daur ulang kreatif dengan mengumpulkan botol air mineral plastik bekas, kotak kardus pasta gigi, dan potongan sisa kain atau kulit perca dari penjahit sekitar kawasan Porong dan Tanggulangin. Sebelum diolah menjadi karya kerajinan, seluruh botol plastik dicuci bersih menggunakan sabun dan dijemur hingga kering supaya higienis serta membuat lem mudah menempel kuat.',
+              'Guru seni rupa mengenalkan perbedaan antara memakai ulang barang langsung sebagaimana aslinya (Reuse), melebur bahan lama menjadi bahan baku baru (Recycle), dan mengubah limbah menjadi benda baru bernilai guna serta estetika lebih tinggi (Upcycle). Melalui kegiatan ini, pelajar berlatih menerapkan kepedulian lingkungan sekaligus menghasilkan karya seni kriya terapan yang bermanfaat.',
+              'Dengan pendampingan ketat guru terutama saat menggunakan pisau pemotong dan lem tembak panas, para siswa memotong botol bekas dengan pola bergelombang lalu melukisnya memakai cat akrilik ceria menjadi pot tanaman gantung bertelinga kucing. Sementara kelompok lain menjahit rapi sisa kain dan kulit perca menjadi dompet koin serta gantungan kunci unik.',
+              'Pada tahap akhir pengerjaan (finishing), setiap kelompok merapikan sisa benang, membersihkan tetesan lem yang berceceran, dan melapisi bagian luar karya agar lebih awet dipakai sehari-hari. Hasil pot dan dompet daur ulang itu membuktikan bahwa limbah rumah tangga mampu disulap menjadi produk berdaya guna sekaligus mengurangi sampah lingkungan.',
             ],
             sumber: 'Teks bacaan SIBER berkonteks lokal Porong–Tanggulangin.',
           },
@@ -748,8 +758,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Proyek Gantungan Pot Makrame di Kelas VI',
             isi: [
-              'Pada pelajaran SBdP hari Jumat, kelompok Rani menyiapkan empat utas tali katun putih sepanjang 2 meter dan sebuah kayu ranting bersih. Mereka memasang seluruh tali memakai simpul kepala di kayu pengait, lalu menyimpul bergantian kiri dan kanan menggunakan simpul ganda agar talinya datar dan kuat.',
-              'Setelah panjangnya cukup melingkari pot botol daur ulang, keempat ujung tali disatukan di bagian bawah pot menggunakan simpul mati yang kencang. Gantungan pot makrame itu kini mempercantik teras kelas VI.',
+              'Pada pelajaran SBdP hari Jumat pagi, kelompok Rani bersiap membuat proyek gantungan pot tanaman menggunakan teknik kerajinan tali makrame. Mereka menyiapkan empat utas tali katun putih yang kuat sepanjang dua meter serta sebatang kayu ranting kering yang sudah diamplas halus sebagai pengait atas.',
+              'Langkah pertama dimulai dengan melipat setiap tali menjadi dua bagian sama panjang lalu mengaitkannya ke batang ranting menggunakan simpul kepala. Guru menjelaskan bahwa pemilihan tali seperti tali katun, tali kur nilon, maupun tali rami yang lentur dan kuat sangat menentukan kemampuan gantungan dalam menopang berat pot nantinya.',
+              'Selanjutnya para siswa mempraktikkan dua simpul inti makrame: kelompok lain ada yang menyimpul satu arah berulang (simpul tunggal) untuk menghasilkan jalinan berpilin spiral cantik pada gelang, sedangkan kelompok Rani memilih menyimpul bergantian antara sisi kiri dan sisi kanan (simpul ganda) agar badan tali penyangga pot berbentuk pipih datar serta jauh lebih kokoh.',
+              'Setelah panjang jalinan simpul cukup untuk merangkai empat sisi dan melingkari pot botol daur ulang secara seimbang, seluruh ujung tali di bagian bawah pot disatukan dan dikunci rapat menggunakan simpul mati agar ikatannya tidak mudah terurai. Gantungan pot makrame karya siswa tersebut kini digantung rapi menghiasi teras depan kelas VI.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks praktik Seni Rupa Kelas VI.',
           },
@@ -905,8 +917,10 @@ export const MAPEL_SENI_BUDAYA: MapelData = {
           teksBacaan: {
             judul: 'Pameran Mangkuk Bubur Kertas Kelas VI',
             isi: [
-              'Di meja pameran kelas VI berjejer karya mangkuk dan topeng dari kertas koran bekas yang telah dicat rapi. Setiap karya dilengkapi label berisi nama pembuat, judul karya, serta keterangan teknik papier-mâché.',
-              'Saat berkeliling, siswa menuliskan apresiasi santun di kartu komentar, misalnya memuji perpaduan warna yang rapi sambil memberi saran halus agar lapisan kertas di tepi mangkuk diratakan lebih halus.',
+              'Di sepanjang meja pameran akhir semester kelas VI berjejer rapi berbagai karya kerajinan tiga dimensi seperti mangkuk hias dan topeng tradisional yang terbuat dari kertas koran bekas. Seluruh benda seni tersebut dibuat melalui teknik papier-mâché atau bubur kertas—mulai dari merendam sobekan koran semalaman, memeras airnya hingga tuntas agar tidak berjamur, mencampurnya dengan lem putih, hingga mencetak lalu menjemurnya di bawah matahari sampai mengeras kokoh.',
+              'Selain mangkuk bubur kertas, beberapa siswa turut memajang karya kertas bekas lainnya seperti kolase dua dimensi dari sobekan majalah berwarna, bentuk lipatan origami hewan Nusantara, serta kartu ucapan bermotif paper quilling dari pita kertas tipis yang digulung halus.',
+              'Agar pameran berlangsung tertib layaknya galeri sungguhan, setiap karya dilengkapi dengan kartu label kurasi yang mencantumkan informasi lengkap: nama lengkap pembuat, judul karya seni, bahan daur ulang dan teknik yang digunakan, serta tahun pembuatannya. Penataan cahaya dan jarak antarkarya diatur rapi supaya pengunjung kelas lain nyaman mengamati detail karya dari berbagai sisi.',
+              'Selama sesi kunjungan berkeliling, seluruh siswa diajak melatih apresiasi seni dengan menuliskan tanggapan positif di kartu komentar masing-masing karya. Mereka belajar memuji kreativitas pemilihan warna sekaligus menyampaikan saran perbaikan secara santun, seperti menganjurkan meratakan lapisan bubur kertas di bagian tepi mangkuk agar hasilnya semakin halus.',
             ],
             sumber: 'Teks bacaan SIBER berbasis kegiatan pameran kelas.',
           },

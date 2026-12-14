@@ -73,8 +73,10 @@ export const MAPEL_IPAS: MapelData = {
           teksBacaan: {
             judul: 'Malam Purnama dan Pasang Surut di Tambak Pesisir Sidoarjo',
             isi: [
-              'Sore menjelang malam tanggal 15 bulan Hijriah, Pak Hasan mengajak putranya mengecek pintu air tambak bandeng di pesisir timur Sidoarjo. Saat Bulan Purnama tampak bulat sempurna di langit timur, air laut naik pasang perlahan mengisi saluran tambak melalui pintu air.',
-              'Pak Hasan menjelaskan bahwa cahaya terang Bulan berasal dari pantulan sinar Matahari, sedangkan pasang naik terjadi karena gaya tarik gravitasi Bulan menarik air laut di Bumi. Jika pada malam purnama posisi Matahari, Bumi, dan Bulan tepat segaris lurus, maka akan terjadi peristiwa Gerhana Bulan.',
+              'Sore menjelang malam tanggal 15 bulan Hijriah, Pak Hasan mengajak putranya mengecek pintu air tambak bandeng di pesisir timur Sidoarjo. Langit pesisir tampak cerah, sehingga ketika matahari tenggelam di barat, Bulan Purnama terbit bulat sempurna dan memancarkan sinar perak di permukaan air laut.',
+              'Saat Bulan Purnama menanjak di langit timur, air laut mulai naik pasang perlahan mengisi saluran tambak melalui pintu air yang dibuka Pak Hasan. Beliau menjelaskan bahwa cahaya terang Bulan sesungguhnya berasal dari pantulan sinar Matahari—bukan cahaya milik Bulan sendiri—dan siklus fasenya selama ±29,5 hari menjadi dasar penyusunan kalender Hijriah.',
+              'Adapun pasang naik dan pasang surut air laut yang sangat berguna bagi petani tambak bandeng dan nelayan itu terjadi karena gaya tarik gravitasi Bulan menarik massa air di permukaan Bumi. Ketika posisi Matahari dan Bulan searah, tarikan gravitasinya menjadi lebih kuat sehingga air laut naik lebih tinggi.',
+              'Pak Hasan juga menambahkan bahwa jika pada suatu malam Purnama posisi Matahari, Bumi, dan Bulan tepat berada pada satu garis lurus, Bulan akan masuk ke dalam bayangan inti (umbra) atau bayangan kabur (penumbra) Bumi sehingga terjadilah peristiwa Gerhana Bulan—berbeda dengan Gerhana Matahari yang terjadi siang hari ketika Bulan berada di tengah.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal pesisir Sidoarjo.',
           },
@@ -236,8 +238,10 @@ export const MAPEL_IPAS: MapelData = {
           teksBacaan: {
             judul: 'Panggilan Video Siswa Porong ke Makassar dan Jayapura',
             isi: [
-              'Pada hari Sabtu pukul 08.00 WIB, kelas VI di Porong melakukan panggilan video pengamatan cuaca dengan siswa sahabat di Makassar (WITA) dan Jayapura (WIT). Ternyata saat di Sidoarjo baru pukul 08.00 pagi, teman di Makassar sudah menunjukkan pukul 09.00 WITA, dan teman di Jayapura sudah pukul 10.00 WIT.',
-              'Perbedaan dua jam antara Sidoarjo dan Jayapura terjadi karena Bumi berotasi dari barat ke timur sehingga wilayah timur Indonesia lebih dulu menghadap Matahari.',
+              'Pada hari Sabtu pukul 08.00 WIB yang cerah, siswa kelas VI di Kecamatan Porong melakukan panggilan video pengamatan langit dan cuaca bersama sekolah sahabat di Makassar dan Jayapura. Sebelum memulai panggilan, mereka menyiapkan papan tulis berisi peta pembagian tiga zona waktu di Indonesia.',
+              'Ketika layar tersambung, para siswa kaget sekaligus kagum melihat perbedaan cahaya matahari di ketiga kota. Saat jam dinding di Sidoarjo baru menunjukkan pukul 08.00 pagi WIB, teman-teman di Makassar sudah menunjukkan pukul 09.00 WITA, dan sahabat mereka di Jayapura ternyata sudah bersiap istirahat siang pada pukul 10.00 WIT.',
+              'Bu Guru menjelaskan bahwa selisih waktu dua jam antara Porong dan Jayapura tersebut membuktikan Bumi berotasi pada porosnya dari arah barat ke timur selama sekitar 24 jam. Wilayah timur Indonesia lebih dahulu menghadap sinar Matahari, sehingga pagi dan siang tiba lebih cepat di Papua dan Sulawesi dibanding Pulau Jawa.',
+              'Selain perbedaan zona waktu dan gerak semu harian Matahari, para siswa juga membahas gerak revolusi Bumi mengelilingi Matahari selama 365¼ hari yang menyebabkan pergantian musim dan tahun kabisat, serta mengenali posisi Bumi sebagai planet ketiga dalam urutan 8 planet Tata Surya sebelum Sabuk Asteroid.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal Sidoarjo.',
           },
@@ -419,8 +423,10 @@ export const MAPEL_IPAS: MapelData = {
           teksBacaan: {
             judul: 'Mengapa Atap Sekolah Memasang Panel Surya?',
             isi: [
-              'Untuk mendukung program sekolah hemat energi, beberapa atap gedung sekolah di Jawa Timur mulai dilengkapi panel surya (PLTS) yang mengubah cahaya matahari langsung menjadi energi listrik untuk lampu dan kipas kelas.',
-              'Langkah ini sangat membantu mengurangi ketergantungan pada pembangkit listrik berbahan batu bara yang merupakan sumber energi fosil tak terbarukan dan menghasilkan asap polusi.',
+              'Untuk mendukung program sekolah hemat energi di daerah beriklim cerah seperti Sidoarjo, beberapa atap gedung sekolah di Jawa Timur mulai dilengkapi panel surya (PLTS). Panel berbentuk lempengan biru gelap itu bekerja menangkap cahaya matahari dan mengubahnya langsung menjadi energi listrik untuk menyalakan lampu LED serta kipas kelas di siang hari.',
+              'Kepala sekolah menjelaskan bahwa langkah tersebut sangat membantu mengurangi ketergantungan pada pembangkit listrik tenaga uap (PLTU) berbahan baku batu bara. Batu bara, minyak bumi, dan gas alam termasuk energi fosil tak terbarukan yang terbentuk dari sisa makhluk hidup purba jutaan tahun lalu, sehingga cadangannya bisa habis sekaligus menghasilkan asap polusi udara.',
+              'Di sisi lain, pemanfaatan energi terbarukan seperti cahaya surya (PLTS), tenaga air (PLTA), angin atau bayu (PLTB), panas bumi (PLTP), serta biogas dari kotoran ternak jauh lebih ramah lingkungan karena terus diperbarui oleh alam setiap hari.',
+              'Melalui proyek pengamatan meteran listrik sekolah, siswa menyadari bahwa teknologi energi bersih tetap perlu diiringi kebiasaan hemat energi setiap hari: mematikan sakelar saat ruangan kosong, memilih lampu LED berdaya kecil, mencabut pengisi daya penuh, serta berjalan kaki atau bersepeda untuk perjalanan dekat.',
             ],
             sumber: 'Teks bacaan orisinal edukasi energi terbarukan.',
           },
@@ -574,8 +580,10 @@ export const MAPEL_IPAS: MapelData = {
           teksBacaan: {
             judul: 'Percobaan Lampu Taman Kelas VI SDN Porong',
             isi: [
-              'Pada praktik IPA di sekolah, kelompok Santi merangkai 2 baterai, kabel tembaga berisolasi plastik, sakelar, dan 2 lampu kecil secara paralel bercabang. Ketika sakelar pada cabang L1 dibuka, lampu L1 padam tetapi lampu L2 di cabang lainnya tetap menyala terang.',
-              'Di meja sebelah, kelompok Dino mencoba mendekatkan magnet batang pada paku besi, klip baja, sendok plastik, dan penghapus karet. Paku besi dan klip baja langsung menempel kuat di ujung kutub magnet karena gaya tarik magnet paling kuat berada di kedua kutubnya.',
+              'Pada praktik IPA di laboratorium kelas VI SDN Porong, setiap kelompok mendapat seperangkat baterai, kabel tembaga berisolasi plastik, sakelar, dan dua bohlam kecil. Kelompok Santi bertugas merangkai lampu taman mini menggunakan rangkaian paralel bercabang agar kedua lampu memperoleh aliran listrik yang sama terang.',
+              'Ketika sakelar pada cabang lampu L1 dibuka menjadi posisi mati (OFF), lampu L1 langsung padam, namun lampu L2 di cabang satunya tetap menyala terang tanpa terganggu. Santi pun memahami mengapa instalasi lampu di rumah tinggal dan lampu lalu lintas di Jalan Raya Porong selalu memakai rangkaian paralel, bukan rangkaian seri berderet.',
+              'Di meja sebelah, kelompok Dino mempraktikkan sifat kemagnetan dengan mendekatkan magnet batang pada paku besi, klip baja, sendok plastik, dan penghapus karet. Paku besi dan klip baja langsung tertarik kuat menempel di kedua ujung kutub magnet, sedangkan sendok plastik dan karet tidak bergerak sama sekali karena tergolong bahan nonmagnetis sekaligus isolator listrik.',
+              'Sebagai penutup praktikum, kelompok Dino juga berhasil membuktikan tiga cara membuat magnet sementara pada paku besi—yaitu menggosok searah dengan magnet tetap, induksi dari jarak dekat, serta elektromagnet memakai lilitan kawat tembaga berarus baterai.',
             ],
             sumber: 'Teks praktikum IPA orisinal siswa kelas VI SDN Porong.',
           },
@@ -788,8 +796,10 @@ export const MAPEL_IPAS: MapelData = {
           teksBacaan: {
             judul: 'Sabuk Hijau Mangrove di Pesisir Timur Sidoarjo',
             isi: [
-              'Setiap akhir pekan, komunitas pelajar pecinta alam di Sidoarjo ikut menanam bibit pohon bakau (mangrove) di kawasan pesisir timur dekat muara Kali Porong. Akar mangrove yang rapat bertindak seperti benteng alami penahan ombak sehingga daratan tambak tidak tergerus abrasi.',
-              'Selain melindungi garis pantai dari kenaikan permukaan air laut akibat pemanasan global, hutan mangrove juga menyerap gas karbon dioksida (CO₂) serta menjadi rumah bagi kepiting, udang, dan ikan kecil.',
+              'Setiap akhir pekan pada awal musim kemarau, komunitas pelajar pecinta alam di Sidoarjo ikut menanam bibit pohon bakau (mangrove) di kawasan pesisir timur dekat muara Kali Porong. Mereka berjalan menyusuri pematang tambak sambil membawa bibit muda siap tanam yang dipersiapkan bersama penyuluh lingkungan.',
+              'Menurut pendamping lapangan, akar mangrove yang kokoh dan rapat bertindak seperti benteng alami penahan ombak laut sehingga daratan tambak warga tidak terus tergerus abrasi pantai. Tanpa sabuk hijau tersebut, gelombang pasang dan naiknya permukaan air laut akibat pemanasan global dapat merusak tanggul tambak dalam hitungan musim.',
+              'Selain menjaga garis pantai, hutan mangrove juga berperan besar menyerap gas karbon dioksida (CO₂) pemicu efek rumah kaca berlebih dan menjadi habitat aman bagi kepiting, udang, serta ikan-ikan kecil berkembang biak. Pelestarian kawasan pesisir ini juga membantu menahan pencemaran air muara agar ekosistem tetap seimbang.',
+              'Pulang dari kegiatan menanam bakau, para siswa bersepakat melanjutkan gerakan Penyelamat Bumi di sekolah melalui prinsip 3R (Reduce, Reuse, Recycle), mengolah daun gugur menjadi kompos organik, dan membuat lubang biopori agar halaman sekolah bebas genangan saat hujan deras.',
             ],
             sumber: 'Teks bacaan orisinal berkonteks lokal pesisir Sidoarjo.',
           },
@@ -947,8 +957,10 @@ export const MAPEL_IPAS: MapelData = {
           teksBacaan: {
             judul: 'Laporan Percobaan Pupuk Kompos Siswa Kelas VI',
             isi: [
-              'Untuk Proyek Akhir IPAS, Lani menanam dua pot bibit cabai dengan jenis tanah dan volume air siraman yang sama (variabel kontrol). Pot A diberi pupuk kompos daun sekolah, sedangkan Pot B tanpa pupuk (variabel bebas).',
-              'Setelah dua minggu, tinggi tanaman Pot A mencapai 24 cm sementara Pot B hanya 15 cm (variabel terikat). Lani menyajikan tabel data tersebut di poster kelas secara jujur tanpa mengubah angka.',
+              'Untuk Proyek Akhir IPAS di semester genap, Lani memilih meneliti pengaruh pemberian pupuk kompos buatan sekolah terhadap kecepatan tumbuh bibit cabai. Sebelum memulai, ia menyusun rancangan metode ilmiah secara runtut mulai merumuskan masalah, menulis pertanyaan penelitian, hingga menetapkan hipotesis bahwa tanaman berpupuk kompos akan tumbuh lebih tinggi.',
+              'Agar percobaannya adil dan hasilnya sahih, Lani menyiapkan dua pot bibit cabai sejenis dengan jenis tanah yang sama, ukuran pot serupa, serta volume air siraman dan paparan cahaya matahari yang sama setiap pagi sebagai variabel kontrol. Satu-satunya perbedaan (variabel bebas) adalah Pot A diberi campuran kompos daun sekolah, sedangkan Pot B dibiarkan tanpa pupuk.',
+              'Selama dua minggu penuh, Lani rutin mengukur tinggi batang kedua tanaman dengan penggaris setiap tiga hari dan mencatat datanya di jurnal proyek. Pada hari keempat belas, tinggi tanaman Pot A mencapai 24 cm dengan daun hijau lebar, sementara Pot B hanya mencapai 15 cm sebagai variabel terikat yang diukur.',
+              'Lani menyajikan tabel serta grafik pertumbuhan tersebut ke dalam poster pameran karya kelas VI secara jujur dan objektif tanpa mengubah angka pengamatan. Di bagian refleksi, ia menarik kesimpulan bahwa hipotesisnya terbukti oleh data sekaligus mengajak warga sekolah mengolah sampah organik menjadi kompos bermanfaat.',
             ],
             sumber: 'Teks praktikum proyek IPAS orisinal.',
           },

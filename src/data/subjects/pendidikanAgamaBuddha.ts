@@ -65,8 +65,10 @@ export const MAPEL_PA_BUDDHA: MapelData = {
           teksBacaan: {
             judul: 'Hadiah Selamat dari Dita saat Lomba Cerdas Cermat',
             isi: [
-              'Dita dan Raka sama-sama berlatih keras untuk lomba cerdas cermat tingkat kecamatan di Sidoarjo. Saat pengumuman nilai, Raka meraih juara pertama sedangkan Dita memperoleh juara kedua.',
-              'Alih-alih murung atau iri, Dita langsung tersenyum tulus, menjabat tangan Raka, dan mengucapkan selamat (Mudita). Ketika melihat seorang adik kelas terjatuh di koridor sepulang acara, Dita juga sigap menolong membawakan tasnya dengan penuh belas kasih (Karuna).',
+              'Dita dan Raka sama-sama berlatih keras selama berminggu-minggu untuk mengikuti lomba cerdas cermat tingkat kecamatan di Sidoarjo. Mereka sering belajar bersama di perpustakaan sekolah dan saling menguji pemahaman materi.',
+              'Pada hari perlombaan, suasana babak final berlangsung menegangkan hingga pertanyaan terakhir. Saat dewan juri mengumumkan perolehan nilai akhir, Raka berhasil meraih juara pertama, sedangkan Dita memperoleh juara kedua dengan selisih poin yang tipis.',
+              'Alih-alih merasa murung, kecewa, atau iri hati, Dita langsung tersenyum tulus, menjabat tangan Raka, dan mengucapkan selamat atas keberhasilan sahabatnya (Mudita). Ia ikut merasa bahagia melihat usaha keras Raka membuahkan hasil terbaik.',
+              'Sepulang acara, ketika melihat seorang adik kelas terjatuh di koridor karena terburu-buru, Dita juga sigap menolong membawakan tasnya dan memastikan ia baik-baik saja dengan penuh belas kasih (Karuna). Perilaku Dita menjadi teladan indah bagi teman-teman sekolahnya.',
             ],
             sumber: 'Adaptasi Materi PA Buddha Kelas VI Kemendikbudristek',
           },
@@ -225,8 +227,10 @@ export const MAPEL_PA_BUDDHA: MapelData = {
           teksBacaan: {
             judul: 'Titik Balik Raja Ashoka Usai Perang Kalinga',
             isi: [
-              'Pada mulanya, Raja Ashoka dari Dinasti Maurya dikenal sebagai penakluk yang gagah berani namun keras. Namun setelah menyaksikan langsung ribuan korban penderitaan akibat Perang Kalinga, hatinya terguncang dan menyesal sedalam-dalamnya.',
-              'Sejak saat itu, Raja Ashoka berikrar meninggalkan perang bersenjata dan memerintah berdasarkan kasih sayang (Dhamma). Beliau mendirikan rumah sakit untuk manusia maupun hewan, menanam pohon peneduh jalan, menggali sumur umum, dan memahatkan pesan toleransi antarumat di Pilar Ashoka.',
+              'Pada mulanya, Raja Ashoka dari Dinasti Maurya dikenal luas sebagai pemimpin dan penakluk yang gagah berani namun sangat keras. Banyak wilayah berhasil dikuasainya melalui pertempuran besar yang menelan banyak korban.',
+              'Namun setelah menyaksikan langsung ribuan korban luka dan penderitaan rakyat akibat Perang Kalinga, hatinya terguncang hebat dan ia menyesal sedalam-dalamnya. Ia menyadari bahwa kemenangan yang dibangun di atas kesedihan rakyat bukanlah kejayaan sejati.',
+              'Sejak titik balik tersebut, Raja Ashoka berikrar meninggalkan perang bersenjata dan memilih memerintah berdasarkan kasih sayang serta kebijaksanaan (Dhamma). Perubahan sikapnya membawa kedamaian bagi seluruh rakyat di kerajaannya.',
+              'Untuk mewujudkan tekadnya, beliau mendirikan rumah sakit untuk manusia maupun hewan, menanam pohon peneduh di tepi jalan, menggali sumur umum bagi musafir, serta memahatkan pesan toleransi dan kerukunan antarumat beragama di Pilar Ashoka yang dikenang sepanjang sejarah.',
             ],
             sumber: 'Adaptasi Buku PA Buddha Kelas VI Kemendikbudristek',
           },

@@ -74,8 +74,10 @@ export const MAPEL_MATEMATIKA: MapelData = {
           teksBacaan: {
             judul: 'Mengemas Kardus Kerupuk Udang & Susunan Blok Satuan',
             isi: [
-              'Di ruang praktik Matematika kelas VI Porong, setiap kelompok menyiapkan 12 kubus kayu satuan dan sebuah kardus balok oleh-oleh kerupuk udang Sidoarjo berukuran panjang 20 cm, lebar 15 cm, dan tinggi 10 cm (volume 3.000 cm³).',
-              'Siswa menyusun menara bertingkat dari kubus satuan lalu menggambar bentuk 2D-nya dari tiga arah: tampak depan, tampak atas, dan tampak samping. Mereka juga membuktikan bahwa kubus memiliki tepat 11 pola jaring-jaring berbeda tanpa sisi bertumpuk.',
+              'Di ruang praktik Matematika kelas VI Porong, setiap kelompok menyiapkan 12 kubus kayu satuan dan sebuah kardus balok oleh-oleh kerupuk udang Sidoarjo berukuran panjang 20 cm, lebar 15 cm, dan tinggi 10 cm. Sebelum menghitung isinya, siswa membedakan kedua bangun itu: kubus memiliki 6 sisi persegi yang sama besar, sedangkan balok memiliki 3 pasang sisi persegi panjang yang sejajar.',
+              'Pertama, mereka menghitung kapasitas kardus kerupuk udang tersebut menggunakan rumus volume balok p × l × t, sehingga diperoleh 20 × 15 × 10 = 3.000 cm³. Dengan volume yang jelas, pemilik toko dapat memperkirakan berapa banyak kotak kecil berbentuk kubus bersisi 5 cm (volume 125 cm³) yang muat disusun rapi di dalamnya tanpa ruang kosong tersisa.',
+              'Selanjutnya, siswa menyusun menara bertingkat dari kubus satuan lalu menggambar proyeksi 2D-nya dari tiga arah pandang: tampak depan untuk melihat lebar dan tinggi, tampak atas seperti dilihat dari drone, dan tampak samping yang sering menyembunyikan tumpukan lebih rendah di belakangnya.',
+              'Pada tahap akhir penguraian, setiap kelompok menggunting sebuah kotak kemasan bekas sepanjang rusuknya hingga rata di meja dan membuktikan bahwa kubus memiliki tepat 11 pola jaring-jaring berbeda—mulai pola 1-4-1 hingga 3-3—tanpa ada dua sisi persegi yang saling bertumpuk saat dilipat kembali.',
             ],
             sumber: 'Teks praktikum Matematika orisinal konteks Sidoarjo/Porong.',
           },
@@ -321,8 +323,10 @@ export const MAPEL_MATEMATIKA: MapelData = {
           teksBacaan: {
             judul: 'Membaca Denah Berpetak Menuju Candi Pari Porong',
             isi: [
-              'Untuk kegiatan belajar luar kelas di Kecamatan Porong, Pak Guru membagikan peta berpetak kolom A–E dan baris 1–5. Sekolah ditandai di titik (A, 2) dan situs bersejarah Candi Pari ditandai di titik (D, 5).',
-              'Mengikuti aturan "jalan mendatar dulu, baru naik ke atas", siswa menghitung jalur terpendek sepanjang garis petak: bergerak 3 petak ke kanan (timur) dari A ke D, lalu 3 petak ke atas (utara) dari 2 ke 5, sehingga total jaraknya 6 petak.',
+              'Untuk kegiatan belajar luar kelas di Kecamatan Porong, Pak Guru membagikan peta berpetak dengan sumbu mendatar kolom huruf A sampai E dan sumbu tegak baris angka 1 sampai 5. Setiap kelompok diminta menandai lokasi penting di lingkungan sekitar agar terbiasa membaca denah secara akurat dan tidak salah membaca arah mata angin.',
+              'Pada peta tersebut, gedung Sekolah ditandai di titik (A, 2), pasar rakyat berada di (C, 2), dan situs bersejarah Candi Pari ditandai di titik (D, 5). Pak Guru selalu menekankan aturan baku membaca peta berpetak: baca sumbu mendatar (horizontal) lebih dulu, barulah sumbu tegak (vertikal), sehingga tidak pernah tertukar menjadi (2, A).',
+              'Mengikuti prinsip "jalan mendatar dulu, baru naik ke atas", siswa menghitung jalur terpendek sepanjang garis petak dari Sekolah menuju Candi Pari: bergerak 3 petak ke kanan (arah timur) dari kolom A ke D, lalu 3 petak ke atas (arah utara) dari baris 2 ke 5, sehingga total jarak tempuhnya tepat 6 petak.',
+              'Para siswa juga menemukan bahwa jalur terpendek 6 petak tidak hanya satu rute; mereka bisa berbelok lewat pasar di (C, 2) ataupun naik ke utara lebih dahulu sebelum berbelok ke timur, selama tetap menyusuri garis kotak dan tidak memotong miring.',
             ],
             sumber: 'Teks bacaan SIBER berbasis konteks lokal Porong.',
           },
@@ -482,8 +486,10 @@ export const MAPEL_MATEMATIKA: MapelData = {
           teksBacaan: {
             judul: 'Roda Putar Undian di Bazar Sekolah Kelas VI',
             isi: [
-              'Saat bazar kewirausahaan kelas VI di Porong, kelompok Rina membuat roda putar berhadiah pembatas buku. Roda dibagi 8 juring sama besar: 4 berwarna hijau dan 4 berwarna biru, sehingga peluang masing-masing warna sama-sama 4/8 atau 1/2 (adil).',
-              'Di sebelahnya ada kantong tertutup berisi 7 kelereng merah, 2 biru, dan 1 hijau. Rina menjelaskan bahwa terambilnya kelereng merah berada di kategori sangat mungkin (7/10), sedangkan kelereng kuning bernilai 0 (tidak mungkin) karena tidak ada di kantong.',
+              'Saat bazar kewirausahaan kelas VI di Porong, kelompok Rina membuat stan permainan matematika dengan roda putar berhadiah pembatas buku buatan tangan. Roda putar itu dibagi tepat menjadi 8 juring sama besar: 4 juring berwarna hijau untuk Pemain A dan 4 juring berwarna biru untuk Pemain B.',
+              'Sebelum stan dibuka, Bu Guru meminta kelompok Rina mengecek keadilan permainan memakai konsep skala peluang. Karena masing-masing warna menempati 4 dari 8 bagian sama besar, peluang menang kedua pemain bernilai sama, yaitu 4/8 atau 1/2 (sama mungkin), sehingga permainan dinyatakan adil tanpa menguntungkan satu pihak.',
+              'Di meja sebelahnya terdapat kantong kain tertutup berisi 10 kelereng dengan rincian 7 kelereng merah, 2 biru, dan 1 hijau. Rina menjelaskan kepada pengunjung bazar bahwa terambilnya kelereng merah memiliki peluang 7/10 sehingga berada pada kategori sangat mungkin terjadi dibanding biru (2/10) maupun hijau (1/10).',
+              'Ketika seorang adik kelas menanyakan peluang terambilnya kelereng kuning dari kantong itu, Rina tersenyum dan menjelaskan nilainya adalah 0 atau tidak mungkin terjadi karena tidak ada satu pun kelereng kuning di dalam kantong—berkebalikan dengan kejadian pasti yang bernilai 1.',
             ],
             sumber: 'Teks bacaan Matematika orisinal berbasis kegiatan sekolah.',
           },
@@ -665,8 +671,10 @@ export const MAPEL_MATEMATIKA: MapelData = {
           teksBacaan: {
             judul: 'Panen Bandeng dan Latihan Soal Kelas VI Porong',
             isi: [
-              'Kelompok belajar MauPintar di Kecamatan Porong mencatat skor latihan Matematika tujuh siswa berturut-turut: 70, 80, 90, 80, 100, 80, dan 60. Mereka juga mengukur kaleng kerupuk udang berbentuk tabung berjari-jari 7 cm dan tinggi 20 cm.',
-              'Dengan mengurutkan skor menjadi 60, 70, 80, 80, 80, 90, 100, langsung terlihat bahwa nilai yang paling sering muncul (modus) dan nilai tengah (median) adalah 80, sedangkan rata-ratanya (mean) adalah 560 ÷ 7 = 80.',
+              'Kelompok belajar MauPintar di Kecamatan Porong mengadakan latihan terpadu persiapan ujian sekolah yang memadukan soal statistika dan bangun ruang sisi lengkung. Mereka mencatat skor latihan tujuh siswa secara berurutan sesuai absen: 70, 80, 90, 80, 100, 80, dan 60.',
+              'Untuk mencari nilai pemusatan data tanpa keliru, para siswa terlebih dahulu mengurutkan seluruh skor dari yang terkecil ke terbesar menjadi 60, 70, 80, 80, 80, 90, 100. Dari urutan itu langsung terlihat bahwa nilai yang paling sering muncul (modus) adalah 80 karena muncul tiga kali, dan nilai tengah (median) pada urutan keempat juga bernilai 80.',
+              'Selanjutnya mereka menjumlahkan ketujuh nilai tersebut dan memperoleh total 560, lalu membaginya dengan banyak siswa (7) sehingga didapat rata-rata (mean) sebesar 560 ÷ 7 = 80. Mereka juga mengingatkan diri sendiri bahwa jika jumlah data genap, median diambil dari rata-rata dua nilai tengah setelah diurutkan.',
+              'Di bagian kedua latihan, kelompok itu mengukur kaleng kerupuk udang berbentuk tabung berjari-jari 7 cm dan tinggi 20 cm. Karena jari-jarinya kelipatan 7, mereka memakai π = 22/7 sehingga volume kaleng dihitung cepat menjadi (22/7) × 7 × 7 × 20 = 3.080 cm³, serta mengetahui bahwa volume kerucut berukuran alas dan tinggi sama hanyalah sepertiganya.',
             ],
             sumber: 'Teks soal cerita kontekstual MauPintar Porong.',
           },

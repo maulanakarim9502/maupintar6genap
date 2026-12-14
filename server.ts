@@ -55,26 +55,58 @@ function verifyPasscode(input: string): boolean {
   return a.length === b.length && crypto.timingSafeEqual(a, b);
 }
 
-// In-memory teacher session tokens (Bearer token held only in client React memory)
+// Teacher session tokens: stateless HMAC-SHA256 signed (works across Vercel serverless instances) + revocation tracking
 const SESSION_TTL_MS = 2 * 60 * 60 * 1000; // 2 hours
-const teacherSessions = new Map<string, { expiresAt: number }>();
+const revokedTokens = new Set<string>();
+
+function getSessionSigningKey(): Buffer {
+  const envSecret = process.env.SESSION_SECRET?.trim();
+  if (envSecret && envSecret.length > 0) {
+    return crypto.createHash('sha256').update(envSecret).digest();
+  }
+  return crypto
+    .createHmac('sha256', DEFAULT_DIGEST_HEX)
+    .update(process.env.TEACHER_PASSCODE || DEFAULT_SALT)
+    .digest();
+}
+
+function signTokenPayload(payloadB64: string): string {
+  return crypto.createHmac('sha256', getSessionSigningKey()).update(payloadB64).digest('base64url');
+}
 
 function issueTeacherToken(): string {
-  const token = crypto.randomBytes(32).toString('hex');
-  teacherSessions.set(token, { expiresAt: Date.now() + SESSION_TTL_MS });
-  return token;
+  const payload = {
+    exp: Date.now() + SESSION_TTL_MS,
+    jti: crypto.randomBytes(12).toString('hex'),
+  };
+  const payloadB64 = Buffer.from(JSON.stringify(payload)).toString('base64url');
+  const sig = signTokenPayload(payloadB64);
+  return `${payloadB64}.${sig}`;
 }
 
 function validateBearerToken(authHeader?: string): string | null {
   if (!authHeader || !authHeader.startsWith('Bearer ')) return null;
   const token = authHeader.slice(7).trim();
-  const entry = teacherSessions.get(token);
-  if (!entry) return null;
-  if (Date.now() > entry.expiresAt) {
-    teacherSessions.delete(token);
+  if (!token || revokedTokens.has(token)) return null;
+  const parts = token.split('.');
+  if (parts.length !== 2) return null;
+  const [payloadB64, sigB64] = parts;
+  if (!payloadB64 || !sigB64) return null;
+
+  const expectedSig = signTokenPayload(payloadB64);
+  const a = Buffer.from(sigB64);
+  const b = Buffer.from(expectedSig);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
+
+  try {
+    const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf8')) as { exp?: number };
+    if (typeof parsed.exp !== 'number' || Date.now() > parsed.exp) {
+      return null;
+    }
+    return token;
+  } catch {
     return null;
   }
-  return token;
 }
 
 function requireTeacher(req: express.Request, res: express.Response, next: express.NextFunction) {
@@ -177,7 +209,7 @@ app.get('/api/teacher/session', (req, res) => {
 
 app.post('/api/teacher/logout', (req, res) => {
   const token = validateBearerToken(req.headers.authorization);
-  if (token) teacherSessions.delete(token);
+  if (token) revokedTokens.add(token);
   res.json({ ok: true });
 });
 
@@ -259,6 +291,7 @@ app.post('/api/exam/grade', (req, res) => {
       isCorrect,
       pembahasan: q.pembahasan,
       level: q.level,
+      hots: q.hots,
     };
   });
 
@@ -290,7 +323,7 @@ app.post('/api/proctor/analyze', async (req, res) => {
   const body = req.body || {};
   const telemetry = {
     answeredCount: Number(body.answeredCount) || 0,
-    totalQuestions: Number(body.totalQuestions) || 20,
+    totalQuestions: Number(body.totalQuestions) || 25,
     elapsedSec: Number(body.elapsedSec) || 0,
     avgSecPerQuestion: Number(body.avgSecPerQuestion) || 0,
     fastAnswersUnder3Sec: Number(body.fastAnswersUnder3Sec) || 0,
@@ -605,4 +638,9 @@ async function startServer() {
   });
 }
 
-startServer();
+if (!process.env.VERCEL && !process.env.VERCEL_ENV) {
+  startServer();
+}
+
+export { app };
+export default app;

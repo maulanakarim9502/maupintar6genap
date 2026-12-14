@@ -73,8 +73,10 @@ export const MAPEL_PLH: MapelData = {
           teksBacaan: {
             judul: 'Aksi Bank Sampah dan Biopori di Sekolah Adiwiyata Porong',
             isi: [
-              'Setiap Jumat pagi, kader lingkungan kelas VI menimbang setoran botol plastik bersih dan kardus lipat dari tiap kelas di Bank Sampah sekolah. Sebelum disetor, botol dikosongkan dan tutupnya dipilah agar mudah didaur ulang.',
-              'Sementara itu, regu kebun memasukkan daun mangga gugur ke delapan lubang biopori di taman sekolah supaya halaman tidak tergenang saat hujan deras sekaligus menghasilkan kompos subur.',
+              'Setiap Jumat pagi sebelum kegiatan olahraga bersama dimulai, para kader lingkungan kelas VI di sebuah SD Adiwiyata Porong bersiap di pos Bank Sampah sekolah. Mereka menimbang setoran botol plastik minuman bersih dan kardus bekas yang sudah dilipat rapi dari masing-masing kelas, lalu mencatat perolehan saldo ke buku tabungan lingkungan.',
+              'Sebelum diterima ke wadah daur ulang berwarna kuning, botol plastik harus dikosongkan dari sisa air serta dilepas tutupnya agar nilai jual dan mutu daur ulangnya meningkat. Siswa juga memisahkan limbah berbahaya seperti baterai jam dinding bekas ke tempat sampah merah khusus B3 supaya tidak mencemari tanah sekolah.',
+              'Di sisi lain halaman, regu kebun mengumpulkan daun mangga dan ranting kecil yang gugur untuk dimasukkan ke delapan lubang resapan biopori dan komposter kelas. Sampah organik dari wadah hijau tersebut akan diurai secara alami oleh cacing tanah dan mikroorganisme hingga berubah menjadi pupuk kompos subur bagi tanaman obat keluarga.',
+              'Berkat kebiasaan memilah sampah sejak dari sumber dan membawa kotak bekal serta botol minum sendiri (prinsip Reduce dan Reuse), halaman sekolah tidak lagi tergenang air saat hujan lebat. Seluruh warga sekolah merasakan suasana belajar yang bersih, sejuk, dan bebas dari timbunan sampah plastik.',
             ],
             sumber: 'Teks bacaan SIBER berbasis program Adiwiyata Sidoarjo.',
           },
@@ -245,8 +247,10 @@ export const MAPEL_PLH: MapelData = {
           teksBacaan: {
             judul: 'Kunjungan Edukasi Mangrove Pesisir Tlocor Sidoarjo',
             isi: [
-              'Siswa kelas VI mengikuti wisata edukasi menanam bibit mangrove di kawasan pesisir Tlocor, Jabon, Sidoarjo. Pemandu menunjukkan akar tunjang pohon bakau yang kokoh menahan hantaman gelombang air laut agar tambak warga tidak terkena abrasi.',
-              'Selain itu, di sela akar mangrove terlihat banyak kepiting bakau dan anak ikan bandeng berlindung. Siswa sadar bahwa menjaga kelestarian mangrove berarti ikut menjaga ekonomi petambak pesisir Sidoarjo.',
+              'Pagi itu rombongan siswa kelas VI mengikuti kegiatan wisata edukasi lingkungan dengan menanam ratusan bibit pohon bakau atau mangrove di kawasan pesisir Tlocor, Kecamatan Jabon, Kabupaten Sidoarjo. Setibanya di lokasi dermaga pesisir, pemandu lapangan mengajak siswa mengamati deretan akar tunjang pohon bakau yang mencengkeram kuat tanah lumpur pasang surut.',
+              'Pemandu menjelaskan bahwa sabuk hijau hutan mangrove bekerja sebagai benteng alami yang meredam hantaman gelombang laut sehingga tanggul tambak milik warga pesisir terlindung dari bahaya pengikisan pantai atau abrasi. Selain menahan ombak, ekosistem bakau yang lebat juga membantu menyaring lumpur sungai dan mencegah masuknya intrusi air laut asin ke sumur penduduk.',
+              'Ketika berjalan menyusuri jembatan kayu di sela-sela rimbunan mangrove, siswa melihat langsung banyak kepiting bakau merayap di akar serta anak ikan bandeng dan udang kecil berlindung di perairan payau yang tenang. Mereka juga belajar bahwa kawasan bakau mampu menyerap gas karbon dioksida berkali-kali lipat lebih banyak daripada hutan daratan biasa.',
+              'Pengalaman langsung di pesisir Tlocor menumbuhkan kesadaran mendalam bagi para siswa bahwa menjaga kelestarian mangrove berarti ikut menjaga sumber penghidupan para petambak Sidoarjo. Sepulang kunjungan, mereka berjanji menerapkan aksi konservasi sehari-hari dengan tidak membuang sampah plastik ke sungai, menutup keran air rapat, serta mematikan lampu kelas yang tidak dipakai.',
             ],
             sumber: 'Teks bacaan SIBER berbasis lingkungan pesisir Kabupaten Sidoarjo.',
           },

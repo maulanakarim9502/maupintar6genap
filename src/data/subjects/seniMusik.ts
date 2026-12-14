@@ -72,8 +72,10 @@ export const MAPEL_SENI_MUSIK: MapelData = {
           teksBacaan: {
             judul: 'Latihan Solfeggio Paduan Suara Kelas VI',
             isi: [
-              'Bu Laras memulai latihan paduan suara dengan pemanasan pernapasan diafragma. Siswa diminta meletakkan tangan di perut bawah agar terasa mengembang saat menghirup napas dan bahu tetap rileks.',
-              'Setelah itu mereka membaca tangga nada C Mayor 1-2-3-4-5-6-7-1 tinggi sambil berlatih artikulasi huruf hidup A-I-U-E-O sebelum menyanyikan lagu wajib Syukur dengan nuansa khidmat.',
+              'Sore itu Bu Laras memulai latihan tim paduan suara kelas VI di ruang kesenian dengan sesi pemanasan vokal dan teknik pernapasan diafragma. Setiap siswa diminta meletakkan telapak tangan di perut bagian bawah supaya terasa mengembang teratur ketika menghirup udara sementara posisi kedua bahu tetap santai dan tidak terangkat ke atas.',
+              'Dengan topangan napas diafragma yang stabil, suara nyanyian tidak terdengar tercekik di tenggorokan saat menjangkau nada-nada tinggi. Selanjutnya seluruh siswa melafalkan latihan solfeggio membaca tangga nada diatonis C Mayor dengan notasi angka 1-2-3-4-5-6-7-1 tinggi sambil menjaga ketepatan tinggi rendah nada (intonasi) pada setiap ketukan.',
+              'Bu Laras juga melatih kejelasan pengucapan huruf hidup A-I-U-E-O dan konsonan (artikulasi) serta memandu letak pengambilan napas yang benar sesuai pemenggalan kalimat syair (phrasering). Berbekal teknik tersebut, lirik lagu daerah Jawa Timur seperti Rek Ayo Rek maupun lagu wajib nasional dapat terdengar jelas sampai kursi penonton paling belakang.',
+              'Pada akhir sesi latihan, para siswa membandingkan suasana dua karakter tangga nada berbeda. Ketika menyanyikan lagu Maju Tak Gentar bertangga nada diatonis mayor suasana terasa riang dan bersemangat, sedangkan saat membawakan lagu Syukur bertangga nada diatonis minor seluruh kelas menjiwainya dengan penghayatan yang lembut, syahdu, dan penuh rasa khidmat.',
             ],
             sumber: 'Teks bacaan SIBER berbasis kegiatan seni musik sekolah.',
           },
@@ -245,8 +247,10 @@ export const MAPEL_SENI_MUSIK: MapelData = {
           teksBacaan: {
             judul: 'Pertunjukan Ansambel Lagu Daerah di Aula Sekolah',
             isi: [
-              'Regu musik kelas VI tampil membawakan lagu daerah di aula. Tiga siswa meniup pianika memainkan melodi utama lagu, satu siswa mengiringi akor dengan gitar akustik, dan dua siswa memukul kendang serta marakas untuk menjaga ketukan birama.',
-              'Selama tampil, seluruh pemain selalu menatap gerakan tangan dirigen sehingga tempo awal hingga penutup tetap kompak dan seimbang.',
+              'Dalam rangka memeriahkan pentas seni akhir semester, regu musik kelas VI tampil membawakan aransemen lagu daerah Nusantara di aula utama sekolah. Kelompok tersebut membentuk ansambel campuran yang memadukan beberapa alat musik dengan pembagian fungsi yang jelas agar bunyinya terdengar harmonis dan tidak saling menenggelamkan.',
+              'Di barisan depan, tiga siswa meniup pianika secara kompak untuk membawakan rangkaian nada atau melodi utama lagu sebagai bagian alat musik melodis. Di samping mereka, seorang siswa memetik gitar akustik yang berfungsi sebagai alat musik harmonis guna mengisi akor pengiring sehingga suara melodi terdengar lebih kaya dan berpadu hangat.',
+              'Sementara itu di barisan belakang, dua siswa memainkan kendang dan marakas buatan dari botol berisi biji-bijian sebagai kelompok alat musik ritmis. Meskipun tidak memiliki tangga nada do-re-mi seperti pianika, instrumen ritmis memegang peran vital mengawal kestabilan irama serta menjaga ketukan birama dari bait pembuka sampai penutup lagu.',
+              'Sepanjang pementasan berlangsung, seluruh anggota regu selalu mengarahkan pandangannya kepada ayunan tangan seorang dirigen di depan panggung. Berkat kepatuhan menjaga tempo, keseimbangan volume antarpemain, serta kebersihan merawat alat tiup setelah dipakai, pementasan ansambel campuran tersebut mendapat tepuk tangan meriah dari seluruh hadirin.',
             ],
             sumber: 'Teks bacaan SIBER berbasis kegiatan pentas musik kelas VI.',
           },

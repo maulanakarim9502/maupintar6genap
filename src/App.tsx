@@ -449,7 +449,7 @@ export default function App() {
                   Belajar, Hafalkan, Tulis Ulang, dan Jujur Berujian!
                 </h1>
                 <p className="text-sm sm:text-base text-stone-700 dark:text-slate-300 leading-relaxed max-w-xl">
-                  Seluruh <strong>{stats.totalMapel} mata pelajaran</strong> untuk SD/MI Negeri, Swasta, Sekolah Keagamaan, &amp; Madrasah (<strong>{stats.totalBab} bab</strong> Kelas 6 Semester Genap) lengkap dengan bacaan SIBER, kotak Hafalkan, 10 soal uraian, dan 20 soal pilihan ganda ber-lockdown ketat.
+                  Seluruh <strong>{stats.totalMapel} mata pelajaran</strong> untuk SD/MI Negeri, Swasta, Sekolah Keagamaan, &amp; Madrasah (<strong>{stats.totalBab} bab</strong> Kelas 6 Semester Genap) lengkap dengan bacaan SIBER, kotak Hafalkan, 10 soal uraian, dan 25 soal pilihan ganda (termasuk HOTS &amp; bacaan panjang) ber-lockdown ketat.
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <button
@@ -684,7 +684,7 @@ export default function App() {
                       />
                       <div className="p-5 space-y-2">
                         <p className="text-xs font-bold text-stone-500 dark:text-slate-400">
-                          {m.bab.length} Bab · {subIds.length * 20} PG · {subIds.length * 10} Uraian
+                          {m.bab.length} Bab · {subIds.length * 25} PG · {subIds.length * 10} Uraian
                           {m.jenisSekolah ? ` · ${m.jenisSekolah}` : ''}
                         </p>
                         <h2 className="font-pixel text-base leading-snug text-stone-900 dark:text-white">
@@ -777,7 +777,7 @@ export default function App() {
                     </div>
                     <p className="text-sm text-stone-600 dark:text-slate-300">{b.ringkasan}</p>
                     <div className="text-xs font-mono-num text-stone-500 dark:text-slate-400 pt-2 border-t border-stone-200 dark:border-slate-800">
-                      {b.subBab.length * 20} Soal PG · {b.subBab.length * 10} Uraian · Skor terbaik:{' '}
+                      {b.subBab.length * 25} Soal PG · {b.subBab.length * 10} Uraian · Skor terbaik:{' '}
                       <strong>{bestScore > 0 ? bestScore : '-'}</strong>
                     </div>
                   </button>

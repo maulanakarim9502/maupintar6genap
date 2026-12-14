@@ -65,8 +65,10 @@ export const MAPEL_BAHASA_ARAB: MapelData = {
           teksBacaan: {
             judul: "Hiwar (Percakapan) Singkat Tema Al-'Uthlah (Liburan)",
             isi: [
-              'حَسَنُ : السَّلَامُ عَلَيْكُمْ يَا أَحْمَدُ، إِلَى أَيْنَ ذَهَبْتَ فِي العُطْلَةِ؟ (Hasan: Assalamu’alaikum Ahmad, ke mana kamu pergi saat liburan?)',
-              'أَحْمَدُ : وَعَلَيْكُمُ السَّلَامُ، ذَهَبْتُ مَعَ أُسْرَتِي إِلَى حَدِيْقَةِ الحَيَوَانَاتِ بِالحَافِلَةِ. رَأَيْنَا هُنَاكَ فِيْلًا كَبِيْرًا وَأَسَدًا. (Ahmad: Wa’alaikumussalam, saya pergi bersama keluargaku ke kebun binatang naik bus. Kami melihat gajah besar dan singa di sana.)',
+              'حَسَنُ : السَّلَامُ عَلَيْكُمْ يَا أَحْمَدُ، إِلَى أَيْنَ ذَهَبْتَ فِي العُطْلَةِ المَاضِيَةِ؟ (Hasan: Assalamu’alaikum wahai Ahmad, ke mana kamu pergi pada hari liburan yang lalu?)',
+              'أَحْمَدُ : وَعَلَيْكُمُ السَّلَامُ، ذَهَبْتُ مَعَ أُسْرَتِي إِلَى حَدِيْقَةِ الحَيَوَانَاتِ بِالحَافِلَةِ. رَأَيْنَا هُنَاكَ فِيْلًا كَبِيْرًا وَأَسَدًا وَزَرَافَةً طَوِيْلَةً. (Ahmad: Wa’alaikumussalam, saya pergi bersama keluargaku ke kebun binatang dengan naik bus. Kami melihat di sana gajah yang besar, singa, dan jerapah yang tinggi.)',
+              'حَسَنُ : مَا شَاءَ اللهُ! وَمَاذَا فَعَلْتَ بَعْدَ النُّزْهَةِ؟ هَلْ ذَهَبْتَ إِلَى شَاطِئِ البَحْرِ أَوْ الجَبَلِ أَيْضًا؟ (Hasan: MasyaAllah! Dan apa yang kamu lakukan setelah rekreasi? Apakah kamu juga pergi ke pantai atau gunung?)',
+              'أَحْمَدُ : نَعَمْ، فِي اليَوْمِ الثَّانِي ذَهَبْنَا إِلَى شَاطِئِ البَحْرِ لِنَرَى السَّمَكَ وَالأَمْوَاجَ، ثُمَّ رَجَعْتُ إِلَى البَيْتِ لِأُسَاعِدَ أُمِّي وَأَقْرَأَ الكُتُبَ النَّافِعَةَ. (Ahmad: Ya, pada hari kedua kami pergi ke tepi pantai untuk melihat ikan dan ombak, kemudian saya pulang ke rumah untuk membantu ibu dan membaca buku yang bermanfaat.)',
             ],
             sumber: 'Adaptasi Buku Bahasa Arab MI Kelas VI KMA 183 Kemenag RI',
           },
@@ -231,8 +233,10 @@ export const MAPEL_BAHASA_ARAB: MapelData = {
           teksBacaan: {
             judul: 'Catatan Harian Yusuf: Kemarin, Sekarang, dan Pesan Guru',
             isi: [
-              'أَمْسِ ذَهَبَ يُوْسُفُ إِلَى المَكْتَبَةِ وَقَرَأَ كِتَابَ التَّارِيْخِ. (Kemarin Yusuf telah pergi ke perpustakaan dan telah membaca buku sejarah.)',
-              'الآنَ يَكْتُبُ يُوْسُفُ خُلَاصَةَ الدَّرْسِ فِي الفَصْلِ، ثُمَّ قَالَ الأُسْتَاذُ: اِقْرَأْ كِتَابَكَ بِاجْتِهَادٍ! (Sekarang Yusuf sedang menulis ringkasan pelajaran di kelas, lalu guru berkata: Bacalah bukumu dengan sungguh-sungguh!)',
+              'أَمْسِ ذَهَبَ يُوْسُفُ إِلَى المَكْتَبَةِ المَدْرَسِيَّةِ وَقَرَأَ كِتَابَ التَّارِيْخِ الإِسْلَامِيِّ مَعَ صَدِيْقِهِ. (Kemarin Yusuf telah pergi ke perpustakaan madrasah dan telah membaca buku sejarah Islam bersama temannya—menggunakan Fi’il Madhi untuk peristiwa yang sudah selesai dikerjakan.)',
+              'الآنَ يَجْلِسُ يُوْسُفُ عَلَى الكُرْسِيِّ وَيَكْتُبُ خُلَاصَةَ الدَّرْسِ فِي الفَصْلِ الدِّرَاسِيِّ بِهُدُوْءٍ. (Sekarang Yusuf sedang duduk di atas kursi dan sedang menulis ringkasan pelajaran di dalam ruang kelas dengan tenang—kata kerja diawali huruf ي sebagai penanda Fi’il Mudhari’.)',
+              'نَحْنُ نَتَعَلَّمُ اللُّغَةَ العَرَبِيَّةَ كُلَّ يَوْمٍ وَأَنَا أَكْتُبُ المُفْرَدَاتِ الجَدِيْدَةَ فِي الدَّفْتَرِ لِأَفْهَمَ القُرْآنَ الكَرِيْمَ. (Kami sedang belajar bahasa Arab setiap hari dan saya menulis kosakata baru di buku tulis agar memahami Al-Qur’an—memakai awalan ن untuk nahnu dan أ untuk ana.)',
+              'ثُمَّ دَخَلَ الأُسْتَاذُ الفَصْلَ وَقَالَ لِلتَّلَامِيْذِ: يَا يُوْسُفُ، اِقْرَأْ كِتَابَكَ بِاجْتِهَادٍ وَاُكْتُبْ وَاجِبَكَ بِخَطٍّ جَمِيْلٍ! (Kemudian guru masuk kelas dan berkata kepada para siswa: Wahai Yusuf, bacalah bukumu dengan sungguh-sungguh dan tulislah tugasmu dengan tulisan yang indah—menggunakan Fi’il Amr berakhiran sukun.)',
             ],
             sumber: 'Adaptasi Buku Bahasa Arab MI Kelas VI KMA 183 Kemenag RI',
           },
