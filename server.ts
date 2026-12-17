@@ -1,6 +1,7 @@
 import 'dotenv/config';
 import crypto from 'crypto';
 import express from 'express';
+import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI, ThinkingLevel, Type } from '@google/genai';
@@ -70,21 +71,106 @@ function getSessionSigningKey(): Buffer {
     .digest();
 }
 
+function loadFirebaseApiKey(): string {
+  const candidates = [
+    path.resolve(__dirname, 'firebase-applet-config.json'),
+    path.resolve(process.cwd(), 'firebase-applet-config.json'),
+  ];
+  for (const filePath of candidates) {
+    try {
+      if (fs.existsSync(filePath)) {
+        const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8')) as { apiKey?: string };
+        if (parsed.apiKey) return parsed.apiKey.trim();
+      }
+    } catch {
+      // try next path
+    }
+  }
+  return (process.env.FIREBASE_WEB_API_KEY || '').trim();
+}
+
+const ALLOWED_TEACHER_EMAIL = (process.env.TEACHER_EMAIL || 'maulanakarim9502@gmail.com')
+  .trim()
+  .toLowerCase();
+
+async function verifyTeacherGoogleIdToken(
+  idToken: string
+): Promise<{ ok: boolean; email?: string; error?: string; status?: number }> {
+  if (typeof idToken !== 'string' || idToken.trim().length < 20) {
+    return { ok: false, status: 400, error: 'Token login Google tidak valid.' };
+  }
+  const apiKey = loadFirebaseApiKey();
+  if (!apiKey) {
+    return { ok: false, status: 503, error: 'Konfigurasi Firebase Auth belum tersedia di server.' };
+  }
+
+  try {
+    const resp = await fetch(
+      `https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${encodeURIComponent(apiKey)}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ idToken: idToken.trim() }),
+      }
+    );
+    const data = (await resp.json().catch(() => null)) as {
+      users?: Array<{ email?: string; emailVerified?: boolean }>;
+      error?: { message?: string };
+    } | null;
+
+    if (!resp.ok || !data?.users?.length) {
+      return {
+        ok: false,
+        status: 401,
+        error: 'Sesi Google tidak valid atau kedaluwarsa. Silakan masuk ulang.',
+      };
+    }
+
+    const user = data.users[0];
+    const email = (user.email || '').trim().toLowerCase();
+    if (!email || !user.emailVerified) {
+      return {
+        ok: false,
+        status: 403,
+        error: 'Email Google belum terverifikasi.',
+      };
+    }
+    if (email !== ALLOWED_TEACHER_EMAIL) {
+      return {
+        ok: false,
+        status: 403,
+        error: `Akun Google (${email}) tidak memiliki izin Mode Guru. Gunakan akun guru terdaftar atau sandi guru.`,
+      };
+    }
+    return { ok: true, email };
+  } catch {
+    return {
+      ok: false,
+      status: 502,
+      error: 'Gagal memverifikasi akun Google dengan server autentikasi.',
+    };
+  }
+}
+
 function signTokenPayload(payloadB64: string): string {
   return crypto.createHmac('sha256', getSessionSigningKey()).update(payloadB64).digest('base64url');
 }
 
-function issueTeacherToken(): string {
+function issueTeacherToken(meta?: { email?: string; method?: 'passcode' | 'google' }): string {
   const payload = {
     exp: Date.now() + SESSION_TTL_MS,
     jti: crypto.randomBytes(12).toString('hex'),
+    email: meta?.email || undefined,
+    method: meta?.method || 'passcode',
   };
   const payloadB64 = Buffer.from(JSON.stringify(payload)).toString('base64url');
   const sig = signTokenPayload(payloadB64);
   return `${payloadB64}.${sig}`;
 }
 
-function validateBearerToken(authHeader?: string): string | null {
+function parseValidatedToken(
+  authHeader?: string
+): { token: string; email?: string; method?: string } | null {
   if (!authHeader || !authHeader.startsWith('Bearer ')) return null;
   const token = authHeader.slice(7).trim();
   if (!token || revokedTokens.has(token)) return null;
@@ -99,14 +185,22 @@ function validateBearerToken(authHeader?: string): string | null {
   if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
 
   try {
-    const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf8')) as { exp?: number };
+    const parsed = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf8')) as {
+      exp?: number;
+      email?: string;
+      method?: string;
+    };
     if (typeof parsed.exp !== 'number' || Date.now() > parsed.exp) {
       return null;
     }
-    return token;
+    return { token, email: parsed.email, method: parsed.method };
   } catch {
     return null;
   }
+}
+
+function validateBearerToken(authHeader?: string): string | null {
+  return parseValidatedToken(authHeader)?.token || null;
 }
 
 function requireTeacher(req: express.Request, res: express.Response, next: express.NextFunction) {
@@ -179,11 +273,38 @@ app.post('/api/teacher/login', (req, res) => {
     return;
   }
   clearAttempts(ip);
-  const token = issueTeacherToken();
-  res.json({ ok: true, token, expiresInMs: SESSION_TTL_MS });
+  const token = issueTeacherToken({ method: 'passcode' });
+  res.json({ ok: true, token, expiresInMs: SESSION_TTL_MS, authMethod: 'passcode' });
 });
 
-app.post('/api/teacher/verify-unlock', (req, res) => {
+app.post('/api/teacher/google-login', async (req, res) => {
+  const ip = req.ip || 'unknown';
+  const rl = checkRateLimit(ip);
+  if (!rl.allowed) {
+    res.status(429).json({
+      error: `Terlalu banyak percobaan login. Tunggu ${rl.waitSec} detik sebelum mencoba lagi.`,
+    });
+    return;
+  }
+  const idToken = typeof req.body?.idToken === 'string' ? req.body.idToken : '';
+  const check = await verifyTeacherGoogleIdToken(idToken);
+  if (!check.ok) {
+    recordFailedAttempt(ip);
+    res.status(check.status || 401).json({ error: check.error || 'Login Google guru gagal.' });
+    return;
+  }
+  clearAttempts(ip);
+  const token = issueTeacherToken({ email: check.email, method: 'google' });
+  res.json({
+    ok: true,
+    token,
+    expiresInMs: SESSION_TTL_MS,
+    email: check.email,
+    authMethod: 'google',
+  });
+});
+
+app.post('/api/teacher/verify-unlock', async (req, res) => {
   const ip = req.ip || 'unknown';
   const rl = checkRateLimit(ip);
   if (!rl.allowed) {
@@ -192,6 +313,19 @@ app.post('/api/teacher/verify-unlock', (req, res) => {
     });
     return;
   }
+  const idToken = typeof req.body?.idToken === 'string' ? req.body.idToken : '';
+  if (idToken) {
+    const check = await verifyTeacherGoogleIdToken(idToken);
+    if (!check.ok) {
+      recordFailedAttempt(ip);
+      res.status(check.status || 401).json({ error: check.error || 'Akun Google tidak diizinkan.' });
+      return;
+    }
+    clearAttempts(ip);
+    res.json({ ok: true, email: check.email });
+    return;
+  }
+
   const passcode = typeof req.body?.passcode === 'string' ? req.body.passcode.trim() : '';
   if (!verifyPasscode(passcode)) {
     recordFailedAttempt(ip);
@@ -203,8 +337,12 @@ app.post('/api/teacher/verify-unlock', (req, res) => {
 });
 
 app.get('/api/teacher/session', (req, res) => {
-  const token = validateBearerToken(req.headers.authorization);
-  res.json({ authenticated: Boolean(token) });
+  const parsed = parseValidatedToken(req.headers.authorization);
+  res.json({
+    authenticated: Boolean(parsed),
+    email: parsed?.email || null,
+    authMethod: parsed?.method || null,
+  });
 });
 
 app.post('/api/teacher/logout', (req, res) => {
@@ -618,7 +756,7 @@ Sertakan stimulus teks bacaan pendek atau data tabel sederhana yang kontekstual.
 
 // --- STATIC / VITE SETUP ---
 async function startServer() {
-  if (process.env.NODE_ENV !== 'production') {
+  if (process.env.NODE_ENV !== 'production' && !process.env.VERCEL && !process.env.VERCEL_ENV) {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },

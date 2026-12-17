@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { LOGO_URL, STORAGE_KEYS } from '../config/appConfig';
 import suaraData from '../data/suara.json';
+import { signInTeacherWithGooglePopup } from '../lib/firebaseAuth';
 import type {
   ActiveExamState,
   AIProctorAnalysis,
@@ -35,6 +36,7 @@ import {
   requestAIProctorAnalysis,
   submitExamForGrading,
   verifyTeacherUnlock,
+  verifyTeacherUnlockWithGoogle,
   type GradeResult,
 } from '../utils/api';
 import { playPixelSfx } from '../utils/sound';
@@ -122,6 +124,7 @@ export function SecureExamView({
   const [unlockError, setUnlockError] = useState('');
   const [unlockVerified, setUnlockVerified] = useState(false);
   const [unlockLoading, setUnlockLoading] = useState(false);
+  const [googleUnlockLoading, setGoogleUnlockLoading] = useState(false);
 
   // AI proctoring state
   const [aiStatusText, setAiStatusText] = useState('Siap memantau');
@@ -730,6 +733,25 @@ export function SecureExamView({
     }
     setUnlockVerified(true);
     setUnlockPass('');
+  };
+
+  const handleVerifyGoogleTeacher = async () => {
+    setGoogleUnlockLoading(true);
+    setUnlockError('');
+    try {
+      const signed = await signInTeacherWithGooglePopup();
+      const res = await verifyTeacherUnlockWithGoogle(signed.idToken, signed.email);
+      setGoogleUnlockLoading(false);
+      if (!res.ok) {
+        setUnlockError(res.error || 'Akun Google tidak memiliki izin membuka kunci.');
+        return;
+      }
+      setUnlockVerified(true);
+      setUnlockPass('');
+    } catch {
+      setGoogleUnlockLoading(false);
+      setUnlockError('Login Google dibatalkan atau gagal. Gunakan kata sandi guru di atas.');
+    }
   };
 
   const handleTeacherResumeReshuffled = async () => {
@@ -1373,7 +1395,7 @@ export function SecureExamView({
             {!unlockVerified ? (
               <form onSubmit={handleVerifyTeacher} className="space-y-3">
                 <p className="text-xs text-stone-300">
-                  Siswa silakan melapor kepada guru pengawas. Masukkan kata sandi guru untuk membuka kunci:
+                  Siswa silakan melapor kepada guru pengawas. Masukkan kata sandi guru atau login akun Google guru untuk membuka kunci:
                 </p>
                 <input
                   type="password"
@@ -1386,10 +1408,18 @@ export function SecureExamView({
                 {unlockError && <p className="text-xs text-red-300 font-semibold">{unlockError}</p>}
                 <button
                   type="submit"
-                  disabled={unlockLoading}
-                  className="w-full btn-block bg-amber-500 text-stone-950 py-2.5 text-sm font-bold"
+                  disabled={unlockLoading || googleUnlockLoading}
+                  className="w-full btn-block bg-amber-500 text-stone-950 py-2.5 text-sm font-bold disabled:opacity-60"
                 >
                   {unlockLoading ? 'Memverifikasi...' : 'Verifikasi Sandi Guru'}
+                </button>
+                <button
+                  type="button"
+                  onClick={handleVerifyGoogleTeacher}
+                  disabled={unlockLoading || googleUnlockLoading}
+                  className="w-full btn-block bg-white text-stone-900 py-2 text-xs font-bold disabled:opacity-60"
+                >
+                  {googleUnlockLoading ? 'Menghubungkan Akun Google...' : 'Atau Buka Kunci dengan Akun Google Guru'}
                 </button>
               </form>
             ) : (

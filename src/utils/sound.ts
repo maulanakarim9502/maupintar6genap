@@ -58,6 +58,7 @@ export interface VoiceCallbacks {
   onStart?: (text: string) => void;
   onWordIndex?: (charIndex: number) => void;
   onEnd?: () => void;
+  onBlocked?: () => void;
 }
 
 function pickIndonesianVoice(): SpeechSynthesisVoice | null {
@@ -98,9 +99,9 @@ export function speakMauPintar(
 ) {
   stopMauPintarVoice();
   if (!text.trim()) return;
-  callbacks?.onStart?.(text);
 
   if (!options.enabled || typeof window === 'undefined' || !('speechSynthesis' in window)) {
+    callbacks?.onEnd?.();
     return;
   }
 
@@ -122,6 +123,11 @@ export function speakMauPintar(
     utter.pitch = 1.32;
   }
 
+  let started = false;
+  utter.onstart = () => {
+    started = true;
+    callbacks?.onStart?.(text);
+  };
   utter.onboundary = (e) => {
     if (typeof e.charIndex === 'number') {
       callbacks?.onWordIndex?.(e.charIndex);
@@ -130,9 +136,23 @@ export function speakMauPintar(
   utter.onend = () => {
     callbacks?.onEnd?.();
   };
-  utter.onerror = () => {
+  utter.onerror = (ev: SpeechSynthesisErrorEvent) => {
+    if (!started && ev?.error === 'not-allowed') {
+      callbacks?.onBlocked?.();
+      return;
+    }
     callbacks?.onEnd?.();
   };
 
-  window.speechSynthesis.speak(utter);
+  try {
+    window.speechSynthesis.speak(utter);
+    // Some browsers silently ignore ungestured speak() without firing onerror immediately
+    window.setTimeout(() => {
+      if (!started && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+        callbacks?.onBlocked?.();
+      }
+    }, 350);
+  } catch {
+    callbacks?.onBlocked?.();
+  }
 }

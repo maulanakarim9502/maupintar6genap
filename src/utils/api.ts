@@ -1,9 +1,17 @@
 import { getSubBabById, toPublicPG } from '../data';
+import { signOutFirebaseTeacher } from '../lib/firebaseAuth';
 import type { AIProctorAnalysis, ChoiceKey, SoalPGPublic, SoalStimulus } from '../types/curriculum';
 
 // Keep teacher Bearer token strictly in JS memory (never localStorage/sessionStorage)
 let inMemoryTeacherToken: string | null = null;
+let inMemoryTeacherEmail: string | null = null;
 let staticHostMode = false;
+
+const ALLOWED_TEACHER_EMAIL = (
+  import.meta.env.VITE_TEACHER_EMAIL || 'maulanakarim9502@gmail.com'
+)
+  .trim()
+  .toLowerCase();
 
 // One-way salted SHA-256 digest used ONLY when static hosting (e.g. Vercel without serverless API) serves 404/HTML for /api/*
 const LOCAL_SALT = 'mp_k6g_vercel_sha256_salt_2026:';
@@ -143,6 +151,10 @@ export function getTeacherToken(): string | null {
   return inMemoryTeacherToken;
 }
 
+export function getTeacherEmail(): string | null {
+  return inMemoryTeacherEmail;
+}
+
 export function setTeacherToken(token: string | null) {
   inMemoryTeacherToken = token;
 }
@@ -167,6 +179,7 @@ export async function loginTeacher(passcode: string): Promise<{ ok: boolean; err
     staticHostMode = true;
     if (await verifyLocalPasscode(trimmed)) {
       inMemoryTeacherToken = `local_static_${Date.now()}`;
+      inMemoryTeacherEmail = null;
       return { ok: true };
     }
     return { ok: false, error: 'Sandi guru tidak sesuai.' };
@@ -178,7 +191,47 @@ export async function loginTeacher(passcode: string): Promise<{ ok: boolean; err
     return { ok: false, error: (data.error as string) || 'Sandi guru tidak sesuai.' };
   }
   inMemoryTeacherToken = data.token;
+  inMemoryTeacherEmail = null;
   return { ok: true };
+}
+
+export async function loginTeacherWithGoogle(
+  idToken: string,
+  email: string
+): Promise<{ ok: boolean; error?: string; email?: string }> {
+  const normalizedEmail = email.trim().toLowerCase();
+  const attempt = await safeApiFetch('/api/teacher/google-login', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ idToken }),
+  });
+
+  if (attempt.unreachable) {
+    staticHostMode = true;
+    if (normalizedEmail && normalizedEmail === ALLOWED_TEACHER_EMAIL) {
+      inMemoryTeacherToken = `local_static_google_${Date.now()}`;
+      inMemoryTeacherEmail = normalizedEmail;
+      return { ok: true, email: normalizedEmail };
+    }
+    await signOutFirebaseTeacher();
+    return {
+      ok: false,
+      error: `Akun Google (${normalizedEmail || 'tidak dikenal'}) tidak memiliki akses Mode Guru.`,
+    };
+  }
+
+  staticHostMode = false;
+  const data = attempt.json || {};
+  if (!attempt.res?.ok || typeof data.token !== 'string') {
+    await signOutFirebaseTeacher();
+    return {
+      ok: false,
+      error: (data.error as string) || 'Akun Google ini tidak terdaftar sebagai guru pengelola.',
+    };
+  }
+  inMemoryTeacherToken = data.token;
+  inMemoryTeacherEmail = (data.email as string) || normalizedEmail;
+  return { ok: true, email: inMemoryTeacherEmail };
 }
 
 export async function logoutTeacher(): Promise<void> {
@@ -189,6 +242,8 @@ export async function logoutTeacher(): Promise<void> {
     }).catch(() => {});
   }
   inMemoryTeacherToken = null;
+  inMemoryTeacherEmail = null;
+  await signOutFirebaseTeacher();
 }
 
 export async function verifyTeacherUnlock(passcode: string): Promise<{ ok: boolean; error?: string }> {
@@ -213,6 +268,39 @@ export async function verifyTeacherUnlock(passcode: string): Promise<{ ok: boole
     return { ok: true };
   }
   return { ok: false, error: 'Sandi guru tidak sesuai. Layar tetap terkunci.' };
+}
+
+export async function verifyTeacherUnlockWithGoogle(
+  idToken: string,
+  email: string
+): Promise<{ ok: boolean; error?: string }> {
+  const normalizedEmail = email.trim().toLowerCase();
+  if (!staticHostMode) {
+    const attempt = await safeApiFetch('/api/teacher/verify-unlock', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ idToken }),
+    });
+    if (!attempt.unreachable) {
+      const data = attempt.json || {};
+      if (!attempt.res?.ok || !data.ok) {
+        return {
+          ok: false,
+          error: (data.error as string) || 'Akun Google tidak memiliki izin membuka kunci.',
+        };
+      }
+      return { ok: true };
+    }
+    staticHostMode = true;
+  }
+
+  if (normalizedEmail && normalizedEmail === ALLOWED_TEACHER_EMAIL) {
+    return { ok: true };
+  }
+  return {
+    ok: false,
+    error: `Akun Google (${normalizedEmail || 'tidak dikenal'}) bukan akun guru pengelola.`,
+  };
 }
 
 export async function changeTeacherPassword(

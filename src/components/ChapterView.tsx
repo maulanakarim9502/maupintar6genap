@@ -22,6 +22,7 @@ import { fetchTeacherKeys } from '../utils/api';
 import { AITutorModal } from './AITutorModal';
 import { SchematicDiagram } from './SchematicDiagram';
 import { SecureExamView } from './SecureExamView';
+import { StimulusBox } from './StimulusBox';
 
 type TabKey = 'materi' | 'ujian' | 'uraian';
 
@@ -280,30 +281,16 @@ export function ChapterView({
               </button>
             </div>
 
-            {/* Peta Bab */}
-            <div className="overflow-x-auto">
-              <table className="w-full text-xs sm:text-sm border-collapse border border-stone-300 dark:border-slate-700">
-                <thead>
-                  <tr className="bg-stone-100 dark:bg-slate-800">
-                    <th className="border border-stone-300 dark:border-slate-700 p-2.5 text-left">Capaian Pembelajaran (CP)</th>
-                    <th className="border border-stone-300 dark:border-slate-700 p-2.5 text-left">Tujuan Pembelajaran (ATP)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td className="border border-stone-300 dark:border-slate-700 p-2.5 align-top">
-                      {sub.cp.join(' ')}
-                    </td>
-                    <td className="border border-stone-300 dark:border-slate-700 p-2.5 align-top">
-                      <ul className="list-disc pl-4 space-y-1">
-                        {sub.atp.map((a, i) => (
-                          <li key={i}>{a}</li>
-                        ))}
-                      </ul>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+            {/* Tujuan Pembelajaran (TP) — tanpa CP / peraturan */}
+            <div className="border-2 border-emerald-700/40 bg-emerald-50/50 dark:bg-emerald-950/20 p-4 space-y-1.5">
+              <h3 className="font-bold text-emerald-900 dark:text-emerald-300 text-sm">
+                Tujuan Pembelajaran (TP)
+              </h3>
+              <ul className="list-disc pl-5 space-y-1 text-stone-800 dark:text-slate-200">
+                {sub.atp.map((a, i) => (
+                  <li key={i}>{a}</li>
+                ))}
+              </ul>
             </div>
 
             {/* Pertanyaan Pemantik */}
@@ -552,12 +539,32 @@ export function ChapterView({
                   </li>
                 ))}
               </ol>
+              <div className="pt-3 mt-2 border-t border-amber-700/30 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+                <div className="bg-white/80 dark:bg-slate-900/70 border border-amber-700/40 p-2.5">
+                  <strong className="text-amber-900 dark:text-amber-300">Cek Stimulus Gambar:</strong>
+                  <p className="mt-0.5 text-stone-700 dark:text-slate-300">
+                    Amati ilustrasi/diagram {sub.subBabJudul} di atas, lalu sebutkan kembali bagian utamanya tanpa melihat catatan.
+                  </p>
+                </div>
+                <div className="bg-white/80 dark:bg-slate-900/70 border border-amber-700/40 p-2.5">
+                  <strong className="text-amber-900 dark:text-amber-300">Cek Stimulus Tabel:</strong>
+                  <p className="mt-0.5 text-stone-700 dark:text-slate-300">
+                    Bandingkan baris data pada tabel &ldquo;{sub.tabel.judul}&rdquo; (termasuk pasangan angka/ciri penting).
+                  </p>
+                </div>
+                <div className="bg-white/80 dark:bg-slate-900/70 border border-amber-700/40 p-2.5">
+                  <strong className="text-amber-900 dark:text-amber-300">Cek Bacaan &amp; Literasi:</strong>
+                  <p className="mt-0.5 text-stone-700 dark:text-slate-300">
+                    Rangkum pesan inti dari bacaan &ldquo;{sub.teksBacaan?.judul || sub.artikel?.judul || sub.subBabJudul}&rdquo; dengan bahasamu sendiri.
+                  </p>
+                </div>
+              </div>
             </div>
 
             {/* Latihan Berpikir, Tahukah Kamu, Persiapan SMP */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
               <div className="border-2 border-stone-300 dark:border-slate-700 p-4 space-y-1.5">
-                <h4 className="font-bold">Latihan Berpikir</h4>
+                <h4 className="font-bold">Latihan Berpikir (Bacaan, Tabel &amp; Gambar)</h4>
                 <ul className="list-disc pl-4 space-y-1 text-stone-700 dark:text-slate-300">
                   {sub.latihanBerpikir.map((l, i) => (
                     <li key={i}>{l}</li>
@@ -584,14 +591,16 @@ export function ChapterView({
               </ul>
             </div>
 
-            {/* Sumber & Rujukan */}
+            {/* Sumber & Rujukan Materi (Buku Paket, Modul SIBER & Artikel — tanpa CP/peraturan) */}
             <div className="text-xs text-stone-600 dark:text-slate-400 border-t border-stone-200 dark:border-slate-800 pt-4 space-y-1">
-              <p className="font-bold text-stone-800 dark:text-slate-200">Sumber &amp; Rujukan:</p>
-              {sub.sumber.map((sm, i) => (
-                <p key={i}>
-                  • {sm.judul} ({sm.penulis ? `${sm.penulis}, ` : ''}{sm.penerbit}, {sm.tahun}, {sm.halaman})
-                </p>
-              ))}
+              <p className="font-bold text-stone-800 dark:text-slate-200">Rujukan Buku, Modul SIBER &amp; Artikel Pendukung:</p>
+              {sub.sumber
+                .filter((sm) => sm.jenis !== 'kurikulum')
+                .map((sm, i) => (
+                  <p key={i}>
+                    • {sm.judul} ({sm.penulis ? `${sm.penulis}, ` : ''}{sm.penerbit}, {sm.tahun}, {sm.halaman})
+                  </p>
+                ))}
               <p>• {sub.modulPorong}</p>
             </div>
 
@@ -670,8 +679,9 @@ export function ChapterView({
               return (
                 <div
                   key={u.id}
-                  className="border-2 border-stone-200 dark:border-slate-700 p-4 space-y-2"
+                  className="border-2 border-stone-200 dark:border-slate-700 p-4 space-y-2.5"
                 >
+                  {u.stimulus && <StimulusBox stimulus={u.stimulus} mode="screen" />}
                   <div className="flex items-start justify-between gap-3">
                     <p className="text-sm sm:text-base font-bold">
                       {idx + 1}. {u.soal}
@@ -681,7 +691,7 @@ export function ChapterView({
                     </span>
                   </div>
                   <p className="text-xs text-stone-500 dark:text-slate-400">
-                    {u.tulisKembali ? 'Latihan Tulis Kembali Hafalan' : 'Penalaran / Soal Cerita'} · {u.indikator}
+                    {u.tulisKembali ? 'Latihan Tulis Kembali Hafalan' : 'Penalaran / Literasi & Numerasi'} · {u.indikator}
                   </p>
                   {showUraianKeys && keyItem && (
                     <div className="bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-700 p-3 text-xs space-y-1 mt-2">

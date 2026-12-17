@@ -80,8 +80,10 @@ for (const m of ALL_MAPEL) {
       }
 
       const teksStimCount = s.pilgan.filter((q) => q.stimulus?.jenis === 'teks').length;
-      if (teksStimCount < 2) {
-        fail(scope, `Soal PG berbasis bacaan hanya ${teksStimCount} (minimal 2)`);
+      const tabelStimCount = s.pilgan.filter((q) => q.stimulus?.jenis === 'tabel').length;
+      const gambarStimCount = s.pilgan.filter((q) => q.stimulus?.jenis === 'gambar').length;
+      if (teksStimCount < 2 || tabelStimCount < 1 || gambarStimCount < 1) {
+        fail(scope, `Stimulus PG belum lengkap (teks=${teksStimCount}, tabel=${tabelStimCount}, gambar=${gambarStimCount})`);
         mOk = false;
       }
 
@@ -118,6 +120,18 @@ for (const m of ALL_MAPEL) {
         mOk = false;
       }
 
+      const uTeks = s.uraian.filter((u) => u.stimulus?.jenis === 'teks').length;
+      const uTabel = s.uraian.filter((u) => u.stimulus?.jenis === 'tabel').length;
+      const uGambar = s.uraian.filter((u) => u.stimulus?.jenis === 'gambar').length;
+      if (uTeks < 1 || uTabel < 1 || uGambar < 1) {
+        fail(scope, `Stimulus Uraian belum lengkap (teks=${uTeks}, tabel=${uTabel}, gambar=${uGambar})`);
+        mOk = false;
+      }
+
+      if (!s.penjelasan || s.penjelasan.length < 2) {
+        fail(scope, `Penjelasan materi kurang dari 2 bagian (${s.penjelasan?.length ?? 0})`);
+        mOk = false;
+      }
       if (!s.pengertian?.definisi) {
         fail(scope, 'Kotak Pengertian kosong');
         mOk = false;
@@ -130,8 +144,8 @@ for (const m of ALL_MAPEL) {
         fail(scope, `Poin Hafalkan kurang dari 5 (${s.hafalkan.length})`);
         mOk = false;
       }
-      if (!s.rangkuman?.length || !s.cp?.length || !s.atp?.length || !s.sumber?.length) {
-        fail(scope, 'Rangkuman/CP/ATP/Sumber belum lengkap');
+      if (!s.rangkuman?.length || !s.atp?.length || !s.sumber?.length) {
+        fail(scope, 'Rangkuman/TP/Sumber belum lengkap');
         mOk = false;
       }
       if (!s.modulPorong) {

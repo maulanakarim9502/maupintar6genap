@@ -106,6 +106,7 @@ export interface SoalUraian {
   id: string;
   indikator: string;
   soal: string;
+  stimulus?: SoalStimulus;
   tulisKembali: boolean;
   garisJawaban: number;
   skor: number;

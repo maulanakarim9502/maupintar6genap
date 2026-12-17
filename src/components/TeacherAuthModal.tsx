@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Lock, Eye, EyeOff, ShieldAlert, X } from 'lucide-react';
-import { loginTeacher } from '../utils/api';
+import { signInTeacherWithGooglePopup } from '../lib/firebaseAuth';
+import { loginTeacher, loginTeacherWithGoogle } from '../utils/api';
 
 interface Props {
   open: boolean;
@@ -10,16 +11,40 @@ interface Props {
   onSuccess: () => void;
 }
 
+function GoogleIcon() {
+  return (
+    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        fill="#4285F4"
+        d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"
+      />
+      <path
+        fill="#34A853"
+        d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.09.73-2.48 1.16-4.22 1.16-3.25 0-6-2.19-6.98-5.14H1.02v3.14C3.05 21.2 7.21 24 12 24Z"
+      />
+      <path
+        fill="#FBBC05"
+        d="M5.02 14.01c-.25-.73-.39-1.51-.39-2.31s.14-1.58.39-2.31V6.25H1.02C.37 7.55 0 9.03 0 11.7s.37 4.15 1.02 5.45l4-3.14Z"
+      />
+      <path
+        fill="#EA4335"
+        d="M12 4.75c1.8 0 3.41.62 4.68 1.84l3.51-3.51C18.07 1.09 15.3 0 12 0 7.21 0 3.05 2.8 1.02 6.85l4 3.14c.98-2.95 3.73-5.24 6.98-5.24Z"
+      />
+    </svg>
+  );
+}
+
 export function TeacherAuthModal({
   open,
   title = 'Akses Khusus Guru',
-  subtitle = 'Masukkan kata sandi guru untuk membuka panel kunci jawaban, laporan ujian, dan pusat cetak.',
+  subtitle = 'Masuk menggunakan akun Google guru terdaftar atau kata sandi guru untuk membuka panel kunci jawaban, laporan ujian, dan pusat cetak.',
   onClose,
   onSuccess,
 }: Props) {
   const [passcode, setPasscode] = useState('');
   const [show, setShow] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [googleLoading, setGoogleLoading] = useState(false);
   const [error, setError] = useState('');
 
   if (!open) return null;
@@ -41,6 +66,34 @@ export function TeacherAuthModal({
     }
     setPasscode('');
     onSuccess();
+  };
+
+  const handleGoogleLogin = async () => {
+    setGoogleLoading(true);
+    setError('');
+    try {
+      const signed = await signInTeacherWithGooglePopup();
+      const verified = await loginTeacherWithGoogle(signed.idToken, signed.email);
+      setGoogleLoading(false);
+      if (!verified.ok) {
+        setError(verified.error || 'Akun Google tidak memiliki izin Mode Guru.');
+        return;
+      }
+      setPasscode('');
+      onSuccess();
+    } catch (err: unknown) {
+      setGoogleLoading(false);
+      const code = typeof err === 'object' && err && 'code' in err ? String((err as { code: string }).code) : '';
+      if (code === 'auth/popup-closed-by-user') {
+        setError('Login Google dibatalkan. Silakan pilih akun Google guru atau masukkan sandi.');
+      } else if (code === 'auth/popup-blocked') {
+        setError('Popup login Google diblokir browser. Izinkan popup atau gunakan kata sandi guru di bawah.');
+      } else if (code === 'auth/unauthorized-domain') {
+        setError('Domain ini belum terdaftar di Firebase Authorized Domains. Gunakan kata sandi guru di bawah.');
+      } else {
+        setError('Gagal masuk dengan akun Google. Silakan coba lagi atau gunakan kata sandi guru.');
+      }
+    }
   };
 
   return (
@@ -69,7 +122,7 @@ export function TeacherAuthModal({
               {title}
             </h2>
             <p className="text-xs text-stone-600 dark:text-slate-400 mt-0.5">
-              Verifikasi server terenkripsi
+              Verifikasi sandi guru atau akun Google terotorisasi
             </p>
           </div>
         </div>
@@ -77,6 +130,24 @@ export function TeacherAuthModal({
         <p className="text-sm text-stone-700 dark:text-slate-300 mb-4 leading-relaxed">
           {subtitle}
         </p>
+
+        <button
+          type="button"
+          onClick={handleGoogleLogin}
+          disabled={googleLoading || loading}
+          className="w-full btn-block bg-white dark:bg-slate-800 text-stone-900 dark:text-white py-2.5 px-4 text-sm font-bold flex items-center justify-center gap-2.5 mb-4 disabled:opacity-60 cursor-pointer"
+        >
+          <GoogleIcon />
+          <span>{googleLoading ? 'Menghubungkan Akun Google...' : 'Masuk dengan Akun Google Guru'}</span>
+        </button>
+
+        <div className="relative flex items-center justify-center my-3">
+          <div className="border-t border-stone-300 dark:border-slate-700 w-full" />
+          <span className="bg-stone-50 dark:bg-slate-900 px-3 text-xs font-bold text-stone-500 dark:text-slate-400 whitespace-nowrap">
+            atau gunakan sandi guru
+          </span>
+          <div className="border-t border-stone-300 dark:border-slate-700 w-full" />
+        </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
@@ -122,7 +193,7 @@ export function TeacherAuthModal({
             </button>
             <button
               type="submit"
-              disabled={loading}
+              disabled={loading || googleLoading}
               className="btn-block bg-emerald-600 text-white px-5 py-2 text-sm font-bold whitespace-nowrap disabled:opacity-60"
             >
               {loading ? 'Memeriksa...' : 'Buka Akses'}

@@ -10,7 +10,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import type { AppSettings, ExamReportRecord } from '../types/curriculum';
-import { changeTeacherPassword, logoutTeacher } from '../utils/api';
+import { changeTeacherPassword, getTeacherEmail, logoutTeacher } from '../utils/api';
 
 interface Props {
   reports: ExamReportRecord[];
@@ -126,7 +126,9 @@ export function TeacherPanelView({
           <div>
             <h1 className="font-pixel text-base sm:text-xl">Panel Guru &amp; Keamanan Ujian</h1>
             <p className="text-xs text-stone-500 dark:text-slate-400">
-              Sesi guru aktif · Token disimpan hanya di memori sementara
+              {getTeacherEmail()
+                ? `Masuk via Akun Google: ${getTeacherEmail()} · Token disimpan hanya di memori`
+                : 'Sesi guru aktif · Token disimpan hanya di memori sementara'}
             </p>
           </div>
         </div>

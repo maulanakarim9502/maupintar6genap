@@ -263,7 +263,7 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
         {/* Anti-Plagiarism Repeating Logo Watermark Layer (Repeats on every printed page) */}
         <div className="print-watermark-overlay" aria-hidden="true">
           <div className="print-watermark-tile">
-            {Array.from({ length: 6 }).map((_, wi) => (
+            {Array.from({ length: 24 }).map((_, wi) => (
               <div key={wi} className="print-watermark-stamp">
                 <img src={LOGO_URL} alt="" />
                 <span>{NAMA_LEMBAGA} · PORONG SIDOARJO</span>
@@ -386,9 +386,18 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                   </tbody>
                 </table>
 
-                {/* MATERI SECTION (for materi & paket-hafalan) */}
+                {/* MATERI SECTION (for materi & paket-hafalan) — hanya TP dan Materi */}
                 {(kind === 'materi' || kind === 'paket-hafalan') && (
                   <div>
+                    <div className="print-keep" style={{ border: '1px solid #000', padding: '5pt 6pt', marginBottom: '7pt' }}>
+                      <h2>Tujuan Pembelajaran (TP)</h2>
+                      <ul style={{ paddingLeft: '16pt', marginBottom: 0 }}>
+                        {sub.atp.map((tp, tpi) => (
+                          <li key={tpi}>{tp}</li>
+                        ))}
+                      </ul>
+                    </div>
+
                     <div className="print-keep" style={{ border: '1px solid #000', padding: '6pt', marginBottom: '8pt', background: '#f7f7f7' }}>
                       <h2>A. Pengertian: {sub.pengertian.istilahUtama}</h2>
                       <p>{sub.pengertian.definisi}</p>
@@ -550,7 +559,12 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                     </div>
 
                     <p style={{ fontSize: '9pt', marginTop: '6pt', borderTop: '1px solid #000', paddingTop: '3pt' }}>
-                      <strong>Sumber:</strong> {sub.sumber[0]?.judul} ({sub.sumber[0]?.penerbit}, {sub.sumber[0]?.tahun}, {sub.sumber[0]?.halaman}). {sub.modulPorong}
+                      <strong>Rujukan:</strong>{' '}
+                      {sub.sumber
+                        .filter((sm) => sm.jenis !== 'kurikulum')
+                        .map((sm) => `${sm.judul} (${sm.penerbit}, ${sm.tahun})`)
+                        .join(' · ')}{' '}
+                      — {sub.modulPorong}
                     </p>
                   </div>
                 )}
@@ -582,6 +596,7 @@ export function PrintCenterView({ initialSubBabId, reports, onBack }: Props) {
                     <div style={{ marginTop: '6pt' }}>
                       {sub.uraian.map((u, ui) => (
                         <div key={u.id} className="print-keep" style={{ marginBottom: '10pt' }}>
+                          {u.stimulus && <StimulusBox stimulus={u.stimulus} mode="print" />}
                           <p style={{ marginBottom: '2pt' }}>
                             <strong>{ui + 1}.</strong> {u.soal}{' '}
                             <span style={{ fontSize: '9pt' }}>(Skor: {u.skor})</span>

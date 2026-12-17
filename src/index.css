@@ -184,8 +184,9 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  opacity: 0.07;
+  justify-content: flex-start;
+  padding-top: 24pt;
+  opacity: 0.085;
   overflow: hidden;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
@@ -194,9 +195,9 @@
 .print-watermark-tile {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 56pt 38pt;
+  gap: 54pt 36pt;
   transform: rotate(-24deg);
-  width: 140%;
+  width: 145%;
   padding: 20pt;
 }
 
@@ -211,10 +212,10 @@
 }
 
 .print-watermark-stamp img {
-  width: 58pt;
-  height: 58pt;
+  width: 62pt;
+  height: 62pt;
   object-fit: contain;
-  filter: grayscale(100%) contrast(120%);
+  filter: grayscale(100%) contrast(125%);
 }
 
 .print-watermark-stamp span {
@@ -341,8 +342,12 @@
   .print-watermark-overlay {
     position: fixed;
     inset: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    padding-top: 0;
     z-index: 0;
-    opacity: 0.065;
+    opacity: 0.095;
   }
 
   .print-guard-only {

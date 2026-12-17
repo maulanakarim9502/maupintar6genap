@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
@@ -17,14 +17,12 @@ import {
   Volume2,
 } from 'lucide-react';
 import {
-  ACUAN_CP,
   DEFAULT_SETTINGS,
   LOGO_URL,
   NAMA_APLIKASI,
   NAMA_LEMBAGA,
   NAMA_PEMANDU,
   STORAGE_KEYS,
-  SUBJUDUL_APLIKASI,
   WILAYAH_KONTEKS,
 } from './config/appConfig';
 import {
@@ -71,7 +69,6 @@ function loadJson<T>(key: string, fallback: T): T {
 }
 
 export default function App() {
-  const [entered, setEntered] = useState(false);
   const [screen, setScreen] = useState<Screen>('home');
   const [selectedMapelId, setSelectedMapelId] = useState<string>(ALL_MAPEL[0].id);
   const [selectedBabId, setSelectedBabId] = useState<string>(ALL_MAPEL[0].bab[0].id);
@@ -116,11 +113,14 @@ export default function App() {
     after?: () => void;
   }>({ open: false });
 
-  // Voice Guide state
-  const [voiceText, setVoiceText] = useState('');
+  // Voice Guide state (Fitur Tempel: langsung tampil & memandu tanpa splash/loading)
+  const welcomeDubText = useMemo(() => suaraData.sambutan.join(' '), []);
+  const [voiceText, setVoiceText] = useState(welcomeDubText);
   const [voiceVisible, setVoiceVisible] = useState(true);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
+  const [pendingAutoplay, setPendingAutoplay] = useState(false);
+  const initialDubStartedRef = useRef(false);
 
   // Sync dark mode class on <html>
   useEffect(() => {
@@ -155,7 +155,6 @@ export default function App() {
       const mapel = sub ? getMapelById(sub.mapelId) : undefined;
       const bab = mapel?.bab.find((b) => b.subBab.some((s) => s.id === activeExam.subBabId));
       if (sub && mapel && bab) {
-        setEntered(true);
         setSelectedMapelId(mapel.id);
         setSelectedBabId(bab.id);
         setSelectedSubBabId(sub.id);
@@ -171,13 +170,21 @@ export default function App() {
       setIsPaused(false);
       if (!settings.voiceEnabled) {
         setIsSpeaking(false);
+        setPendingAutoplay(false);
         return;
       }
       speakMauPintar(
         text,
         { enabled: settings.voiceEnabled, rate: settings.voiceRate, emotion },
         {
-          onStart: () => setIsSpeaking(true),
+          onStart: () => {
+            setIsSpeaking(true);
+            setPendingAutoplay(false);
+          },
+          onBlocked: () => {
+            setIsSpeaking(false);
+            setPendingAutoplay(true);
+          },
           onEnd: () => {
             setIsSpeaking(false);
             setIsPaused(false);
@@ -187,6 +194,27 @@ export default function App() {
     },
     [settings.voiceEnabled, settings.voiceRate]
   );
+
+  // Instant welcome dubbing immediately upon entering web + silent first-gesture resume if browser delays autoplay
+  useEffect(() => {
+    if (initialDubStartedRef.current || activeExam || !settings.voiceEnabled) return;
+    initialDubStartedRef.current = true;
+    handleSpeak(welcomeDubText, 'ceria');
+  }, [activeExam, handleSpeak, settings.voiceEnabled, welcomeDubText]);
+
+  useEffect(() => {
+    if (!pendingAutoplay || !settings.voiceEnabled || activeExam) return;
+    const resumeNow = () => {
+      setPendingAutoplay(false);
+      handleSpeak(voiceText || welcomeDubText, 'ceria');
+    };
+    window.addEventListener('pointerdown', resumeNow, { once: true, passive: true });
+    window.addEventListener('keydown', resumeNow, { once: true });
+    return () => {
+      window.removeEventListener('pointerdown', resumeNow);
+      window.removeEventListener('keydown', resumeNow);
+    };
+  }, [activeExam, handleSpeak, pendingAutoplay, settings.voiceEnabled, voiceText, welcomeDubText]);
 
   const updateSettings = (patch: Partial<AppSettings>) => {
     setSettings((prev) => ({ ...prev, ...patch }));
@@ -273,66 +301,6 @@ export default function App() {
 
   const currentMapel = getMapelById(selectedMapelId) || ALL_MAPEL[0];
   const currentBab = getBabById(currentMapel.id, selectedBabId) || currentMapel.bab[0];
-
-  // --- WELCOME SPLASH SCREEN (Unlocks browser audio on first tap per BAGIAN 16.1) ---
-  if (!entered) {
-    return (
-      <div className="min-h-screen bg-voxel-sky flex flex-col justify-between overflow-hidden relative">
-        {/* Decorative CSS Pixel Clouds */}
-        <div className="pointer-events-none absolute top-10 left-8 w-28 h-10 bg-white/85 dark:bg-slate-700/40 border-b-4 border-sky-200 dark:border-slate-800 voxel-cloud" />
-        <div className="pointer-events-none absolute top-20 right-12 w-36 h-12 bg-white/80 dark:bg-slate-700/40 border-b-4 border-sky-200 dark:border-slate-800 voxel-cloud" />
-
-        <div className="flex-1 flex items-center justify-center p-5 relative z-10">
-          <div className="panel-block bg-white/95 dark:bg-slate-900/95 max-w-xl w-full p-7 sm:p-10 text-center space-y-5">
-            <img
-              src={LOGO_URL}
-              alt={NAMA_LEMBAGA}
-              className="w-28 h-28 sm:w-32 sm:h-32 mx-auto object-contain"
-            />
-            <div className="space-y-2">
-              <p className="text-xs font-bold text-amber-800 dark:text-amber-300">
-                {NAMA_LEMBAGA} · {WILAYAH_KONTEKS}
-              </p>
-              <h1 className="font-pixel text-2xl sm:text-4xl text-stone-900 dark:text-white leading-tight [text-wrap:balance]">
-                {NAMA_APLIKASI}
-              </h1>
-              <p className="text-sm text-stone-600 dark:text-slate-300">
-                {SUBJUDUL_APLIKASI}
-              </p>
-            </div>
-
-            <div className="text-xs text-stone-600 dark:text-slate-400 border-y border-stone-200 dark:border-slate-800 py-3">
-              {stats.totalMapel} Mata Pelajaran · {stats.totalBab} Bab Genap · {stats.totalPG} Soal PG ·{' '}
-              {stats.totalUraian} Soal Uraian · Mode Ujian Lockdown + AI
-            </div>
-
-            <button
-              type="button"
-              onClick={() => {
-                playPixelSfx('star', settings.sfxEnabled);
-                setEntered(true);
-                handleSpeak(suaraData.sambutan.join(' '), 'ceria');
-              }}
-              className="w-full btn-block bg-emerald-600 text-white py-4 px-6 font-pixel text-sm sm:text-base flex items-center justify-center gap-2.5 cursor-pointer"
-            >
-              <Volume2 className="w-5 h-5" />
-              Ketuk untuk Mulai Petualangan!
-            </button>
-
-            <p className="text-[11px] text-stone-500 dark:text-slate-400">
-              Pemandu suara <strong>{NAMA_PEMANDU}</strong> akan aktif otomatis setelah ketukan pertama (aturan audio browser).
-            </p>
-          </div>
-        </div>
-
-        {/* Bottom Grass & Dirt Voxel Ground */}
-        <div>
-          <div className="voxel-grass-strip" />
-          <div className="voxel-dirt-strip h-10" />
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="min-h-screen bg-voxel-sky flex flex-col">
@@ -730,7 +698,7 @@ export default function App() {
                 {currentMapel.bukuUtama.judul} ({currentMapel.bukuUtama.tahun})
               </p>
               <h1 className="font-pixel text-xl sm:text-2xl mt-1">{currentMapel.nama}</h1>
-              <p className="text-sm text-stone-600 dark:text-slate-300 mt-1">{currentMapel.cpUtama}</p>
+              <p className="text-sm text-stone-600 dark:text-slate-300 mt-1">{currentMapel.deskripsi}</p>
               {currentMapel.agamaTersedia && (
                 <p className="text-xs text-emerald-700 dark:text-emerald-400 font-semibold mt-2">
                   Struktur agama: {currentMapel.agamaTersedia.join(' · ')}
@@ -962,7 +930,7 @@ export default function App() {
                 <strong>{NAMA_APLIKASI}</strong> dikembangkan untuk <strong>{NAMA_LEMBAGA}</strong> bagi siswa SD/MI Kelas 6 Semester Genap ({WILAYAH_KONTEKS}). Tema visual blok/pixel dibuat orisinal dengan CSS tanpa menggunakan merek, logo, karakter, atau aset pihak ketiga.
               </p>
               <p className="text-xs text-stone-600 dark:text-slate-400">
-                Acuan CP: {ACUAN_CP}. Rujukan utama menggunakan buku resmi Kemendikbudristek (SIBI), buku KMA 183 Kemenag RI (Madrasah Ibtidaiyah), Panduan KKA Fase C, PLH Adiwiyata, dan Tantri Basa Jatim dengan artikel belajar bergaya modul pendamping siswa (SIBER).
+                Rujukan utama menggunakan buku paket resmi SIBI, buku Pendidikan Agama SD/MI, Panduan Informatika KKA, PLH Adiwiyata, dan Tantri Basa Jatim yang terhubung dengan artikel belajar ringkas serta modul pendamping siswa (SIBER).
               </p>
             </div>
 
@@ -1042,15 +1010,17 @@ export default function App() {
         </footer>
       )}
 
-      {/* MauPintar Voice Guide Bar (hidden during active exam to avoid reading questions or cluttering) */}
+      {/* MauPintar Sticky Voice Guide Bar ("Fitur Tempel" — langsung aktif & selalu menempel) */}
       {!activeExam && (
         <VoiceGuideBar
           currentText={voiceText}
           isSpeaking={isSpeaking}
           isPaused={isPaused}
+          pendingAutoplay={pendingAutoplay}
           voiceEnabled={settings.voiceEnabled}
           voiceRate={settings.voiceRate}
           visible={voiceVisible}
+          onExpand={() => setVoiceVisible(true)}
           onTogglePlayPause={() => {
             if (isSpeaking && !isPaused) {
               pauseMauPintarVoice();
@@ -1063,7 +1033,7 @@ export default function App() {
             }
           }}
           onReplay={() => voiceText && handleSpeak(voiceText, 'ceria')}
-          onSkip={() => {
+          onMinimize={() => {
             stopMauPintarVoice();
             setIsSpeaking(false);
             setIsPaused(false);
@@ -1075,6 +1045,7 @@ export default function App() {
             if (!next) {
               stopMauPintarVoice();
               setIsSpeaking(false);
+              setPendingAutoplay(false);
             }
           }}
           onToggleRate={() =>
